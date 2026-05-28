@@ -1,0 +1,5391 @@
+1
+01:00:29,291 --> 01:00:32,750
+<b><font color='#f9feff'>Tout comme Yosemite, la Patagonie et les Dolomites,</font></b>
+
+2
+01:00:33,166 --> 01:00:36,541
+<b><font color='#f9feff'>Romsdal a été un épicentre pour les grimpeurs</font></b>
+
+3
+01:00:36,833 --> 01:00:38,916
+<b><font color='#f9feff'>pendant de très, très nombreuses décennies.</font></b>
+
+4
+01:00:39,916 --> 01:00:42,041
+<b><font color='#f9feff'>Il y a énormément d'histoire de l'escalade ici,</font></b>
+
+5
+01:00:42,333 --> 01:00:45,125
+<b><font color='#f9feff'>et tout a commencé au XIXe siècle</font></b>
+
+6
+01:00:45,541 --> 01:00:49,291
+<b><font color='#f9feff'>quand une légende circulait selon laquelle le Romsdalshorn,</font></b>
+
+7
+01:00:49,875 --> 01:00:52,625
+<b><font color='#f9feff'>qui est l'une des montagnes les plus imposantes</font></b>
+
+8
+01:00:52,625 --> 01:00:58,000
+<b><font color='#f9feff'>de la vallée, avait été gravi pour la première fois en 1828.</font></b>
+
+9
+01:00:58,791 --> 01:01:01,791
+<b><font color='#f9feff'>Et quand le grimpeur danois Carl Hall,</font></b>
+
+10
+01:01:01,791 --> 01:01:04,916
+<b><font color='#f9feff'>accompagné de quelques locaux, Erik Norahagen</font></b>
+
+11
+01:01:04,916 --> 01:01:12,166
+<b><font color='#f9feff'>et Mathias Soggemoen, trouva un cairn au sommet en 1881,</font></b>
+
+12
+01:01:12,541 --> 01:01:14,458
+<b><font color='#f9feff'>il s'avéra que la légende était vraie.</font></b>
+
+13
+01:01:17,958 --> 01:01:23,291
+<b><font color='#f9feff'>En 1930, une légende locale du nom de Arne Randers Heen</font></b>
+
+14
+01:01:23,291 --> 01:01:26,125
+<b><font color='#f9feff'>réalisa la première ascension hivernale de la montagne.</font></b>
+
+15
+01:01:26,125 --> 01:01:31,000
+<b><font color='#f9feff'>Et il gravit cette montagne pas moins de 233 fois</font></b>
+
+16
+01:01:31,000 --> 01:01:32,875
+<b><font color='#f9feff'>au cours de sa vie.</font></b>
+
+17
+01:01:34,333 --> 01:01:39,250
+<b><font color='#f9feff'>La Trollveggen, qui est la plus grande paroi rocheuse d'Europe du Nord</font></b>
+
+18
+01:01:40,041 --> 01:01:43,000
+<b><font color='#f9feff'>avec mille mètres de roche verticale</font></b>
+
+19
+01:01:43,000 --> 01:01:47,916
+<b><font color='#f9feff'>du bas jusqu'au sommet, fut gravie pour la première fois en 1965</font></b>
+
+20
+01:01:47,916 --> 01:01:53,166
+<b><font color='#f9feff'>par une équipe norvégienne, devançant une équipe britannique d'un seul jour.</font></b>
+
+21
+01:01:54,250 --> 01:01:56,666
+<b><font color='#f9feff'>Et sur le côté le plus à droite de cette paroi,</font></b>
+
+22
+01:01:56,666 --> 01:01:59,041
+<b><font color='#f9feff'>il y a une voie appelée Fivaruta,</font></b>
+
+23
+01:01:59,708 --> 01:02:04,416
+<b><font color='#f9feff'>que Arne Randers Heen et son cousin Eirik Heen</font></b>
+
+24
+01:02:04,416 --> 01:02:07,791
+<b><font color='#f9feff'>gravirent en 1931.</font></b>
+
+25
+01:02:08,125 --> 01:02:13,083
+<b><font color='#f9feff'>Et en 2018, un Espagnol skia en réalité cette même voie.</font></b>
+
+26
+01:02:15,125 --> 01:02:18,000
+<b><font color='#f9feff'>Et cet Espagnol s'appelle Kilian Jornet.</font></b>
+
+27
+01:02:18,541 --> 01:02:22,583
+<b><font color='#f9feff'>Peut-être le plus grand coureur de trail ultra de tous les temps.</font></b>
+
+28
+01:02:24,000 --> 01:02:26,000
+<b><font color='#f9feff'>Et Kilian et sa femme, Emelie Forsberg,</font></b>
+
+29
+01:02:26,583 --> 01:02:31,416
+<b><font color='#f9feff'>se sont installés ici à Romsdal en 2017, je crois.</font></b>
+
+30
+01:02:31,791 --> 01:02:34,041
+<b><font color='#f9feff'>Et depuis lors, des athlètes d'endurance</font></b>
+
+31
+01:02:34,041 --> 01:02:37,541
+<b><font color='#f9feff'>du monde entier ont été attirés par cette vallée.</font></b>
+
+32
+01:02:38,208 --> 01:02:41,083
+<b><font color='#f9feff'>Et aujourd'hui Romsdal est devenu non seulement un épicentre</font></b>
+
+33
+01:02:41,083 --> 01:02:45,208
+<b><font color='#f9feff'>pour les grimpeurs, mais aussi pour les sports d'endurance en montagne.</font></b>
+
+34
+01:03:14,541 --> 01:03:16,416
+<b><font color='#f9feff'>Je m'appelle Hans Kristian Smedsrød,</font></b>
+
+35
+01:03:16,708 --> 01:03:18,041
+<b><font color='#f9feff'>et je vis ici à Romsdal</font></b>
+
+36
+01:03:18,041 --> 01:03:19,750
+<b><font color='#f9feff'>depuis trois ans.</font></b>
+
+37
+01:03:20,750 --> 01:03:22,375
+<b><font color='#f9feff'>Je me suis installé ici pour diverses raisons.</font></b>
+
+38
+01:03:22,916 --> 01:03:25,000
+<b><font color='#f9feff'>L'une d'elles était de devenir un meilleur</font></b>
+
+39
+01:03:25,000 --> 01:03:26,333
+<b><font color='#f9feff'>coureur de trail ultra en montagne.</font></b>
+
+40
+01:03:26,333 --> 01:03:27,875
+<b><font color='#f9feff'>Je voulais voir jusqu'où je pouvais progresser</font></b>
+
+41
+01:03:27,875 --> 01:03:31,583
+<b><font color='#f9feff'>en m'immergeant dans ces montagnes spectaculaires</font></b>
+
+42
+01:03:31,583 --> 01:03:33,875
+<b><font color='#f9feff'>et en faisant de l'entraînement quelque chose qui relève davantage de l'exploration</font></b>
+
+43
+01:03:33,875 --> 01:03:36,041
+<b><font color='#f9feff'>et de l'aventure plutôt que du simple entraînement.</font></b>
+
+44
+01:03:36,416 --> 01:03:38,458
+<b><font color='#f9feff'>Mais je me suis aussi installé ici pour apprendre des meilleurs.</font></b>
+
+45
+01:03:38,750 --> 01:03:40,125
+<b><font color='#f9feff'>Si vous voulez atteindre votre plein potentiel,</font></b>
+
+46
+01:03:40,625 --> 01:03:41,750
+<b><font color='#f9feff'>vous devez vous entourer</font></b>
+
+47
+01:03:41,750 --> 01:03:43,208
+<b><font color='#f9feff'>de personnes qui sont meilleures que vous.</font></b>
+
+48
+01:03:43,916 --> 01:03:45,875
+<b><font color='#f9feff'>Non seulement pour qu'elles vous poussent davantage à l'entraînement,</font></b>
+
+49
+01:03:46,458 --> 01:03:49,208
+<b><font color='#f9feff'>mais pour changer votre état d'esprit et vous amener à exiger plus de vous-même.</font></b>
+
+50
+01:03:49,875 --> 01:03:52,916
+<b><font color='#f9feff'>Et il y a deux ans, en 2023 pour être précis,</font></b>
+
+51
+01:03:53,416 --> 01:03:56,083
+<b><font color='#f9feff'>deux des athlètes vivant ici ont décroché leur billet</font></b>
+
+52
+01:03:56,083 --> 01:03:57,958
+<b><font color='#f9feff'>pour le Western States Endurance Run,</font></b>
+
+53
+01:03:58,541 --> 01:04:00,541
+<b><font color='#f9feff'>qui est une course de 100 miles en Californie</font></b>
+
+54
+01:04:01,125 --> 01:04:04,250
+<b><font color='#f9feff'>avec des températures pouvant atteindre 45 degrés Celsius.</font></b>
+
+55
+01:04:04,250 --> 01:04:07,291
+<b><font color='#f9feff'>C'est un contraste brutal avec les conditions subarctiques</font></b>
+
+56
+01:04:07,750 --> 01:04:09,083
+<b><font color='#f9feff'>dans lesquelles nous nous entraînons ici en Romsdal.</font></b>
+
+57
+01:04:09,375 --> 01:04:10,791
+<b><font color='#f9feff'>Le Western States est une course</font></b>
+
+58
+01:04:10,791 --> 01:04:13,000
+<b><font color='#f9feff'>extrêmement difficile d'accès.</font></b>
+
+59
+01:04:13,833 --> 01:04:16,000
+<b><font color='#f9feff'>Seulement 360 places sont disponibles</font></b>
+
+60
+01:04:16,625 --> 01:04:19,041
+<b><font color='#f9feff'>et plusieurs milliers de personnes à travers le monde</font></b>
+
+61
+01:04:19,041 --> 01:04:20,625
+<b><font color='#f9feff'>souhaitent courir cette course chaque année.</font></b>
+
+62
+01:04:21,125 --> 01:04:22,416
+<b><font color='#f9feff'>Ainsi, pour s'inscrire à la course,</font></b>
+
+63
+01:04:22,416 --> 01:04:24,375
+<b><font color='#f9feff'>il faut soit gagner un billet à la loterie,</font></b>
+
+64
+01:04:24,791 --> 01:04:26,708
+<b><font color='#f9feff'>ce qui peut prendre jusqu'à 10 ans,</font></b>
+
+65
+01:04:27,041 --> 01:04:29,916
+<b><font color='#f9feff'>soit monter sur le podium d'une course dite golden ticket</font></b>
+
+66
+01:04:30,416 --> 01:04:31,666
+<b><font color='#f9feff'>et obtenir une entrée directe.</font></b>
+
+67
+01:04:32,166 --> 01:04:35,291
+<b><font color='#f9feff'>Une autre façon est de terminer dans le top 10 de la course elle-même,</font></b>
+
+68
+01:04:36,208 --> 01:04:38,875
+<b><font color='#f9feff'>ce qui garantit une place l'année suivante.</font></b>
+
+69
+01:04:39,208 --> 01:04:41,208
+<b><font color='#f9feff'>Les deux athlètes dont je parle sont</font></b>
+
+70
+01:04:43,250 --> 01:04:46,166
+<b><font color='#f9feff'>deux véritables légendes du trail running.</font></b>
+
+71
+01:04:46,708 --> 01:04:49,250
+<b><font color='#f9feff'>Jon est originaire d'Essex, au Royaume-Uni.</font></b>
+
+72
+01:04:49,541 --> 01:04:51,041
+<b><font color='#f9feff'>Il a 36 ans.</font></b>
+
+73
+01:04:51,666 --> 01:04:54,541
+<b><font color='#f9feff'>Il a dominé tout ce qui existe, des courses à obstacles</font></b>
+
+74
+01:04:54,541 --> 01:04:57,250
+<b><font color='#f9feff'>au sky running en passant par l'ultra trail.</font></b>
+
+75
+01:04:57,875 --> 01:05:00,416
+<b><font color='#f9feff'>Et son palmarès en trail running est tout simplement impressionnant.</font></b>
+
+76
+01:05:01,666 --> 01:05:04,250
+<b><font color='#f9feff'>Ida, elle, a 43 ans.</font></b>
+
+77
+01:05:04,250 --> 01:05:05,791
+<b><font color='#f9feff'>Elle est originaire de Kalmar, en Suède.</font></b>
+
+78
+01:05:06,166 --> 01:05:09,083
+<b><font color='#f9feff'>Elle a commencé comme athlète sur piste dans les années 2000.</font></b>
+
+79
+01:05:09,500 --> 01:05:13,750
+<b><font color='#f9feff'>Elle a remporté le NCAA 3000 mètres steeple en 2003,</font></b>
+
+80
+01:05:14,041 --> 01:05:15,666
+<b><font color='#f9feff'>et elle n'a jamais cessé de gagner.</font></b>
+
+81
+01:05:16,250 --> 01:05:18,333
+<b><font color='#f9feff'>Et deux décennies après ses années universitaires,</font></b>
+
+82
+01:05:18,333 --> 01:05:20,333
+<b><font color='#f9feff'>elle continue de concourir au plus haut niveau.</font></b>
+
+83
+01:05:21,166 --> 01:05:23,541
+<b><font color='#f9feff'>Jon a obtenu sa place à Western States en</font></b>
+
+84
+01:05:23,541 --> 01:05:27,166
+<b><font color='#f9feff'>remportant le CCC en 2023.</font></b>
+
+85
+01:05:29,166 --> 01:05:33,375
+<b><font color='#f9feff'>Et Ida a obtenu la sienne en gagnant le Canyon's 100K en 2023.</font></b>
+
+86
+01:05:34,250 --> 01:05:38,166
+<b><font color='#f9feff'>Et plus tard, elle a terminé à la septième place de la course,</font></b>
+
+87
+01:05:38,666 --> 01:05:44,250
+<b><font color='#f9feff'>Western States, ce qui lui a valu une entrée directe pour 2024.</font></b>
+
+88
+01:05:45,041 --> 01:05:49,416
+<b><font color='#f9feff'>Avec seulement 360 coureurs pouvant participer à cette course,</font></b>
+
+89
+01:05:49,791 --> 01:05:52,750
+<b><font color='#f9feff'>nous avions maintenant deux d'entre eux vivant ici en Romsdal,</font></b>
+
+90
+01:05:52,750 --> 01:05:56,708
+<b><font color='#f9feff'>s'entraînant dans ces conditions super froides, enneigées et glacées</font></b>
+
+91
+01:05:57,166 --> 01:05:58,500
+<b><font color='#f9feff'>à l'autre bout du monde.</font></b>
+
+92
+01:05:58,875 --> 01:06:01,875
+<b><font color='#f9feff'>Et j'ai pensé que cela valait la peine d'être documenté.</font></b>
+
+93
+01:06:01,875 --> 01:06:03,000
+<b><font color='#f9feff'>J'ai financé le projet par crowdfunding.</font></b>
+
+94
+01:06:03,000 --> 01:06:03,875
+<b><font color='#f9feff'>J'ai acheté du matériel,</font></b>
+
+95
+01:06:04,708 --> 01:06:06,416
+<b><font color='#f9feff'>et je me suis simplement rendu chez Jon</font></b>
+
+96
+01:06:06,416 --> 01:06:07,708
+<b><font color='#f9feff'>et j'ai commencé à filmer.</font></b>
+
+97
+01:06:08,208 --> 01:06:09,958
+<b><font color='#f9feff'>L'une de ses séances sur tapis de course,</font></b>
+
+98
+01:06:09,958 --> 01:06:11,833
+<b><font color='#f9feff'>sans vraiment savoir ce que je faisais.</font></b>
+
+99
+01:06:12,291 --> 01:06:13,916
+<b><font color='#f9feff'>Je voulais juste documenter.</font></b>
+
+100
+01:06:14,166 --> 01:06:15,958
+<b><font color='#f9feff'>Deux athlètes de Romsdal,</font></b>
+
+101
+01:06:15,958 --> 01:06:17,750
+<b><font color='#f9feff'>s'entraînant dans des conditions arctiques</font></b>
+
+102
+01:06:17,750 --> 01:06:20,291
+<b><font color='#f9feff'>pour une course de 100 miles sous la chaleur en Californie.</font></b>
+
+103
+01:06:21,083 --> 01:06:23,250
+<b><font color='#f9feff'>Comment s'entraînent-ils et quel est leur secret ?</font></b>
+
+104
+01:06:23,708 --> 01:06:24,458
+<b><font color='#f9feff'>Voyons cela.</font></b>
+
+105
+01:07:06,916 --> 01:07:09,000
+<b><font color='#f9feff'>Excellentes conditions de course dehors.</font></b>
+
+106
+01:07:22,041 --> 01:07:27,250
+<b><font color='#f9feff'>J'essaie de trouver le bon dosage, mais c'est encore très variable, donc je n'ai vraiment aucune idée.</font></b>
+
+107
+01:07:28,708 --> 01:07:30,708
+<b><font color='#f9feff'>Mais on essaie, ça a encore un goût relativement bon.</font></b>
+
+108
+01:07:35,125 --> 01:07:37,083
+<b><font color='#f9feff'>Parle-moi de l'entraînement que tu vas faire.</font></b>
+
+109
+01:07:37,583 --> 01:07:44,000
+<b><font color='#f9feff'>Un entraînement qui ressemble à, je ne sais pas, une création d'Albon où tu choisis une</font></b>
+
+110
+01:07:44,000 --> 01:07:48,458
+<b><font color='#f9feff'>vitesse et une inclinaison, puis tu cours jusqu'à ce que</font></b>
+
+111
+01:07:48,458 --> 01:07:50,750
+<b><font color='#f9feff'>ta fréquence cardiaque atteigne un certain chiffre, pour moi,</font></b>
+
+112
+01:07:50,750 --> 01:07:52,916
+<b><font color='#f9feff'>le milieu de la zone 3, donc sous le seuil.</font></b>
+
+113
+01:07:53,250 --> 01:07:56,541
+<b><font color='#f9feff'>Puis tu fais une pause, et tu recommences encore et encore pendant une heure.</font></b>
+
+114
+01:07:56,541 --> 01:08:03,875
+<b><font color='#f9feff'>Ça signifie que tous les intervalles sont plafonnés à un certain niveau d'effort.</font></b>
+
+115
+01:08:03,875 --> 01:08:07,833
+<b><font color='#f9feff'>Ça veut dire que je ne peux pas trop forcer, ce qui m'aide à rester honnête.</font></b>
+
+116
+01:08:08,708 --> 01:08:12,916
+<b><font color='#f9feff'>J'ai Western States en tête, c'est pourquoi je cours un peu plus maintenant.</font></b>
+
+117
+01:08:13,458 --> 01:08:15,541
+<b><font color='#f9feff'>Étant donné que c'est janvier, normalement je ferais juste du ski.</font></b>
+
+118
+01:08:15,875 --> 01:08:20,125
+<b><font color='#f9feff'>Mais vraiment, il s'agit juste de construire une bonne condition physique générale.</font></b>
+
+119
+01:08:20,125 --> 01:08:21,000
+<b><font color='#f9feff'>165 !</font></b>
+
+120
+01:08:21,291 --> 01:08:22,166
+<b><font color='#f9feff'>Ouais !</font></b>
+
+121
+01:08:22,166 --> 01:08:23,083
+<b><font color='#f9feff'>Allez !</font></b>
+
+122
+01:08:23,750 --> 01:08:24,416
+<b><font color='#f9feff'>166.</font></b>
+
+123
+01:08:24,541 --> 01:08:26,833
+<b><font color='#f9feff'>Si ça dépasse alors c'est...</font></b>
+
+124
+01:08:28,916 --> 01:08:30,083
+<b><font color='#f9feff'>Et ensuite tu prends une pause ?</font></b>
+
+125
+01:08:30,083 --> 01:08:31,333
+<b><font color='#f9feff'>41, 50</font></b>
+
+126
+01:08:31,791 --> 01:08:33,166
+<b><font color='#f9feff'>Ensuite je prends une pause.</font></b>
+
+127
+01:08:33,958 --> 01:08:34,958
+<b><font color='#f9feff'>Donc, 43,3</font></b>
+
+128
+01:08:35,916 --> 01:08:39,208
+<b><font color='#f9feff'>Est-ce que tu penses à tes concurrents pendant l'hiver ?</font></b>
+
+129
+01:08:39,208 --> 01:08:42,291
+<b><font color='#f9feff'>Tu es dans le Grand Nord.</font></b>
+
+130
+01:08:42,583 --> 01:08:45,833
+<b><font color='#f9feff'>Les principales personnes auxquelles je pense sont probablement Petter et Kilian parce qu'ils vivent ici donc</font></b>
+
+131
+01:08:45,833 --> 01:08:49,750
+<b><font color='#f9feff'>j'arrive à voir exactement ce qu'ils font chaque jour et à me comparer à eux.</font></b>
+
+132
+01:08:51,208 --> 01:08:54,791
+<b><font color='#f9feff'>Mais ils ne font pas Western donc ça ne devrait pas avoir autant d'importance.</font></b>
+
+133
+01:08:56,250 --> 01:08:59,291
+<b><font color='#f9feff'>Mais quant aux autres athlètes, je pense qu'il est trop tôt maintenant pour vraiment savoir dans quelle forme</font></b>
+
+134
+01:08:59,291 --> 01:09:01,083
+<b><font color='#f9feff'>et si tant est qu'ils soient en bonne forme maintenant.</font></b>
+
+135
+01:09:01,500 --> 01:09:06,166
+<b><font color='#f9feff'>Ce n'est de toute façon pas une bonne chose donc je me concentre sur mes propres affaires.</font></b>
+
+136
+01:09:07,125 --> 01:09:08,458
+<b><font color='#f9feff'>Je ne pense pas qu'il y ait vraiment tant de</font></b>
+
+137
+01:09:08,458 --> 01:09:11,416
+<b><font color='#f9feff'>Norvégiens qui sachent bien utiliser le feu.</font></b>
+
+138
+01:09:12,083 --> 01:09:16,583
+<b><font color='#f9feff'>C'est une putain de compétence en soi, c'est comme une forme d'art.</font></b>
+
+139
+01:09:17,875 --> 01:09:20,458
+<b><font color='#f9feff'>Western States.</font></b>
+
+140
+01:09:22,083 --> 01:09:24,833
+<b><font color='#f9feff'>Pourquoi penses-tu que Western States est devenu aussi grand qu'il l'est ?</font></b>
+
+141
+01:09:26,166 --> 01:09:26,666
+<b><font color='#f9feff'>Eh bien...</font></b>
+
+142
+01:09:26,666 --> 01:09:28,416
+<b><font color='#f9feff'>Il y a beaucoup de belles courses là dehors.</font></b>
+
+143
+01:09:28,416 --> 01:09:30,500
+<b><font color='#f9feff'>Oui, mais Western est la première.</font></b>
+
+144
+01:09:30,500 --> 01:09:33,750
+<b><font color='#f9feff'>C'est la première course de 100 miles jamais organisée.</font></b>
+
+145
+01:09:33,750 --> 01:09:36,416
+<b><font color='#f9feff'>L'histoire de Western States lui confère cette place.</font></b>
+
+146
+01:09:36,958 --> 01:09:39,125
+<b><font color='#f9feff'>Ce n'est pas particulièrement beau je dirais.</font></b>
+
+147
+01:09:39,125 --> 01:09:41,083
+<b><font color='#f9feff'>Il y a beaucoup d'autres courses qui sont</font></b>
+
+148
+01:09:41,083 --> 01:09:44,125
+<b><font color='#f9feff'>plus belles mais c'est ça, c'est la première.</font></b>
+
+149
+01:09:44,125 --> 01:09:49,125
+<b><font color='#f9feff'>Et c'est une course difficile parce qu'il fait chaud, parce que c'est rapide</font></b>
+
+150
+01:09:49,125 --> 01:09:54,208
+<b><font color='#f9feff'>et parce que l'histoire fait que les gens veulent y aller.</font></b>
+
+151
+01:09:54,208 --> 01:09:59,625
+<b><font color='#f9feff'>Donc au final la course attire les gens pour différentes raisons et je pense que</font></b>
+
+152
+01:09:59,625 --> 01:10:05,500
+<b><font color='#f9feff'>Western, c'est parce que c'était la première graine de la course de 100 miles.</font></b>
+
+153
+01:10:05,500 --> 01:10:10,458
+<b><font color='#f9feff'>Je dirais que c'est l'une des quatre grandes courses d'ultra</font></b>
+
+154
+01:10:10,458 --> 01:10:13,833
+<b><font color='#f9feff'>avec UTMB, Diagonale des Fous, Hardrock et Western.</font></b>
+
+155
+01:10:13,833 --> 01:10:20,125
+<b><font color='#f9feff'>Ce sont en quelque sorte les quatre grands si on compare au tennis ou autre, donc c'est l'une des</font></b>
+
+156
+01:10:20,125 --> 01:10:23,208
+<b><font color='#f9feff'>courses qui définit la carrière d'un élite.</font></b>
+
+157
+01:10:30,583 --> 01:10:32,833
+<b><font color='#f9feff'>Parle-moi de la séance d'aujourd'hui.</font></b>
+
+158
+01:10:32,833 --> 01:10:33,708
+<b><font color='#f9feff'>Oui.</font></b>
+
+159
+01:10:34,041 --> 01:10:38,208
+<b><font color='#f9feff'>Aujourd'hui, la neige n'est plus aussi belle.</font></b>
+
+160
+01:10:38,208 --> 01:10:41,666
+<b><font color='#f9feff'>Il fait chaud et il y a du vent mais nous avons une route</font></b>
+
+161
+01:10:41,666 --> 01:10:44,666
+<b><font color='#f9feff'>c'est-à-dire, on sait au moins qu'on peut faire 500 mètres.</font></b>
+
+162
+01:10:44,666 --> 01:10:48,083
+<b><font color='#f9feff'>Alors je vais retrouver Emelie et on va faire</font></b>
+
+163
+01:10:48,083 --> 01:10:52,583
+<b><font color='#f9feff'>un entraînement au seuil, un peu de tempo, faire quelques tours.</font></b>
+
+164
+01:10:56,000 --> 01:10:58,416
+<b><font color='#f9feff'>Est-ce que tu penses à Western States en arrière de ta tête quand</font></b>
+
+165
+01:10:58,416 --> 01:11:01,583
+<b><font color='#f9feff'>tu t'entraînes en ce moment ou tu cherches juste à te mettre en forme ?</font></b>
+
+166
+01:11:02,041 --> 01:11:10,291
+<b><font color='#f9feff'>Oui, mais là c'est plutôt un travail de base donc</font></b>
+
+167
+01:11:10,291 --> 01:11:16,333
+<b><font color='#f9feff'>mon entraînement est un peu différent maintenant de certaines années passées où j'avais aussi des courses de skimo</font></b>
+
+168
+01:11:16,333 --> 01:11:22,416
+<b><font color='#f9feff'>et j'ai commencé à apprendre ça et je faisais aussi la Coupe du Monde.</font></b>
+
+169
+01:11:22,416 --> 01:11:32,166
+<b><font color='#f9feff'>Alors c'était plus des séances à ski et je ne courais pas beaucoup, peut-être juste du</font></b>
+
+170
+01:11:32,166 --> 01:11:37,458
+<b><font color='#f9feff'>jogging pour maintenir la course et maintenant c'est plutôt je fais le volume à ski mais avec</font></b>
+
+171
+01:11:37,458 --> 01:11:42,375
+<b><font color='#f9feff'>beaucoup de séances de course sur tapis roulant et je cours</font></b>
+
+172
+01:11:42,375 --> 01:11:47,000
+<b><font color='#f9feff'>un peu plus régulièrement, enfin, j'ai fait les choses à l'envers.</font></b>
+
+173
+01:11:47,000 --> 01:11:49,750
+<b><font color='#f9feff'>J'ai un système spécial ici pour..</font></b>
+
+174
+01:11:49,750 --> 01:11:53,708
+<b><font color='#f9feff'>Ma première année à ski mes talons étaient</font></b>
+
+175
+01:11:53,708 --> 01:11:56,250
+<b><font color='#f9feff'>complètement détruits. C'était vraiment dégoûtant. C'était comme</font></b>
+
+176
+01:11:56,250 --> 01:12:00,958
+<b><font color='#f9feff'>des ampoules et du Compeed, et on ne pouvait pas distinguer la peau du Compeed.</font></b>
+
+177
+01:12:00,958 --> 01:12:07,375
+<b><font color='#f9feff'>Et maintenant j'ai trouvé ces super chaussettes anti-ampoules. C'est comme du silicone.</font></b>
+
+178
+01:12:07,666 --> 01:12:13,375
+<b><font color='#f9feff'>Ça aide vraiment beaucoup. Ça rend l'hiver tellement plus agréable. Maintenant je n'arrive plus à</font></b>
+
+179
+01:12:13,375 --> 01:12:18,708
+<b><font color='#f9feff'>comprendre comment j'ai pu faire autant d'heures avec ces pieds terribles chaque jour.</font></b>
+
+180
+01:12:18,708 --> 01:12:22,916
+<b><font color='#f9feff'>Il reste environ 160 jours avant Western States.</font></b>
+
+181
+01:12:22,916 --> 01:12:23,875
+<b><font color='#f9feff'>D'accord.</font></b>
+
+182
+01:12:23,875 --> 01:12:28,500
+<b><font color='#f9feff'>Je n'ai pas compté ça. Je n'ai pas de calendrier avec un compte à rebours.</font></b>
+
+183
+01:12:32,500 --> 01:12:34,625
+<b><font color='#f9feff'>Il fait encore très sombre ici en Norvège.</font></b>
+
+184
+01:12:36,166 --> 01:12:36,416
+<b><font color='#f9feff'>Oui.</font></b>
+
+185
+01:12:36,416 --> 01:12:37,041
+<b><font color='#f9feff'>Le matin.</font></b>
+
+186
+01:12:37,208 --> 01:12:41,541
+<b><font color='#f9feff'>Oui mais maintenant au moins il faisait nuit noire à cette heure-ci avant.</font></b>
+
+187
+01:12:42,125 --> 01:12:44,333
+<b><font color='#f9feff'>Maintenant c'est..</font></b>
+
+188
+01:12:44,333 --> 01:12:45,375
+<b><font color='#f9feff'>D'accord.</font></b>
+
+189
+01:12:45,833 --> 01:12:48,500
+<b><font color='#f9feff'>Je crois que c'est aussi le dernier dimanche.</font></b>
+
+190
+01:12:50,875 --> 01:12:53,000
+<b><font color='#f9feff'>Le dernier jour de soleil, le jour avec le soleil.</font></b>
+
+191
+01:12:53,000 --> 01:12:53,625
+<b><font color='#f9feff'>Oui.</font></b>
+
+192
+01:12:54,708 --> 01:12:57,750
+<b><font color='#f9feff'>Il va neiger davantage. On a vraiment besoin de plus de neige.</font></b>
+
+193
+01:13:15,083 --> 01:13:17,791
+<b><font color='#f9feff'>Super, je vais prendre mes skis légers aujourd'hui.</font></b>
+
+194
+01:13:17,791 --> 01:13:19,250
+<b><font color='#f9feff'>Combien pèsent-ils ?</font></b>
+
+195
+01:13:19,458 --> 01:13:21,583
+<b><font color='#f9feff'>Ils font..</font></b>
+
+196
+01:13:21,583 --> 01:13:26,541
+<b><font color='#f9feff'>Ils peuvent faire, ceux-là font probablement environ 800 g, mais ils peuvent faire 700 g</font></b>
+
+197
+01:13:26,541 --> 01:13:29,541
+<b><font color='#f9feff'>au minimum.</font></b>
+
+198
+01:13:30,416 --> 01:13:32,125
+<b><font color='#f9feff'>J'ai..</font></b>
+
+199
+01:13:33,625 --> 01:13:35,500
+<b><font color='#f9feff'>Le matériel d'avalanche.</font></b>
+
+200
+01:13:35,500 --> 01:13:38,791
+<b><font color='#f9feff'>Et c'est la sonde et la pelle.</font></b>
+
+201
+01:13:40,000 --> 01:13:46,833
+<b><font color='#f9feff'>Et puis je vais avoir l'émetteur-récepteur sur moi pour pouvoir le mettre.</font></b>
+
+202
+01:13:48,375 --> 01:13:53,708
+<b><font color='#f9feff'>Et puis maintenant il fait chaud. Donc je ne pense pas avoir besoin,</font></b>
+
+203
+01:13:53,708 --> 01:13:58,083
+<b><font color='#f9feff'>d'habitude j'ai des gants supplémentaires parce que mes mains sont folles.</font></b>
+
+204
+01:13:58,083 --> 01:14:01,375
+<b><font color='#f9feff'>Je pense que je vais quand même l'apporter parce que même si je pense qu'il fait chaud,</font></b>
+
+205
+01:14:01,375 --> 01:14:04,458
+<b><font color='#f9feff'>je vais, je pense que j'ai eu tellement froid</font></b>
+
+206
+01:14:04,458 --> 01:14:07,541
+<b><font color='#f9feff'>tellement qu'ils ne fonctionnent plus vraiment beaucoup.</font></b>
+
+207
+01:14:08,291 --> 01:14:10,041
+<b><font color='#f9feff'>Bonjour.</font></b>
+
+208
+01:14:10,250 --> 01:14:11,791
+<b><font color='#f9feff'>Bonjour.</font></b>
+
+209
+01:14:56,958 --> 01:14:58,083
+<b><font color='#f9feff'>C'était..</font></b>
+
+210
+01:14:58,083 --> 01:14:59,583
+<b><font color='#f9feff'>C'était un peu glacé là-dessous.</font></b>
+
+211
+01:15:03,041 --> 01:15:05,750
+<b><font color='#f9feff'>Avoir Ida comme coéquipière est assez rafraîchissant, parce que</font></b>
+
+212
+01:15:05,750 --> 01:15:07,125
+<b><font color='#f9feff'>venant des États-Unis</font></b>
+
+213
+01:15:07,125 --> 01:15:09,750
+<b><font color='#f9feff'>on rencontre beaucoup de ces gens charismatiques et extravertis,</font></b>
+
+214
+01:15:09,750 --> 01:15:12,375
+<b><font color='#f9feff'>des gens pétillants, et Ida</font></b>
+
+215
+01:15:12,375 --> 01:15:15,000
+<b><font color='#f9feff'>elle est vraiment presque comme une assassin.</font></b>
+
+216
+01:15:15,000 --> 01:15:17,416
+<b><font color='#f9feff'>Elle est très dévouée à son art.</font></b>
+
+217
+01:15:17,416 --> 01:15:18,625
+<b><font color='#f9feff'>Elle est au point</font></b>
+
+218
+01:15:18,625 --> 01:15:22,541
+<b><font color='#f9feff'>et elle nous fait tous un peu repenser ce qui est possible.</font></b>
+
+219
+01:15:22,541 --> 01:15:26,083
+<b><font color='#f9feff'>Là où on pourrait avoir une session incroyable et moi je veux aller me reposer au bord de la piscine, elle dit</font></b>
+
+220
+01:15:26,083 --> 01:15:28,208
+<b><font color='#f9feff'>"Hé, je vais à la salle de sport maintenant"</font></b>
+
+221
+01:15:28,208 --> 01:15:29,583
+<b><font color='#f9feff'>Et genre "hé, on n'est pas censés récupérer ?"</font></b>
+
+222
+01:15:29,583 --> 01:15:31,541
+<b><font color='#f9feff'>Et elle répond "c'est de la récupération active".</font></b>
+
+223
+01:15:31,541 --> 01:15:34,166
+<b><font color='#f9feff'>Donc elle nous pousse toujours à faire plus.</font></b>
+
+224
+01:15:34,166 --> 01:15:37,166
+<b><font color='#f9feff'>Pas de façon excessive, mais de façon réfléchie.</font></b>
+
+225
+01:15:37,166 --> 01:15:41,458
+<b><font color='#f9feff'>Et j'apprécie vraiment qu'elle soit prête à trouver ses limites.</font></b>
+
+226
+01:15:41,458 --> 01:15:42,333
+<b><font color='#f9feff'>Et</font></b>
+
+227
+01:15:42,333 --> 01:15:43,750
+<b><font color='#f9feff'>elle ne laissera rien au hasard.</font></b>
+
+228
+01:15:43,750 --> 01:15:45,583
+<b><font color='#f9feff'>Et j'admire vraiment ça.</font></b>
+
+229
+01:15:54,250 --> 01:15:57,708
+<b><font color='#f9feff'>J'ai un entraînement standard cet hiver</font></b>
+
+230
+01:15:57,708 --> 01:16:00,750
+<b><font color='#f9feff'>avec 6 fois 6 minutes.</font></b>
+
+231
+01:16:00,750 --> 01:16:06,333
+<b><font color='#f9feff'>J'en fais trois à 10% et trois à plat.</font></b>
+
+232
+01:16:06,333 --> 01:16:10,000
+<b><font color='#f9feff'>Comment ton corps se sent-il après une dure session de skimo ?</font></b>
+
+233
+01:16:10,000 --> 01:16:12,958
+<b><font color='#f9feff'>Comment tu te sens en montant sur le tapis de course ensuite ?</font></b>
+
+234
+01:16:12,958 --> 01:16:15,875
+<b><font color='#f9feff'>Ça ne se sent pas très bien, on est un peu</font></b>
+
+235
+01:16:15,875 --> 01:16:20,916
+<b><font color='#f9feff'>fatigué au départ, mais en général une fois lancé ça va, mais</font></b>
+
+236
+01:16:20,916 --> 01:16:23,416
+<b><font color='#f9feff'>je veux dire, c'est</font></b>
+
+237
+01:16:23,416 --> 01:16:25,458
+<b><font color='#f9feff'>ce n'est rien de</font></b>
+
+238
+01:16:25,458 --> 01:16:27,416
+<b><font color='#f9feff'>rien de spécial comme entraînement.</font></b>
+
+239
+01:16:27,416 --> 01:16:31,041
+<b><font color='#f9feff'>Maintenant c'est plutôt pour avancer les choses</font></b>
+
+240
+01:16:31,041 --> 01:16:34,583
+<b><font color='#f9feff'>et ensuite je fais un peu plus de course de qualité</font></b>
+
+241
+01:16:34,583 --> 01:16:38,208
+<b><font color='#f9feff'>plus tard au printemps.</font></b>
+
+242
+01:16:43,791 --> 01:16:44,916
+<b><font color='#f9feff'>Comment est-ce que ça a commencé ?</font></b>
+
+243
+01:16:44,916 --> 01:16:46,708
+<b><font color='#f9feff'>C'est une très bonne histoire.</font></b>
+
+244
+01:16:46,708 --> 01:16:48,875
+<b><font color='#f9feff'>Je pense que la plupart des gens savent que bien avant</font></b>
+
+245
+01:16:48,875 --> 01:16:50,916
+<b><font color='#f9feff'>qu'il y ait la course à pied Western States,</font></b>
+
+246
+01:16:51,458 --> 01:16:54,250
+<b><font color='#f9feff'>il y avait une course hippique, la Tevis Cup,</font></b>
+
+247
+01:16:54,250 --> 01:16:56,458
+<b><font color='#f9feff'>couvrant une grande partie du même sentier</font></b>
+
+248
+01:16:56,458 --> 01:16:58,625
+<b><font color='#f9feff'>que celui que la course emprunte aujourd'hui.</font></b>
+
+249
+01:16:58,833 --> 01:17:00,625
+<b><font color='#f9feff'>La Tevis Cup existe toujours en tant que course.</font></b>
+
+250
+01:17:01,083 --> 01:17:04,833
+<b><font color='#f9feff'>Et en 1974, un jeune homme nommé Gordy Ainsleigh</font></b>
+
+251
+01:17:04,833 --> 01:17:07,166
+<b><font color='#f9feff'>devait monter son cheval dans la course.</font></b>
+
+252
+01:17:07,708 --> 01:17:10,833
+<b><font color='#f9feff'>Et à sa grande surprise, son cheval s'est mis à boiter</font></b>
+
+253
+01:17:10,833 --> 01:17:12,458
+<b><font color='#f9feff'>quelques jours avant.</font></b>
+
+254
+01:17:12,458 --> 01:17:15,916
+<b><font color='#f9feff'>Et quelques-uns de ses amis l'ont défié d'essayer de la courir</font></b>
+
+255
+01:17:15,916 --> 01:17:17,291
+<b><font color='#f9feff'>plutôt que de monter à cheval.</font></b>
+
+256
+01:17:17,750 --> 01:17:19,916
+<b><font color='#f9feff'>Et Gordy, étant jeune et idéaliste,</font></b>
+
+257
+01:17:19,916 --> 01:17:22,041
+<b><font color='#f9feff'>a relevé le défi et a terminé la course</font></b>
+
+258
+01:17:22,041 --> 01:17:23,500
+<b><font color='#f9feff'>en un peu moins de 24 heures.</font></b>
+
+259
+01:17:24,250 --> 01:17:26,833
+<b><font color='#f9feff'>L'année suivante, il a convaincu quelques-uns de ses amis</font></b>
+
+260
+01:17:26,833 --> 01:17:28,083
+<b><font color='#f9feff'>de le faire.</font></b>
+
+261
+01:17:28,083 --> 01:17:31,875
+<b><font color='#f9feff'>Et vers 1980, il y avait quelques centaines de personnes</font></b>
+
+262
+01:17:31,958 --> 01:17:33,708
+<b><font color='#f9feff'>qui la couraient, et peu après,</font></b>
+
+263
+01:17:33,708 --> 01:17:34,625
+<b><font color='#f9feff'>ils ont dû organiser une loterie.</font></b>
+
+264
+01:17:34,625 --> 01:17:37,250
+<b><font color='#f9feff'>Donc ça a commencé petit et ça a grandi.</font></b>
+
+265
+01:17:37,458 --> 01:17:40,375
+<b><font color='#f9feff'>Et c'est cette histoire et ce lien</font></b>
+
+266
+01:17:40,583 --> 01:17:44,083
+<b><font color='#f9feff'>des années 70 à aujourd'hui qui, je crois, rend la course</font></b>
+
+267
+01:17:44,583 --> 01:17:46,041
+<b><font color='#f9feff'>vraiment unique et spéciale</font></b>
+
+268
+01:17:46,375 --> 01:17:48,250
+<b><font color='#f9feff'>dans le monde des ultra-marathons.</font></b>
+
+269
+01:17:51,250 --> 01:17:54,250
+<b><font color='#f9feff'>2010 était mon premier Western States.</font></b>
+
+270
+01:17:54,250 --> 01:17:59,208
+<b><font color='#f9feff'>Et c'était en quelque sorte, je débutais ma carrière.</font></b>
+
+271
+01:17:59,500 --> 01:18:03,166
+<b><font color='#f9feff'>Je ne me suis pas vraiment intéressé à ce que c'était.</font></b>
+
+272
+01:18:03,166 --> 01:18:05,916
+<b><font color='#f9feff'>Pour moi c'était comme, c'est juste cent miles,</font></b>
+
+273
+01:18:05,916 --> 01:18:10,208
+<b><font color='#f9feff'>donc je fais mes trucs ici et j'arrive juste deux jours avant la course.</font></b>
+
+274
+01:18:10,583 --> 01:18:13,791
+<b><font color='#f9feff'>Et en fait dix jours avant le Western States j'ai fait la traversée des Pyrénées,</font></b>
+
+275
+01:18:13,791 --> 01:18:16,791
+<b><font color='#f9feff'>donc huit jours, 800 kilomètres.</font></b>
+
+276
+01:18:16,791 --> 01:18:20,791
+<b><font color='#f9feff'>J'ai pris environ quatre ou cinq jours de repos puis j'ai voyagé aux États-Unis,</font></b>
+
+277
+01:18:20,791 --> 01:18:22,791
+<b><font color='#f9feff'>j'étais là deux jours et j'ai fait la course.</font></b>
+
+278
+01:18:22,791 --> 01:18:24,583
+<b><font color='#f9feff'>Je n'avais pas apporté d'eau.</font></b>
+
+279
+01:18:24,583 --> 01:18:27,208
+<b><font color='#f9feff'>Je comptais sur les ravitaillements pour boire un peu d'eau.</font></b>
+
+280
+01:18:27,583 --> 01:18:30,375
+<b><font color='#f9feff'>Donc voilà, je me suis complètement effondré.</font></b>
+
+281
+01:18:30,375 --> 01:18:38,666
+<b><font color='#f9feff'>Après 100k, nous courions ensemble en tête avec Jeff et Anton.</font></b>
+
+282
+01:18:38,666 --> 01:18:41,041
+<b><font color='#f9feff'>Et j'ai eu des crampes dans tout le corps.</font></b>
+
+283
+01:18:41,041 --> 01:18:46,833
+<b><font color='#f9feff'>Les 60 derniers kilomètres, j'avais des crampes partout, je tombais par terre,</font></b>
+
+284
+01:18:46,833 --> 01:18:49,708
+<b><font color='#f9feff'>je m'étirais, je courais 100 mètres, je tombais encore.</font></b>
+
+285
+01:18:49,708 --> 01:18:51,333
+<b><font color='#f9feff'>C'était très difficile, mais j'ai beaucoup appris.</font></b>
+
+286
+01:18:51,333 --> 01:18:53,833
+<b><font color='#f9feff'>J'ai appris que j'avais fondamentalement besoin de porter de l'eau.</font></b>
+
+287
+01:18:53,833 --> 01:18:58,333
+<b><font color='#f9feff'>Donc l'année suivante, je n'ai pas fait une grande préparation, je dirais.</font></b>
+
+288
+01:18:58,333 --> 01:19:01,041
+<b><font color='#f9feff'>Je m'entraînais un peu.</font></b>
+
+289
+01:19:01,041 --> 01:19:07,041
+<b><font color='#f9feff'>J'étais encore dans les Alpes, à faire du ski-alpinisme et d'autres choses.</font></b>
+
+290
+01:19:07,041 --> 01:19:11,291
+<b><font color='#f9feff'>J'ai fait quelques courses par temps un peu plus chaud.</font></b>
+
+291
+01:19:11,291 --> 01:19:15,000
+<b><font color='#f9feff'>Et puis je me suis rendu là-bas une semaine avant pour pouvoir m'acclimater un peu à la chaleur</font></b>
+
+292
+01:19:15,000 --> 01:19:17,500
+<b><font color='#f9feff'>et essentiellement emporter de l'eau pendant la course et prendre les choses très calmement</font></b>
+
+293
+01:19:17,500 --> 01:19:23,000
+<b><font color='#f9feff'>et simplement essayer de gérer l'allure pour ne pas surchauffer.</font></b>
+
+294
+01:19:24,208 --> 01:19:26,333
+<b><font color='#f9feff'>Pour vraiment bien faire aux Western States,</font></b>
+
+295
+01:19:26,333 --> 01:19:28,083
+<b><font color='#f9feff'>et en particulier pour gagner les Western States,</font></b>
+
+296
+01:19:28,083 --> 01:19:30,250
+<b><font color='#f9feff'>il faut être un athlète très particulier</font></b>
+
+297
+01:19:30,250 --> 01:19:32,916
+<b><font color='#f9feff'>car vous avez besoin d'une combinaison de différentes qualités,</font></b>
+
+298
+01:19:32,916 --> 01:19:35,916
+<b><font color='#f9feff'>évidemment la condition physique, c'est non négociable.</font></b>
+
+299
+01:19:35,916 --> 01:19:38,625
+<b><font color='#f9feff'>Il faut être en forme, il faut être préparé à la chaleur,</font></b>
+
+300
+01:19:38,625 --> 01:19:41,125
+<b><font color='#f9feff'>il faut être préparé pour les descentes éprouvantes,</font></b>
+
+301
+01:19:41,125 --> 01:19:43,500
+<b><font color='#f9feff'>les canyons, tous ces passages clés.</font></b>
+
+302
+01:19:43,750 --> 01:19:46,041
+<b><font color='#f9feff'>Mais en plus de tout cela,</font></b>
+
+303
+01:19:46,041 --> 01:19:48,250
+<b><font color='#f9feff'>il faut être quelqu'un capable de gérer ses émotions</font></b>
+
+304
+01:19:48,250 --> 01:19:51,458
+<b><font color='#f9feff'>car je pense sincèrement que n'importe quel athlète</font></b>
+
+305
+01:19:51,458 --> 01:19:54,333
+<b><font color='#f9feff'>traverse ces montagnes russes émotionnelles</font></b>
+
+306
+01:19:54,333 --> 01:19:56,583
+<b><font color='#f9feff'>un peu comme le profil du parcours lui-même,</font></b>
+
+307
+01:19:56,583 --> 01:19:58,166
+<b><font color='#f9feff'>qui plonge dans ces profondes vallées</font></b>
+
+308
+01:19:58,166 --> 01:19:59,541
+<b><font color='#f9feff'>et s'élève vers ces hauts sommets.</font></b>
+
+309
+01:19:59,541 --> 01:20:02,000
+<b><font color='#f9feff'>Et être capable d'avoir le contrôle émotionnel</font></b>
+
+310
+01:20:02,000 --> 01:20:04,125
+<b><font color='#f9feff'>pour gérer cela, sans se laisser déborder,</font></b>
+
+311
+01:20:04,125 --> 01:20:06,458
+<b><font color='#f9feff'>sans trop s'emballer ou tomber dans un gouffre</font></b>
+
+312
+01:20:06,458 --> 01:20:07,500
+<b><font color='#f9feff'>dont on ne peut pas sortir.</font></b>
+
+313
+01:20:07,500 --> 01:20:09,416
+<b><font color='#f9feff'>Il faut donc un profil rare.</font></b>
+
+314
+01:20:09,416 --> 01:20:11,666
+<b><font color='#f9feff'>Et ce que j'ai observé en m'entraînant avec Ida,</font></b>
+
+315
+01:20:11,666 --> 01:20:12,708
+<b><font color='#f9feff'>en étant dans des camps avec elle,</font></b>
+
+316
+01:20:12,708 --> 01:20:15,750
+<b><font color='#f9feff'>je pense qu'elle possède tous ces éléments</font></b>
+
+317
+01:20:15,750 --> 01:20:17,166
+<b><font color='#f9feff'>pour passer une excellente journée là-bas.</font></b>
+
+318
+01:20:17,166 --> 01:20:18,916
+<b><font color='#f9feff'>Et je suis enthousiaste du fait que</font></b>
+
+319
+01:20:18,916 --> 01:20:20,791
+<b><font color='#f9feff'>l'année dernière était son premier 100 miles.</font></b>
+
+320
+01:20:20,791 --> 01:20:22,291
+<b><font color='#f9feff'>C'était son premier 100 miles.</font></b>
+
+321
+01:20:22,291 --> 01:20:24,041
+<b><font color='#f9feff'>C'était son premier Western States.</font></b>
+
+322
+01:20:24,291 --> 01:20:26,000
+<b><font color='#f9feff'>Et elle a beaucoup appris.</font></b>
+
+323
+01:20:26,000 --> 01:20:28,458
+<b><font color='#f9feff'>Nous avons terminé, elle n'était qu'à deux minutes</font></b>
+
+324
+01:20:28,458 --> 01:20:29,791
+<b><font color='#f9feff'>du record Masters.</font></b>
+
+325
+01:20:29,791 --> 01:20:31,166
+<b><font color='#f9feff'>Et j'aurais aimé le savoir</font></b>
+
+326
+01:20:31,166 --> 01:20:32,500
+<b><font color='#f9feff'>parce que je l'aurais poussée davantage,</font></b>
+
+327
+01:20:32,500 --> 01:20:35,166
+<b><font color='#f9feff'>mais je pense qu'elle aborde cette année</font></b>
+
+328
+01:20:35,166 --> 01:20:37,958
+<b><font color='#f9feff'>avec plus de confiance, plus d'expérience,</font></b>
+
+329
+01:20:37,958 --> 01:20:40,250
+<b><font color='#f9feff'>plus de gratitude envers cet environnement dans son ensemble</font></b>
+
+330
+01:20:40,250 --> 01:20:41,333
+<b><font color='#f9feff'>et l'expérience.</font></b>
+
+331
+01:20:41,333 --> 01:20:42,750
+<b><font color='#f9feff'>Et je suis vraiment impatient de voir</font></b>
+
+332
+01:20:42,750 --> 01:20:44,958
+<b><font color='#f9feff'>ce qui est potentiellement possible là-bas.</font></b>
+
+333
+01:20:45,500 --> 01:20:48,583
+<b><font color='#f9feff'>La plupart des gens divisent le parcours en quatre parties :</font></b>
+
+334
+01:20:48,875 --> 01:20:50,833
+<b><font color='#f9feff'>Les hautes terres,</font></b>
+
+335
+01:20:50,833 --> 01:20:52,541
+<b><font color='#f9feff'>les canyons,</font></b>
+
+336
+01:20:52,541 --> 01:20:55,208
+<b><font color='#f9feff'>la course vers la rivière, qu'on appelle Cal Street,</font></b>
+
+337
+01:20:55,208 --> 01:20:56,833
+<b><font color='#f9feff'>et les trente derniers kilomètres.</font></b>
+
+338
+01:20:57,291 --> 01:20:59,166
+<b><font color='#f9feff'>Il faut essentiellement courir un 50K</font></b>
+
+339
+01:20:59,166 --> 01:21:02,625
+<b><font color='#f9feff'>depuis le départ ici à Olympic Valley jusqu'à Robinson Flat.</font></b>
+
+340
+01:21:02,625 --> 01:21:05,083
+<b><font color='#f9feff'>La majeure partie est au-dessus de 1 800 mètres d'altitude,</font></b>
+
+341
+01:21:05,083 --> 01:21:07,791
+<b><font color='#f9feff'>2 000 mètres au-dessus du niveau de la mer.</font></b>
+
+342
+01:21:07,791 --> 01:21:11,083
+<b><font color='#f9feff'>Certaines années il y a de la neige, souvent c'est humide,</font></b>
+
+343
+01:21:11,333 --> 01:21:14,125
+<b><font color='#f9feff'>des flaques et des traversées de ruisseaux, etc.</font></b>
+
+344
+01:21:14,125 --> 01:21:17,125
+<b><font color='#f9feff'>Donc dans cette première section, il ne faut pas partir trop fort.</font></b>
+
+345
+01:21:17,125 --> 01:21:19,208
+<b><font color='#f9feff'>La deuxième est un autre 50K,</font></b>
+
+346
+01:21:19,208 --> 01:21:21,583
+<b><font color='#f9feff'>essentiellement de Robinson Flat à Foresthill.</font></b>
+
+347
+01:21:21,583 --> 01:21:23,333
+<b><font color='#f9feff'>Elle traverse trois canyons,</font></b>
+
+348
+01:21:23,333 --> 01:21:26,666
+<b><font color='#f9feff'>Deadwood Canyon, El Dorado Canyon et Volcano Canyon.</font></b>
+
+349
+01:21:26,666 --> 01:21:29,583
+<b><font color='#f9feff'>Beaucoup de gens considèrent ça comme le cœur de la course.</font></b>
+
+350
+01:21:30,000 --> 01:21:32,458
+<b><font color='#f9feff'>Traverser ces trois canyons va vraiment...</font></b>
+
+351
+01:21:32,458 --> 01:21:34,541
+<b><font color='#f9feff'>Disons simplement que votre équipe pourrait vous voir</font></b>
+
+352
+01:21:34,541 --> 01:21:36,750
+<b><font color='#f9feff'>dans un certain état à Robinson Flat,</font></b>
+
+353
+01:21:36,750 --> 01:21:38,958
+<b><font color='#f9feff'>vous allez avoir l'air radicalement différent</font></b>
+
+354
+01:21:38,958 --> 01:21:42,458
+<b><font color='#f9feff'>50 kilomètres plus tard quand vous arrivez à Foresthill</font></b>
+
+355
+01:21:42,458 --> 01:21:44,250
+<b><font color='#f9feff'>après avoir terminé Volcano Canyon.</font></b>
+
+356
+01:21:44,791 --> 01:21:46,583
+<b><font color='#f9feff'>Est-ce qu'il fait très chaud dans les canyons ?</font></b>
+
+357
+01:21:46,916 --> 01:21:48,000
+<b><font color='#f9feff'>Ce n'était pas si terrible.</font></b>
+
+358
+01:21:48,000 --> 01:21:49,166
+<b><font color='#f9feff'>Pas aussi mauvais que je le pensais.</font></b>
+
+359
+01:21:49,166 --> 01:21:50,541
+<b><font color='#f9feff'>Tu veux de l'eau ? Autre chose ?</font></b>
+
+360
+01:21:50,541 --> 01:21:52,125
+<b><font color='#f9feff'>Je crois que ça va.</font></b>
+
+361
+01:22:05,416 --> 01:22:07,833
+<b><font color='#f9feff'>California Street, la troisième section,</font></b>
+
+362
+01:22:07,833 --> 01:22:11,291
+<b><font color='#f9feff'>fait presque 26 kilomètres quasi entièrement en descente.</font></b>
+
+363
+01:22:11,291 --> 01:22:13,291
+<b><font color='#f9feff'>C'est un très beau single track.</font></b>
+
+364
+01:22:13,291 --> 01:22:16,458
+<b><font color='#f9feff'>On descend lentement et progressivement</font></b>
+
+365
+01:22:16,458 --> 01:22:20,083
+<b><font color='#f9feff'>vers l'American River, que l'on traverse de façon emblématique</font></b>
+
+366
+01:22:20,083 --> 01:22:21,916
+<b><font color='#f9feff'>grâce à un câble.</font></b>
+
+367
+01:22:21,916 --> 01:22:23,708
+<b><font color='#f9feff'>Et ces derniers 32 kilomètres,</font></b>
+
+368
+01:22:23,708 --> 01:22:28,208
+<b><font color='#f9feff'>si vous avez bien préparé et bien entraîné,</font></b>
+
+369
+01:22:28,208 --> 01:22:30,666
+<b><font color='#f9feff'>ces derniers 32 kilomètres constituent la section la plus courue</font></b>
+
+370
+01:22:30,666 --> 01:22:34,083
+<b><font color='#f9feff'>du parcours et peuvent vraiment faire ou défaire une course.</font></b>
+
+371
+01:22:34,250 --> 01:22:39,250
+<b><font color='#f9feff'>Plusieurs des parties les plus difficiles de la course,</font></b>
+
+372
+01:22:39,250 --> 01:22:42,500
+<b><font color='#f9feff'>les canyons et California Street,</font></b>
+
+373
+01:22:42,500 --> 01:22:50,250
+<b><font color='#f9feff'>sont des parois de canyon exposées, plutôt poussiéreuses.</font></b>
+
+374
+01:22:50,250 --> 01:22:53,291
+<b><font color='#f9feff'>Et dans les jours précédant la course,</font></b>
+
+375
+01:22:53,291 --> 01:22:57,291
+<b><font color='#f9feff'>le soleil tape sans relâche et préchauffe presque</font></b>
+
+376
+01:22:57,291 --> 01:23:01,208
+<b><font color='#f9feff'>comme on préchauffe une pierre à pizza dans un four.</font></b>
+
+377
+01:23:01,208 --> 01:23:04,041
+<b><font color='#f9feff'>Donc quand on court ces sections,</font></b>
+
+378
+01:23:04,041 --> 01:23:06,125
+<b><font color='#f9feff'>et je l'ai ressenti, je l'ai ressenti pas plus tard qu'avant-hier,</font></b>
+
+379
+01:23:06,125 --> 01:23:08,166
+<b><font color='#f9feff'>j'ai fait un petit run quand j'étais à Auburn</font></b>
+
+380
+01:23:08,166 --> 01:23:11,375
+<b><font color='#f9feff'>avant de venir ici, on peut sentir la chaleur monter,</font></b>
+
+381
+01:23:11,375 --> 01:23:14,583
+<b><font color='#f9feff'>qui monte littéralement le long des jambes en plus de descendre d'en haut.</font></b>
+
+382
+01:23:21,833 --> 01:23:25,666
+<b><font color='#f9feff'>Je suis donc actuellement à 38,6°C,</font></b>
+
+383
+01:23:25,666 --> 01:23:27,333
+<b><font color='#f9feff'>ce qui correspond à ma zone d'entraînement à la chaleur.</font></b>
+
+384
+01:23:28,041 --> 01:23:31,416
+<b><font color='#f9feff'>Mais mon indice de contrainte thermique, qui est la comparaison entre</font></b>
+
+385
+01:23:31,416 --> 01:23:34,208
+<b><font color='#f9feff'>la température de mon corps et ma température interne,</font></b>
+
+386
+01:23:34,208 --> 01:23:35,666
+<b><font color='#f9feff'>n'est que de un.</font></b>
+
+387
+01:23:35,666 --> 01:23:37,666
+<b><font color='#f9feff'>Et il devrait plutôt être autour de cinq.</font></b>
+
+388
+01:23:37,666 --> 01:23:39,416
+<b><font color='#f9feff'>C'est pourquoi les gens pensent : « J'ai eu si chaud et transpiré</font></b>
+
+389
+01:23:39,416 --> 01:23:40,500
+<b><font color='#f9feff'>sur le tapis de course »</font></b>
+
+390
+01:23:40,500 --> 01:23:42,166
+<b><font color='#f9feff'>« j'ai fait de l'entraînement à la chaleur », mais en réalité</font></b>
+
+391
+01:23:42,708 --> 01:23:45,041
+<b><font color='#f9feff'>votre corps ne travaille pas si dur pour se refroidir</font></b>
+
+392
+01:23:45,041 --> 01:23:47,166
+<b><font color='#f9feff'>parce que votre peau est relativement fraîche.</font></b>
+
+393
+01:23:47,166 --> 01:23:49,208
+<b><font color='#f9feff'>Il faut donc avoir une température cutanée élevée</font></b>
+
+394
+01:23:49,958 --> 01:23:53,333
+<b><font color='#f9feff'>et une température interne élevée.</font></b>
+
+395
+01:23:53,333 --> 01:23:56,291
+<b><font color='#f9feff'>Alors maintenant on va essayer de faire monter l'indice de contrainte thermique</font></b>
+
+396
+01:23:56,291 --> 01:23:59,208
+<b><font color='#f9feff'>ainsi que la température interne.</font></b>
+
+397
+01:24:00,833 --> 01:24:05,000
+<b><font color='#f9feff'>Mais pas trop chaud, car ça vous épuiserait vraiment</font></b>
+
+398
+01:24:06,166 --> 01:24:09,000
+<b><font color='#f9feff'>et vous ne voudriez plus refaire la séance la prochaine fois.</font></b>
+
+399
+01:24:19,000 --> 01:24:20,625
+<b><font color='#f9feff'>Normalement, je regarderais un film.</font></b>
+
+400
+01:24:20,625 --> 01:24:21,541
+<b><font color='#f9feff'>Ah bon ?</font></b>
+
+401
+01:24:21,958 --> 01:24:23,625
+<b><font color='#f9feff'>Maintenant tu fais un film.</font></b>
+
+402
+01:24:25,416 --> 01:24:26,750
+<b><font color='#f9feff'>Plutôt ennuyeux</font></b>
+
+403
+01:24:26,750 --> 01:24:28,500
+<b><font color='#f9feff'>pour la majorité des gens.</font></b>
+
+404
+01:24:28,500 --> 01:24:30,333
+<b><font color='#f9feff'>Ce n'est pas exactement..</font></b>
+
+405
+01:24:31,541 --> 01:24:35,916
+<b><font color='#f9feff'>À propos de quelque chose qui intéresse la plupart des gens.</font></b>
+
+406
+01:24:35,916 --> 01:24:38,708
+<b><font color='#f9feff'>La plupart des gens trouveraient ça vraiment bizarre, c'est certain.</font></b>
+
+407
+01:24:46,416 --> 01:24:49,250
+<b><font color='#f9feff'>Peu importe ce que tu veux faire, Ida peut être là.</font></b>
+
+408
+01:24:49,250 --> 01:24:54,416
+<b><font color='#f9feff'>Si tu veux t'entraîner vite pendant de nombreuses heures, Ida peut être là.</font></b>
+
+409
+01:24:54,416 --> 01:24:56,916
+<b><font color='#f9feff'>Elle ira à son rythme, en poussant, poussant, poussant.</font></b>
+
+410
+01:24:56,916 --> 01:25:02,583
+<b><font color='#f9feff'>Si tu veux faire une séance sur piste, Ida sera là à faire les tempos.</font></b>
+
+411
+01:25:02,583 --> 01:25:05,125
+<b><font color='#f9feff'>Si tu veux faire une longue journée de sept heures</font></b>
+
+412
+01:25:05,125 --> 01:25:08,125
+<b><font color='#f9feff'>à faire des choses techniques en montagne, elle suivra.</font></b>
+
+413
+01:25:08,125 --> 01:25:12,208
+<b><font color='#f9feff'>Elle peut aller partout. C'est un vrai tracteur.</font></b>
+
+414
+01:25:12,208 --> 01:25:16,416
+<b><font color='#f9feff'>Elle peut aller partout, peu importe la difficulté, peu importe la vitesse.</font></b>
+
+415
+01:25:19,250 --> 01:25:21,625
+<b><font color='#f9feff'>Et puis après une demi-heure quand la température monte,</font></b>
+
+416
+01:25:21,625 --> 01:25:22,875
+<b><font color='#f9feff'>Tu peux enlever celle-là.</font></b>
+
+417
+01:25:23,208 --> 01:25:25,666
+<b><font color='#f9feff'>Tu veux emprunter une autre veste aussi ?</font></b>
+
+418
+01:25:26,125 --> 01:25:26,916
+<b><font color='#f9feff'>Oui, bien sûr.</font></b>
+
+419
+01:25:26,916 --> 01:25:31,291
+<b><font color='#f9feff'>Parce que celle-ci, j'ai à peine transpiré dedans car elle allait par-dessus tout le reste.</font></b>
+
+420
+01:25:31,666 --> 01:25:34,916
+<b><font color='#f9feff'>Ça semble être une belle veste à abîmer.</font></b>
+
+421
+01:25:35,291 --> 01:25:39,166
+<b><font color='#f9feff'>Mais tant que tu as l'impression de ne pas mourir, tu iras probablement bien.</font></b>
+
+422
+01:25:39,166 --> 01:25:42,125
+<b><font color='#f9feff'>Et alors ici c'est ta température réelle.</font></b>
+
+423
+01:25:42,125 --> 01:25:45,291
+<b><font color='#f9feff'>Et cette chose ici est l'indice de contrainte thermique.</font></b>
+
+424
+01:26:25,750 --> 01:26:29,583
+<b><font color='#f9feff'>Voici ton, avant que j'oublie.</font></b>
+
+425
+01:26:29,583 --> 01:26:32,708
+<b><font color='#f9feff'>Sinon ça resterait juste dans la voiture.</font></b>
+
+426
+01:26:37,458 --> 01:26:40,708
+<b><font color='#f9feff'>Je suis tellement prête, il fait vraiment froid à rester immobile.</font></b>
+
+427
+01:26:41,250 --> 01:26:43,416
+<b><font color='#f9feff'>J'en aurai probablement besoin aujourd'hui.</font></b>
+
+428
+01:26:44,583 --> 01:26:46,416
+<b><font color='#f9feff'>C'est l'émetteur-récepteur.</font></b>
+
+429
+01:26:54,750 --> 01:26:56,125
+<b><font color='#f9feff'>Tu prends les skis légers ?</font></b>
+
+430
+01:26:56,125 --> 01:26:56,916
+<b><font color='#f9feff'>Quoi ?</font></b>
+
+431
+01:26:57,250 --> 01:26:57,875
+<b><font color='#f9feff'>Non !</font></b>
+
+432
+01:26:59,708 --> 01:27:02,583
+<b><font color='#f9feff'>Emelie, c'est pas juste !</font></b>
+
+433
+01:27:05,750 --> 01:27:06,750
+<b><font color='#f9feff'>Bonjour.</font></b>
+
+434
+01:27:07,333 --> 01:27:07,708
+<b><font color='#f9feff'>Bonjour.</font></b>
+
+435
+01:27:09,500 --> 01:27:11,000
+<b><font color='#f9feff'>Longue séance ?</font></b>
+
+436
+01:27:11,000 --> 01:27:12,750
+<b><font color='#f9feff'>Ça va être une longue journée, oui.</font></b>
+
+437
+01:27:12,750 --> 01:27:14,000
+<b><font color='#f9feff'>Bonne journée.</font></b>
+
+438
+01:27:40,041 --> 01:27:47,000
+<b><font color='#f9feff'>Je viens de monter 4 000 mètres ici.</font></b>
+
+439
+01:27:47,000 --> 01:27:51,375
+<b><font color='#f9feff'>Le soleil brille et nous n'avons pas un seul nuage aujourd'hui.</font></b>
+
+440
+01:27:51,833 --> 01:27:53,875
+<b><font color='#f9feff'>L'un des..</font></b>
+
+441
+01:27:54,166 --> 01:28:01,625
+<b><font color='#f9feff'>C'est comme de longues sorties d'entraînement tellement agréables, comme le meilleur moment tout au long.</font></b>
+
+442
+01:28:02,000 --> 01:28:05,708
+<b><font color='#f9feff'>C'est vraiment une si belle journée.</font></b>
+
+443
+01:28:17,458 --> 01:28:24,000
+<b><font color='#f9feff'>Six heures passent vite en se baladant simplement au soleil.</font></b>
+
+444
+01:28:24,000 --> 01:28:27,750
+<b><font color='#f9feff'>S'entraîner un peu à la chaleur pour Western States aussi.</font></b>
+
+445
+01:28:27,750 --> 01:28:32,250
+<b><font color='#f9feff'>C'est un peu mon style. Je suis un peu en surchauffe à chaque montée.</font></b>
+
+446
+01:28:32,250 --> 01:28:33,875
+<b><font color='#f9feff'>Je pense que c'est bon pour moi.</font></b>
+
+447
+01:28:34,291 --> 01:28:39,708
+<b><font color='#f9feff'>Et puis je ne prends jamais la peine d'enfiler une veste à la descente,</font></b>
+
+448
+01:28:39,708 --> 01:28:42,500
+<b><font color='#f9feff'>donc je me refroidis un peu.</font></b>
+
+449
+01:28:42,500 --> 01:28:44,958
+<b><font color='#f9feff'>Et ça me fait gagner du temps aussi.</font></b>
+
+450
+01:28:47,041 --> 01:28:52,375
+<b><font color='#f9feff'>Voici donc tous les sommets que nous avons faits aujourd'hui.</font></b>
+
+451
+01:28:52,375 --> 01:28:54,458
+<b><font color='#f9feff'>Galtåtind,</font></b>
+
+452
+01:28:54,458 --> 01:28:56,208
+<b><font color='#f9feff'>Skarven,</font></b>
+
+453
+01:28:56,208 --> 01:28:57,875
+<b><font color='#f9feff'>Søre Klauva,</font></b>
+
+454
+01:28:58,416 --> 01:29:00,708
+<b><font color='#f9feff'>et The Church Roof (Kyrkjetaket).</font></b>
+
+455
+01:29:13,458 --> 01:29:17,375
+<b><font color='#f9feff'>La première fois que j'ai rencontré Jon, c'était au Glencoe Skyrace,</font></b>
+
+456
+01:29:17,375 --> 01:29:21,541
+<b><font color='#f9feff'>donc lors d'une course très technique en Écosse.</font></b>
+
+457
+01:29:21,541 --> 01:29:25,791
+<b><font color='#f9feff'>Et j'ai été surpris de voir à quel point il était bon sur un terrain technique.</font></b>
+
+458
+01:29:25,791 --> 01:29:29,791
+<b><font color='#f9feff'>Je dirais que Jon est un athlète très complet.</font></b>
+
+459
+01:29:29,791 --> 01:29:33,041
+<b><font color='#f9feff'>Et il est plutôt bon partout.</font></b>
+
+460
+01:29:33,041 --> 01:29:38,833
+<b><font color='#f9feff'>Il est très régulier. On peut toujours compter sur lui pour être très solide.</font></b>
+
+461
+01:29:38,833 --> 01:29:41,625
+<b><font color='#f9feff'>Et puis c'est un gars très drôle.</font></b>
+
+462
+01:29:41,625 --> 01:29:45,666
+<b><font color='#f9feff'>Il a cet humour britannique et cette</font></b>
+
+463
+01:29:45,666 --> 01:29:49,416
+<b><font color='#f9feff'>positivité britannique que tous les Britanniques ont.</font></b>
+
+464
+01:29:50,291 --> 01:29:57,041
+<b><font color='#f9feff'>Et aussi c'est quelqu'un de très agréable à côtoyer, pour parler d'entraînement,</font></b>
+
+465
+01:29:57,041 --> 01:30:02,166
+<b><font color='#f9feff'>de montagnes, de projets, et juste</font></b>
+
+466
+01:30:02,166 --> 01:30:06,000
+<b><font color='#f9feff'>sortir à skis ou en montagne.</font></b>
+
+467
+01:31:56,000 --> 01:32:01,708
+<b><font color='#f9feff'>Ces montagnes sont techniques et exposées.</font></b>
+
+468
+01:32:01,708 --> 01:32:08,125
+<b><font color='#f9feff'>Et sur beaucoup des itinéraires où nous nous entraînons, si tu fais une erreur, si tu glisses,</font></b>
+
+469
+01:32:08,125 --> 01:32:12,166
+<b><font color='#f9feff'>ce n'est pas que tu vas te tordre la cheville ou te blesser, c'est que tu vas mourir.</font></b>
+
+470
+01:32:14,708 --> 01:32:18,041
+<b><font color='#f9feff'>Nous devons donc garder à l'esprit que nous</font></b>
+
+471
+01:32:18,041 --> 01:32:25,458
+<b><font color='#f9feff'>nous entraînons et jouons sur de grandes montagnes.</font></b>
+
+472
+01:32:25,458 --> 01:32:30,458
+<b><font color='#f9feff'>Nous devons rester très humbles quant à nos capacités.</font></b>
+
+473
+01:32:30,458 --> 01:32:35,583
+<b><font color='#f9feff'>Et je pense et j'espère que nous le faisons tous.</font></b>
+
+474
+01:32:35,583 --> 01:32:38,166
+<b><font color='#f9feff'>Je pense, pour être honnête, que ce que j'apprécie absolument</font></b>
+
+475
+01:32:38,166 --> 01:32:42,708
+<b><font color='#f9feff'>le plus en été, c'est l'escalade facile intégrée dans une sortie running.</font></b>
+
+476
+01:32:42,708 --> 01:32:46,625
+<b><font color='#f9feff'>C'est comme une sortie running avec une sorte d'escalade très facile</font></b>
+
+477
+01:32:47,333 --> 01:32:51,333
+<b><font color='#f9feff'>où l'on évolue sur un terrain un peu plus exposé pour rendre ça un peu intéressant</font></b>
+
+478
+01:32:51,333 --> 01:32:57,708
+<b><font color='#f9feff'>et on se déplace juste peut-être du point A au point B de la façon la plus efficace et la plus rapide.</font></b>
+
+479
+01:32:57,708 --> 01:33:01,291
+<b><font color='#f9feff'>Et puis en hiver, c'est définitivement le ski-alpinisme.</font></b>
+
+480
+01:33:01,291 --> 01:33:04,333
+<b><font color='#f9feff'>Skier en hiver est vraiment fun, c'est un super entraînement.</font></b>
+
+481
+01:33:04,333 --> 01:33:07,541
+<b><font color='#f9feff'>C'est vraiment comme l'autre moitié de moi-même en tant qu'athlète.</font></b>
+
+482
+01:33:07,541 --> 01:33:10,625
+<b><font color='#f9feff'>Donc j'aime simplement être dans les montagnes en général,</font></b>
+
+483
+01:33:10,625 --> 01:33:15,208
+<b><font color='#f9feff'>mais parfois j'aime que ce soit un peu plus intéressant qu'un simple sentier plat.</font></b>
+
+484
+01:33:19,833 --> 01:33:21,875
+<b><font color='#f9feff'>Je m'appelle Petter Engdahl.</font></b>
+
+485
+01:33:21,875 --> 01:33:28,791
+<b><font color='#f9feff'>Je suis Suédois, j'ai 29 ans et j'habite à Isfjorden, Romsdal en Norvège.</font></b>
+
+486
+01:33:29,541 --> 01:33:35,333
+<b><font color='#f9feff'>J'ai donc décidé de déménager de Trondheim à Romsdal en novembre 2022</font></b>
+
+487
+01:33:35,333 --> 01:33:42,000
+<b><font color='#f9feff'>pour pouvoir m'entraîner davantage en montagne et avec Jon et Kilian.</font></b>
+
+488
+01:33:42,000 --> 01:33:45,000
+<b><font color='#f9feff'>Et nous sommes devenus un très bon groupe d'entraînement</font></b>
+
+489
+01:33:45,000 --> 01:33:52,083
+<b><font color='#f9feff'>et je pense que nous étions tous vraiment enthousiastes et inspirés de nous entraîner ensemble</font></b>
+
+490
+01:33:52,083 --> 01:33:55,250
+<b><font color='#f9feff'>et de former un groupe d'entraînement solide.</font></b>
+
+491
+01:33:55,250 --> 01:34:01,750
+<b><font color='#f9feff'>Cet hiver-là est donc devenu comme un camp d'entraînement vraiment intense</font></b>
+
+492
+01:34:01,750 --> 01:34:04,458
+<b><font color='#f9feff'>où nous nous poussions mutuellement à la limite</font></b>
+
+493
+01:34:04,458 --> 01:34:09,625
+<b><font color='#f9feff'>et faisions des quantités folles d'entraînement.</font></b>
+
+494
+01:34:09,625 --> 01:34:16,875
+<b><font color='#f9feff'>Je pense que pour moi et pour Jon en particulier, c'est devenu un peu trop.</font></b>
+
+495
+01:34:16,875 --> 01:34:22,583
+<b><font color='#f9feff'>Mais je pense que ça nous a aussi tous les trois rendus plus forts, à long terme.</font></b>
+
+496
+01:34:22,583 --> 01:34:25,375
+<b><font color='#f9feff'>C'est très inspirant, mais c'est aussi très difficile</font></b>
+
+497
+01:34:25,375 --> 01:34:29,666
+<b><font color='#f9feff'>d'être un groupe d'athlètes aussi déterminés</font></b>
+
+498
+01:34:30,041 --> 01:34:31,458
+<b><font color='#f9feff'>à s'entraîner ensemble.</font></b>
+
+499
+01:34:31,458 --> 01:34:36,333
+<b><font color='#f9feff'>Et on a l'impression de devoir toujours être en bonne forme ou dans le bon état d'esprit</font></b>
+
+500
+01:34:36,333 --> 01:34:38,125
+<b><font color='#f9feff'>pour pouvoir s'entraîner avec les autres, parce que</font></b>
+
+501
+01:34:38,125 --> 01:34:41,125
+<b><font color='#f9feff'>sinon on sait qu'on va se faire distancer.</font></b>
+
+502
+01:34:42,083 --> 01:34:45,208
+<b><font color='#f9feff'>Donc s'entraîner avec Jon et Kilian</font></b>
+
+503
+01:34:45,208 --> 01:34:48,375
+<b><font color='#f9feff'>vous garde sur le qui-vive et vous garde concentré</font></b>
+
+504
+01:34:48,375 --> 01:34:53,041
+<b><font color='#f9feff'>et c'est vraiment inspirant et motivant.</font></b>
+
+505
+01:35:18,875 --> 01:35:25,833
+<b><font color='#f9feff'>En avril, Petter s'est rendu en Californie pour participer à une course appelée The Canyons by UTMB.</font></b>
+
+506
+01:35:25,833 --> 01:35:30,625
+<b><font color='#f9feff'>C'était une course de 100 kilomètres et Petter a en fait participé à cette course</font></b>
+
+507
+01:35:30,625 --> 01:35:33,833
+<b><font color='#f9feff'>pour se qualifier pour une autre course appelée UTMB.</font></b>
+
+508
+01:35:34,291 --> 01:35:40,500
+<b><font color='#f9feff'>Mais cette course était également une course à golden ticket pour Western States.</font></b>
+
+509
+01:35:40,500 --> 01:35:44,125
+<b><font color='#f9feff'>De retour à Romsdal, sa petite amie Nora</font></b>
+
+510
+01:35:44,125 --> 01:35:47,291
+<b><font color='#f9feff'>a organisé une soirée devant l'écran pour des amis et des voisins</font></b>
+
+511
+01:35:47,291 --> 01:35:51,375
+<b><font color='#f9feff'>afin que nous puissions regarder Petter en direct sur le livestream.</font></b>
+
+512
+01:35:51,625 --> 01:35:53,791
+<b><font color='#f9feff'>J'étais là et j'ai fait quelques prises de vue.</font></b>
+
+513
+01:35:53,791 --> 01:35:55,250
+<b><font color='#f9feff'>Regardez.</font></b>
+
+514
+01:36:01,500 --> 01:36:06,625
+<b><font color='#f9feff'>Petter m'a dit que s'il obtenait un golden ticket, il voulait être dans le film.</font></b>
+
+515
+01:36:06,625 --> 01:36:07,625
+<b><font color='#f9feff'>Donc ça va se faire.</font></b>
+
+516
+01:36:12,208 --> 01:36:16,000
+<b><font color='#f9feff'>C'est comme, d'accord, je vais essayer d'atteindre la quatrième place.</font></b>
+
+517
+01:36:16,000 --> 01:36:18,708
+<b><font color='#f9feff'>Rattraper le prochain.</font></b>
+
+518
+01:36:18,708 --> 01:36:24,583
+<b><font color='#f9feff'>Et puis soudainement j'ai vu à la fois Makai et Stephen Kersh, mon coéquipier,</font></b>
+
+519
+01:36:24,583 --> 01:36:28,500
+<b><font color='#f9feff'>juste l'un à côté de l'autre dans la prochaine montée.</font></b>
+
+520
+01:36:28,500 --> 01:36:32,708
+<b><font color='#f9feff'>Je me suis dit, oh merde, je peux être sur le podium ici. Je suis de retour dans la course.</font></b>
+
+521
+01:36:33,291 --> 01:36:39,166
+<b><font color='#f9feff'>Je viens de doubler les deux gars en à peine 50 mètres.</font></b>
+
+522
+01:36:39,166 --> 01:36:44,208
+<b><font color='#f9feff'>Je suis passé de cinquième à troisième, en quelques secondes seulement.</font></b>
+
+523
+01:36:44,541 --> 01:36:48,000
+<b><font color='#f9feff'>Et je me suis dit, okay, je suis sur le podium, il faut tenir.</font></b>
+
+524
+01:36:48,000 --> 01:36:49,875
+<b><font color='#f9feff'>Continuer à travailler, creuser l'écart.</font></b>
+
+525
+01:36:50,166 --> 01:36:55,291
+<b><font color='#f9feff'>Ce n'est que lors de la dernière montée ou les derniers 2K</font></b>
+
+526
+01:36:55,291 --> 01:36:58,625
+<b><font color='#f9feff'>que j'ai rencontré ma team manager qui se tenait dans la montée et elle m'a dit,</font></b>
+
+527
+01:36:59,250 --> 01:37:03,208
+<b><font color='#f9feff'>"Drew n'acceptera pas le ticket. Tu iras à Western States."</font></b>
+
+528
+01:37:03,458 --> 01:37:05,125
+<b><font color='#f9feff'>J'étais comme, oh mon dieu.</font></b>
+
+529
+01:37:17,791 --> 01:37:24,125
+<b><font color='#f9feff'>Oui, c'était une arrivée vraiment très émouvante.</font></b>
+
+530
+01:37:24,125 --> 01:37:29,916
+<b><font color='#f9feff'>Et Drew est venu me voir et m'a demandé,</font></b>
+
+531
+01:37:29,916 --> 01:37:31,833
+<b><font color='#f9feff'>"Est-ce que tu veux aller à Western States ?"</font></b>
+
+532
+01:37:31,833 --> 01:37:36,541
+<b><font color='#f9feff'>Et il a dit, "Alors je pense que tu devrais y aller. Je pense que tu pourrais gagner."</font></b>
+
+533
+01:37:36,541 --> 01:37:41,333
+<b><font color='#f9feff'>Et il m'a donné le ticket et c'était un moment très émouvant</font></b>
+
+534
+01:37:41,333 --> 01:37:51,000
+<b><font color='#f9feff'>et j'ai un immense respect pour lui et c'est quelque chose que je n'oublierai jamais, je crois.</font></b>
+
+535
+01:37:51,000 --> 01:37:55,916
+<b><font color='#f9feff'>Et je suis tellement reconnaissant pour cette opportunité et je ne veux pas la tenir pour acquise</font></b>
+
+536
+01:37:55,916 --> 01:37:58,541
+<b><font color='#f9feff'>et faire tout ce que je peux ce jour-là</font></b>
+
+537
+01:37:58,541 --> 01:38:01,666
+<b><font color='#f9feff'>et dans toute la préparation avant la course.</font></b>
+
+538
+01:38:09,291 --> 01:38:13,875
+<b><font color='#f9feff'>La première fois que j'ai rencontré Petter, nous courrions à Comapedrosa.</font></b>
+
+539
+01:38:13,875 --> 01:38:18,416
+<b><font color='#f9feff'>C'est une skyrace en Andorre et on s'est croisés</font></b>
+
+540
+01:38:18,416 --> 01:38:20,750
+<b><font color='#f9feff'>quelques jours avant, on s'est entraînés un peu ensemble.</font></b>
+
+541
+01:38:20,750 --> 01:38:23,375
+<b><font color='#f9feff'>Et dans la course, il était vraiment, vraiment impressionnant.</font></b>
+
+542
+01:38:23,375 --> 01:38:27,083
+<b><font color='#f9feff'>Il montait à une vitesse folle, il poussait vraiment fort.</font></b>
+
+543
+01:38:27,083 --> 01:38:30,250
+<b><font color='#f9feff'>Dans la descente aussi, il a fait une très, très grosse chute.</font></b>
+
+544
+01:38:30,250 --> 01:38:33,291
+<b><font color='#f9feff'>Il saignait de partout.</font></b>
+
+545
+01:38:33,291 --> 01:38:39,583
+<b><font color='#f9feff'>Et, oui, je pense que c'est quelqu'un d'extrêmement compétitif.</font></b>
+
+546
+01:38:39,583 --> 01:38:45,500
+<b><font color='#f9feff'>Il a un état d'esprit très tourné vers la compétition, je crois, venant du ski de fond.</font></b>
+
+547
+01:38:45,833 --> 01:38:48,541
+<b><font color='#f9feff'>Et il sait comment se dépasser.</font></b>
+
+548
+01:38:49,208 --> 01:38:52,625
+<b><font color='#f9feff'>Il est très fort, je pense, surtout en montée.</font></b>
+
+549
+01:38:52,625 --> 01:39:01,000
+<b><font color='#f9feff'>Sa capacité, en termes de VO2 max et de capacité cardio, est impressionnante.</font></b>
+
+550
+01:39:01,000 --> 01:39:03,416
+<b><font color='#f9feff'>Et puis il sait souffrir.</font></b>
+
+551
+01:39:03,416 --> 01:39:07,875
+<b><font color='#f9feff'>Il sait comment se pousser jusqu'à la douleur.</font></b>
+
+552
+01:39:07,875 --> 01:39:12,750
+<b><font color='#f9feff'>Et sinon, c'est quelqu'un de très, très calme, je dirais.</font></b>
+
+553
+01:39:12,750 --> 01:39:17,041
+<b><font color='#f9feff'>Quelqu'un de terre-à-terre, une personne vraiment très agréable à côtoyer.</font></b>
+
+554
+01:39:32,500 --> 01:39:33,125
+<b><font color='#f9feff'>Bonjour.</font></b>
+
+555
+01:39:33,250 --> 01:39:34,250
+<b><font color='#f9feff'>Bonjour.</font></b>
+
+556
+01:39:37,791 --> 01:39:42,375
+<b><font color='#f9feff'>Aujourd'hui, on fait des intervalles un peu plus courts.</font></b>
+
+557
+01:39:42,375 --> 01:39:45,875
+<b><font color='#f9feff'>15 fois 3 avec une minute de repos.</font></b>
+
+558
+01:39:45,875 --> 01:39:50,833
+<b><font color='#f9feff'>Une montée vraiment bien contrôlée.</font></b>
+
+559
+01:39:50,833 --> 01:39:54,833
+<b><font color='#f9feff'>J'ai ressenti quelque chose au niveau des fléchisseurs de la hanche, donc je ne peux pas faire trop de plat.</font></b>
+
+560
+01:39:54,833 --> 01:40:01,458
+<b><font color='#f9feff'>Donc juste, oui, développer le moteur et trouver une belle respiration.</font></b>
+
+561
+01:40:01,458 --> 01:40:02,916
+<b><font color='#f9feff'>Respirez fort.</font></b>
+
+562
+01:40:52,208 --> 01:40:54,083
+<b><font color='#f9feff'>Vous courez et vous poussez fort,</font></b>
+
+563
+01:40:54,083 --> 01:41:00,083
+<b><font color='#f9feff'>et puis vous levez les yeux et voyez ces environs fous et magnifiques,</font></b>
+
+564
+01:41:00,083 --> 01:41:06,083
+<b><font color='#f9feff'>et ça vous donne la motivation de continuer et de pousser encore plus fort.</font></b>
+
+565
+01:41:21,500 --> 01:41:23,583
+<b><font color='#f9feff'>Être le meilleur à Romsdal et être le</font></b>
+
+566
+01:41:23,583 --> 01:41:26,041
+<b><font color='#f9feff'>meilleur du monde, c'est en quelque sorte la même chose.</font></b>
+
+567
+01:41:26,041 --> 01:41:31,625
+<b><font color='#f9feff'>C'est ce qui rend cette vallée si incroyable, je crois.</font></b>
+
+568
+01:41:31,625 --> 01:41:38,875
+<b><font color='#f9feff'>En même temps, je ne vois pas Kilian, Jon, Ida</font></b>
+
+569
+01:41:38,875 --> 01:41:43,416
+<b><font color='#f9feff'>ou Emelie, ni personne à Romsdal, comme mes concurrents.</font></b>
+
+570
+01:41:43,416 --> 01:41:50,875
+<b><font color='#f9feff'>Je les vois comme mes coéquipiers, presque ma famille, et s'ils gagnent, je suis super heureux,</font></b>
+
+571
+01:41:50,875 --> 01:41:55,125
+<b><font color='#f9feff'>et je le vis comme une victoire pour moi aussi, parce que</font></b>
+
+572
+01:41:55,125 --> 01:41:58,791
+<b><font color='#f9feff'>j'ai l'impression que, oui, on s'entraîne tellement ensemble,</font></b>
+
+573
+01:41:58,791 --> 01:42:03,166
+<b><font color='#f9feff'>et je n'ai pas l'impression de courir contre eux. J'ai l'impression de courir avec eux,</font></b>
+
+574
+01:42:03,166 --> 01:42:09,208
+<b><font color='#f9feff'>et c'est quelque chose d'énorme, je crois, et</font></b>
+
+575
+01:42:09,208 --> 01:42:12,791
+<b><font color='#f9feff'>j'en suis venu à les respecter en tant qu'êtres humains et athlètes,</font></b>
+
+576
+01:42:12,791 --> 01:42:17,833
+<b><font color='#f9feff'>et ils m'inspirent à m'améliorer. Je pense donc que c'est vraiment spécial.</font></b>
+
+577
+01:42:23,583 --> 01:42:27,375
+<b><font color='#f9feff'>Oui, donc je parlais à des coureurs de trail en Amérique,</font></b>
+
+578
+01:42:27,375 --> 01:42:30,916
+<b><font color='#f9feff'>et ils m'ont dit qu'ils étaient tellement inspirés par la</font></b>
+
+579
+01:42:30,916 --> 01:42:34,541
+<b><font color='#f9feff'>méthode Romsdal ou l'entraînement Romsdal que nous pratiquons,</font></b>
+
+580
+01:42:34,541 --> 01:42:38,208
+<b><font color='#f9feff'>et qu'ils analysaient toutes nos séances sur Strava,</font></b>
+
+581
+01:42:38,208 --> 01:42:41,375
+<b><font color='#f9feff'>et je parlais à Adam Peterman, et il disait</font></b>
+
+582
+01:42:41,375 --> 01:42:45,791
+<b><font color='#f9feff'>quelque chose comme : « Oh, je vois ça, comment est le sentier de Nesaksla ? »</font></b>
+
+583
+01:42:45,791 --> 01:42:48,208
+<b><font color='#f9feff'>Il pointait tous ces sentiers que nous</font></b>
+
+584
+01:42:48,208 --> 01:42:51,541
+<b><font color='#f9feff'>avons autour de Romsdal, sans jamais y être venu.</font></b>
+
+585
+01:42:51,541 --> 01:42:54,083
+<b><font color='#f9feff'>Et genre : « Ah, j'ai repris cette séance que tu as faite</font></b>
+
+586
+01:42:54,083 --> 01:42:58,000
+<b><font color='#f9feff'>il y a un mois, et j'ai essayé ça dans ma ville,</font></b>
+
+587
+01:42:58,000 --> 01:43:04,750
+<b><font color='#f9feff'>et ça m'a vraiment plu, et j'ai suivi tout ton entraînement durant la dernière année,</font></b>
+
+588
+01:43:04,750 --> 01:43:08,791
+<b><font color='#f9feff'>et j'en ai été vraiment inspiré. La séance montée plus</font></b>
+
+589
+01:43:08,791 --> 01:43:11,791
+<b><font color='#f9feff'>plat est devenue l'une de mes séances clés,</font></b>
+
+590
+01:43:11,791 --> 01:43:15,375
+<b><font color='#f9feff'>donc vous, les gars de Romsdal, m'avez vraiment inspiré. »</font></b>
+
+591
+01:43:15,375 --> 01:43:20,541
+<b><font color='#f9feff'>J'entends un peu ça tout le temps, comme la séance classique de Romsdal,</font></b>
+
+592
+01:43:20,541 --> 01:43:25,375
+<b><font color='#f9feff'>qui consiste typiquement à monter et descendre Nesaksla, puis</font></b>
+
+593
+01:43:25,375 --> 01:43:31,166
+<b><font color='#f9feff'>à faire des intervalles sur plat à Setnesmoen ou le long du sentier.</font></b>
+
+594
+01:43:31,166 --> 01:43:35,291
+<b><font color='#f9feff'>Et c'est quelque chose qui se répand dans la</font></b>
+
+595
+01:43:35,291 --> 01:43:38,000
+<b><font color='#f9feff'>communauté du trail running. C'est vraiment, vraiment cool.</font></b>
+
+596
+01:43:39,833 --> 01:43:41,625
+<b><font color='#f9feff'>Inventes-en une.</font></b>
+
+597
+01:43:46,500 --> 01:43:50,041
+<b><font color='#f9feff'>Je l'ai fait, avant d'aller vers Power puis vers</font></b>
+
+598
+01:43:50,041 --> 01:43:52,833
+<b><font color='#f9feff'>Setnesmoen là-bas, ensuite le long de ce beau sentier,</font></b>
+
+599
+01:43:52,833 --> 01:43:57,125
+<b><font color='#f9feff'>puis tourner à droite au niveau des obstacles et revenir par le gravier.</font></b>
+
+600
+01:43:57,125 --> 01:44:00,375
+<b><font color='#f9feff'>Et pour moi, c'est une boucle de 10 minutes, donc j'allais juste faire ça.</font></b>
+
+601
+01:44:00,958 --> 01:44:03,541
+<b><font color='#f9feff'>Ça va être une sorte de boucle sur sentier</font></b>
+
+602
+01:44:03,541 --> 01:44:05,916
+<b><font color='#f9feff'>et puis cette boucle sur gravier au retour, je crois.</font></b>
+
+603
+01:44:06,750 --> 01:44:07,375
+<b><font color='#f9feff'>D'accord ?</font></b>
+
+604
+01:44:07,875 --> 01:44:10,291
+<b><font color='#f9feff'>Ignorez Hans, il va juste faire ce qu'il veut.</font></b>
+
+605
+01:45:24,125 --> 01:45:28,750
+<b><font color='#f9feff'>Ouais, je vais juste tourner à droite et finir au coin.</font></b>
+
+606
+01:45:57,875 --> 01:46:01,041
+<b><font color='#f9feff'>Quelle était l'intention de cet entraînement et qu'avez-vous fait ?</font></b>
+
+607
+01:46:01,041 --> 01:46:04,666
+<b><font color='#f9feff'>L'entraînement était une combinaison de montée et de plat</font></b>
+
+608
+01:46:04,666 --> 01:46:07,791
+<b><font color='#f9feff'>ce qui est inspiré de Kilian,</font></b>
+
+609
+01:46:07,791 --> 01:46:10,333
+<b><font color='#f9feff'>et c'est un entraînement que je fais depuis ces dernières années.</font></b>
+
+610
+01:46:10,333 --> 01:46:13,625
+<b><font color='#f9feff'>C'est une bonne façon de faire du plat rapide, mais</font></b>
+
+611
+01:46:13,625 --> 01:46:17,041
+<b><font color='#f9feff'>un seuil honnête plutôt qu'un seuil vraiment séduisant,</font></b>
+
+612
+01:46:17,041 --> 01:46:19,166
+<b><font color='#f9feff'>qui est probablement un peu trop rapide, je veux dire, dans</font></b>
+
+613
+01:46:19,166 --> 01:46:21,791
+<b><font color='#f9feff'>la plupart des courses on est assez fatigué tout au long,</font></b>
+
+614
+01:46:21,791 --> 01:46:25,958
+<b><font color='#f9feff'>et c'est une façon de s'entraîner à courir plus vite, mais sur ces jambes fatiguées.</font></b>
+
+615
+01:46:25,958 --> 01:46:28,625
+<b><font color='#f9feff'>Donc tu fais une bonne montée solide, puis tu vas faire quelques intervalles sur le plat,</font></b>
+
+616
+01:46:28,625 --> 01:46:31,500
+<b><font color='#f9feff'>et tu peux aussi finir avec une bonne montée solide après.</font></b>
+
+617
+01:46:31,500 --> 01:46:34,208
+<b><font color='#f9feff'>Dans quelle mesure est-ce pertinent pour Western States ?</font></b>
+
+618
+01:46:34,208 --> 01:46:39,000
+<b><font color='#f9feff'>Je suppose que ce n'est pas vraiment pertinent à 100% pour Western States.</font></b>
+
+619
+01:46:39,000 --> 01:46:41,666
+<b><font color='#f9feff'>Je veux dire, la seule chose qui serait vraiment</font></b>
+
+620
+01:46:41,666 --> 01:46:45,166
+<b><font color='#f9feff'>pertinente à 100% serait d'aller courir sur des sentiers similaires</font></b>
+
+621
+01:46:45,166 --> 01:46:49,083
+<b><font color='#f9feff'>à une vitesse similaire avec des conditions similaires à</font></b>
+
+622
+01:46:49,083 --> 01:46:50,916
+<b><font color='#f9feff'>Western, mais on ne peut pas faire ça tous les jours.</font></b>
+
+623
+01:46:50,916 --> 01:46:52,625
+<b><font color='#f9feff'>Donc, je suis un athlète qui croit qu'il</font></b>
+
+624
+01:46:52,625 --> 01:46:56,625
+<b><font color='#f9feff'>devrait être capable de courir vite et lentement, court et long</font></b>
+
+625
+01:46:56,625 --> 01:46:59,666
+<b><font color='#f9feff'>et simplement être un coureur complet, et c'est</font></b>
+
+626
+01:46:59,666 --> 01:47:04,666
+<b><font color='#f9feff'>une partie importante de cela, de développer une vitesse plus rapide</font></b>
+
+627
+01:47:04,666 --> 01:47:06,916
+<b><font color='#f9feff'>pour pouvoir aller plus lentement, plus facilement je suppose.</font></b>
+
+628
+01:47:14,375 --> 01:47:16,750
+<b><font color='#f9feff'>C'est tellement beau !</font></b>
+
+629
+01:47:17,083 --> 01:47:19,666
+<b><font color='#f9feff'>Tout est magnifique</font></b>
+
+630
+01:47:19,666 --> 01:47:20,750
+<b><font color='#f9feff'>à filmer</font></b>
+
+631
+01:47:22,833 --> 01:47:26,625
+<b><font color='#f9feff'>Qu'est-ce que vous pensez être la méthode d'entraînement de Romsdal ?</font></b>
+
+632
+01:47:28,916 --> 01:47:34,666
+<b><font color='#f9feff'>Je pense que tout le monde s'entraîne un peu différemment, mais le point commun, je crois,</font></b>
+
+633
+01:47:35,041 --> 01:47:41,416
+<b><font color='#f9feff'>c'est qu'on fait pas mal d'activités différentes comme le ski, la course, le vélo.</font></b>
+
+634
+01:47:41,791 --> 01:47:46,958
+<b><font color='#f9feff'>Ensuite je pense que peut-être aucun d'entre nous n'a le plus grand</font></b>
+
+635
+01:47:46,958 --> 01:47:49,625
+<b><font color='#f9feff'>volume de course, si on compare à certaines personnes.</font></b>
+
+636
+01:47:49,625 --> 01:47:52,083
+<b><font color='#f9feff'>Je suis probablement celui d'entre nous qui court le plus.</font></b>
+
+637
+01:47:52,250 --> 01:47:53,875
+<b><font color='#f9feff'>Mais..</font></b>
+
+638
+01:47:54,458 --> 01:48:00,500
+<b><font color='#f9feff'>Dans l'ensemble je pense qu'on a parmi les plus grandes heures d'entraînement,</font></b>
+
+639
+01:48:01,000 --> 01:48:02,875
+<b><font color='#f9feff'>Parce que..</font></b>
+
+640
+01:48:02,875 --> 01:48:03,958
+<b><font color='#f9feff'>Quand on a..</font></b>
+
+641
+01:48:04,291 --> 01:48:05,416
+<b><font color='#f9feff'>Donc je pense que</font></b>
+
+642
+01:48:05,416 --> 01:48:08,250
+<b><font color='#f9feff'>nous avons mis en place une très bonne base en hiver.</font></b>
+
+643
+01:48:08,250 --> 01:48:11,291
+<b><font color='#f9feff'>Je pense que nous le faisons tous, et ensuite nous pouvons</font></b>
+
+644
+01:48:11,291 --> 01:48:12,666
+<b><font color='#f9feff'>vivre sur ça...</font></b>
+
+645
+01:48:13,416 --> 01:48:18,208
+<b><font color='#f9feff'>En été et simplement transformer ça en forme physique pour la course.</font></b>
+
+646
+01:48:21,666 --> 01:48:25,291
+<b><font color='#f9feff'>Et aujourd'hui nous allons atteindre le sommet de cette montagne.</font></b>
+
+647
+01:48:25,875 --> 01:48:28,625
+<b><font color='#f9feff'>Oui, tu vois le sommet là maintenant.</font></b>
+
+648
+01:48:32,708 --> 01:48:35,833
+<b><font color='#f9feff'>C'est le Romsdalshorn, peut-être celui-là, ou suivre la</font></b>
+
+649
+01:48:35,833 --> 01:48:41,208
+<b><font color='#f9feff'>crête là-haut et redescendre, ou nous atteignons simplement le sommet de celui à gauche.</font></b>
+
+650
+01:48:41,208 --> 01:48:44,125
+<b><font color='#f9feff'>Donc il y a plein d'options différentes.</font></b>
+
+651
+01:49:00,875 --> 01:49:03,583
+<b><font color='#f9feff'>J'aurai peut-être le temps pour un autre tour.</font></b>
+
+652
+01:49:04,375 --> 01:49:06,708
+<b><font color='#f9feff'>Il faut juste assez de voitures.</font></b>
+
+653
+01:50:10,625 --> 01:50:13,875
+<b><font color='#f9feff'>C'est peut-être le moment de ranger les skis maintenant.</font></b>
+
+654
+01:50:15,041 --> 01:50:17,083
+<b><font color='#f9feff'>Ils sont arrivés hier.</font></b>
+
+655
+01:50:21,916 --> 01:50:24,208
+<b><font color='#f9feff'>Je ne pense pas que je vais les utiliser encore.</font></b>
+
+656
+01:50:26,500 --> 01:50:28,000
+<b><font color='#f9feff'>Ils étaient dans la voiture.</font></b>
+
+657
+01:50:28,000 --> 01:50:29,958
+<b><font color='#f9feff'>C'est toujours comme ça, prêts dans la voiture pour skier,</font></b>
+
+658
+01:50:29,958 --> 01:50:33,750
+<b><font color='#f9feff'>mais maintenant je les ai sortis et mis le vélo dans la voiture à la place.</font></b>
+
+659
+01:50:33,750 --> 01:50:35,041
+<b><font color='#f9feff'>Donc maintenant...</font></b>
+
+660
+01:50:36,833 --> 01:50:37,750
+<b><font color='#f9feff'>La saison est terminée.</font></b>
+
+661
+01:50:37,958 --> 01:50:38,708
+<b><font color='#f9feff'>Oui.</font></b>
+
+662
+01:50:53,250 --> 01:50:54,416
+<b><font color='#f9feff'>Terminée.</font></b>
+
+663
+01:51:00,416 --> 01:51:02,541
+<b><font color='#f9feff'>Vous savez, ces athlètes voyagent beaucoup.</font></b>
+
+664
+01:51:03,333 --> 01:51:06,791
+<b><font color='#f9feff'>Ils ne s'entraînent pas seulement ici dans le Romsdal tout le temps.</font></b>
+
+665
+01:51:06,791 --> 01:51:15,833
+<b><font color='#f9feff'>L'hiver dernier en 2024, Jon a voyagé en Arabie Saoudite pour faire une course d'obstacles,</font></b>
+
+666
+01:51:15,833 --> 01:51:18,458
+<b><font color='#f9feff'>une course de huit heures, qu'il a remportée.</font></b>
+
+667
+01:51:18,458 --> 01:51:24,250
+<b><font color='#f9feff'>En mai, Ida et Jon sont allés à La Palma aux îles Canaries</font></b>
+
+668
+01:51:24,250 --> 01:51:27,208
+<b><font color='#f9feff'>pour faire une course appelée Transvulcania.</font></b>
+
+669
+01:51:30,916 --> 01:51:35,458
+<b><font color='#f9feff'>L'homme d'Essex, de Grande-Bretagne, vivant maintenant en Norvège.</font></b>
+
+670
+01:51:35,458 --> 01:51:39,875
+<b><font color='#f9feff'>Dans le Romsdal avec le groupe d'athlètes du Romsdal Mountain Athletics s'entraînant</font></b>
+
+671
+01:51:39,875 --> 01:51:42,875
+<b><font color='#f9feff'>tous ensemble pour obtenir ces performances.</font></b>
+
+672
+01:51:42,875 --> 01:51:48,916
+<b><font color='#f9feff'>Le gars de The North Face, M. Jonathan Albon, va remporter la</font></b>
+
+673
+01:51:48,916 --> 01:51:53,375
+<b><font color='#f9feff'>Transvulcania Adidas Terrex 2024 dans son ultramarathon.</font></b>
+
+674
+01:51:54,166 --> 01:52:00,583
+<b><font color='#f9feff'>Et voilà, Ida Nilsson, de Suède, de l'équipe Craft, prend la deuxième place.</font></b>
+
+675
+01:52:01,250 --> 01:52:06,125
+<b><font color='#f9feff'>Aujourd'hui, à la Transvulcania Adidas Terrex 2024.</font></b>
+
+676
+01:52:06,125 --> 01:52:11,291
+<b><font color='#f9feff'>Et plus tard, Petter a voyagé à Chamonix puis à Mammoth, en Californie.</font></b>
+
+677
+01:52:16,500 --> 01:52:20,000
+<b><font color='#f9feff'>Jon a voyagé en Californie pour s'entraîner sur le parcours du Western States,</font></b>
+
+678
+01:52:20,625 --> 01:52:26,083
+<b><font color='#f9feff'>et Ida est allée à Flagstaff avant de se diriger vers la Californie.</font></b>
+
+679
+01:52:26,583 --> 01:52:31,791
+<b><font color='#f9feff'>Et puisque nous avions trois athlètes du Romsdal participant au Western States la même année,</font></b>
+
+680
+01:52:32,083 --> 01:52:36,833
+<b><font color='#f9feff'>j'ai maximisé ma carte de crédit, acheté des billets pour la Californie, loué une voiture,</font></b>
+
+681
+01:52:36,833 --> 01:52:39,166
+<b><font color='#f9feff'>et le reste appartient à l'histoire.</font></b>
+
+682
+01:52:47,625 --> 01:52:50,583
+<b><font color='#f9feff'>Il est champion du monde de course à obstacles.</font></b>
+
+683
+01:52:50,583 --> 01:52:54,083
+<b><font color='#f9feff'>Il a remporté 15 des 25 ultras auxquels il a participé.</font></b>
+
+684
+01:52:54,083 --> 01:53:00,125
+<b><font color='#f9feff'>Il a gagné le CCC l'année dernière, ce qui lui a valu son golden ticket pour Western States.</font></b>
+
+685
+01:53:00,125 --> 01:53:03,083
+<b><font color='#f9feff'>Originaire du Royaume-Uni, il vit maintenant en Norvège.</font></b>
+
+686
+01:53:03,083 --> 01:53:05,458
+<b><font color='#f9feff'>Jon Albon.</font></b>
+
+687
+01:53:19,291 --> 01:53:20,916
+<b><font color='#f9feff'>Je ne pensais pas qu'on applaudissait encore de nos jours.</font></b>
+
+688
+01:53:21,583 --> 01:53:23,250
+<b><font color='#f9feff'>Pouvez-vous m'expliquer ce que vous faites ?</font></b>
+
+689
+01:53:23,625 --> 01:53:28,666
+<b><font color='#f9feff'>Je fabrique des vestes réfrigérantes à partir de vestes d'hydratation.</font></b>
+
+690
+01:53:29,125 --> 01:53:31,416
+<b><font color='#f9feff'>Mon plan principal, vous n'avez pas le droit de le dire à quelqu'un d'autre,</font></b>
+
+691
+01:53:31,416 --> 01:53:35,041
+<b><font color='#f9feff'>c'est de ne pas utiliser la veste d'hydratation comme veste d'hydratation,</font></b>
+
+692
+01:53:35,041 --> 01:53:39,666
+<b><font color='#f9feff'>mais juste de pouvoir la remplir de glace, ce qui me permettra de courir,</font></b>
+
+693
+01:53:39,666 --> 01:53:42,416
+<b><font color='#f9feff'>déposer celle que je porte et en prendre une nouvelle.</font></b>
+
+694
+01:53:42,416 --> 01:53:45,625
+<b><font color='#f9feff'>Donc j'ai ajouté du Velcro à des endroits précis,</font></b>
+
+695
+01:53:45,625 --> 01:53:51,375
+<b><font color='#f9feff'>pour que la glace soit maintenue là où elle sera la plus efficace,</font></b>
+
+696
+01:53:51,375 --> 01:53:54,916
+<b><font color='#f9feff'>et aussi pour qu'elle ne tombe pas si je devais l'enfiler en</font></b>
+
+697
+01:53:55,458 --> 01:53:58,083
+<b><font color='#f9feff'>vitesse en arrivant à un ravitaillement.</font></b>
+
+698
+01:53:58,083 --> 01:54:02,375
+<b><font color='#f9feff'>Donc avec un peu de chance, le Velcro nous permettra d'y mettre beaucoup de glace,</font></b>
+
+699
+01:54:02,375 --> 01:54:07,208
+<b><font color='#f9feff'>plutôt qu'une quantité approximative, on peut vraiment la remplir à ras bord.</font></b>
+
+700
+01:54:07,208 --> 01:54:11,583
+<b><font color='#f9feff'>Alors je suis allé au magasin acheter du matériel de couture,</font></b>
+
+701
+01:54:11,583 --> 01:54:15,458
+<b><font color='#f9feff'>et ces deux derniers jours j'ai passé mon temps à regarder des films et à coudre.</font></b>
+
+702
+01:54:16,583 --> 01:54:21,041
+<b><font color='#f9feff'>Normalement quand j'ai chaud, ma réaction est de pousser plus fort</font></b>
+
+703
+01:54:21,041 --> 01:54:26,416
+<b><font color='#f9feff'>et d'arriver plus vite à la ligne d'arrivée, pour que ça se termine plus tôt.</font></b>
+
+704
+01:54:26,416 --> 01:54:29,166
+<b><font color='#f9feff'>Mais je pense qu'avec une course de cent miles, on ne peut pas vraiment faire ça,</font></b>
+
+705
+01:54:29,166 --> 01:54:33,250
+<b><font color='#f9feff'>parce que c'est très long et on va probablement</font></b>
+
+706
+01:54:33,250 --> 01:54:35,583
+<b><font color='#f9feff'>finir par mourir avant d'atteindre l'arrivée.</font></b>
+
+707
+01:54:35,916 --> 01:54:38,000
+<b><font color='#f9feff'>C'est donc vraiment un jeu de gestion, et</font></b>
+
+708
+01:54:38,000 --> 01:54:41,208
+<b><font color='#f9feff'>c'est là que la glace va jouer un rôle majeur.</font></b>
+
+709
+01:54:41,208 --> 01:54:43,916
+<b><font color='#f9feff'>Et je sais en ayant regardé des vidéos et autres,</font></b>
+
+710
+01:54:43,916 --> 01:54:49,625
+<b><font color='#f9feff'>on ne dirait pas vraiment que les gens sont allés aussi loin dans le port de glace,</font></b>
+
+711
+01:54:49,625 --> 01:54:50,958
+<b><font color='#f9feff'>que ce que je pense être possible.</font></b>
+
+712
+01:54:50,958 --> 01:54:57,291
+<b><font color='#f9feff'>Donc je vais passer à la vitesse supérieure et porter le plus de glace possible.</font></b>
+
+713
+01:54:57,291 --> 01:55:01,958
+<b><font color='#f9feff'>Et on verra, je serai moins acclimaté à la chaleur que les autres athlètes.</font></b>
+
+714
+01:55:01,958 --> 01:55:02,916
+<b><font color='#f9feff'>Et..</font></b>
+
+715
+01:55:02,916 --> 01:55:03,666
+<b><font color='#f9feff'>Moins ?</font></b>
+
+716
+01:55:03,666 --> 01:55:04,916
+<b><font color='#f9feff'>Oui, bien moins.</font></b>
+
+717
+01:55:05,166 --> 01:55:06,958
+<b><font color='#f9feff'>En arrivant, j'étais clairement moins acclimaté,</font></b>
+
+718
+01:55:06,958 --> 01:55:08,833
+<b><font color='#f9feff'>et puis avoir eu le Corona et rester dans une</font></b>
+
+719
+01:55:08,833 --> 01:55:11,583
+<b><font color='#f9feff'>chambre climatisée pendant une semaine à être malade,</font></b>
+
+720
+01:55:11,583 --> 01:55:17,250
+<b><font color='#f9feff'>et puis encore une semaine à essayer de récupérer m'a probablement rendu encore moins acclimaté.</font></b>
+
+721
+01:55:17,625 --> 01:55:21,625
+<b><font color='#f9feff'>Je ne sens pas que mon corps est dans la meilleure forme pour la course,</font></b>
+
+722
+01:55:21,625 --> 01:55:28,666
+<b><font color='#f9feff'>donc j'essaie de faire autant que possible du côté de la stratégie pour aider, donc..</font></b>
+
+723
+01:55:29,041 --> 01:55:30,333
+<b><font color='#f9feff'>Je couds.</font></b>
+
+724
+01:55:32,291 --> 01:55:33,375
+<b><font color='#f9feff'>Tu veux voir de la glace dans le bestiau ?</font></b>
+
+725
+01:55:33,375 --> 01:55:34,666
+<b><font color='#f9feff'>Ouais, ouais, ce serait super.</font></b>
+
+726
+01:55:34,666 --> 01:55:35,666
+<b><font color='#f9feff'>Tu as de la glace là-dedans ?</font></b>
+
+727
+01:55:35,666 --> 01:55:37,125
+<b><font color='#f9feff'>Oh, c'est ma glacière.</font></b>
+
+728
+01:55:37,875 --> 01:55:39,000
+<b><font color='#f9feff'>30 dollars.</font></b>
+
+729
+01:55:39,000 --> 01:55:41,125
+<b><font color='#f9feff'>Je me suis vraiment senti mal à cause de ça parce que c'est du plastique.</font></b>
+
+730
+01:55:41,125 --> 01:55:43,416
+<b><font color='#f9feff'>Ça va probablement finir à la poubelle, non, après la course.</font></b>
+
+731
+01:55:43,416 --> 01:55:47,958
+<b><font color='#f9feff'>Et c'est tellement excessif d'acheter une glacière entière pour une seule course.</font></b>
+
+732
+01:55:47,958 --> 01:55:50,958
+<b><font color='#f9feff'>Mais bon, s'il y a jamais une course pour laquelle tu as besoin d'une glacière avec de la glace,</font></b>
+
+733
+01:55:50,958 --> 01:55:52,708
+<b><font color='#f9feff'>c'est bien celle-là.</font></b>
+
+734
+01:55:52,708 --> 01:55:55,000
+<b><font color='#f9feff'>Donc c'est comme la poche du bas, que j'ai divisée.</font></b>
+
+735
+01:55:55,000 --> 01:55:57,125
+<b><font color='#f9feff'>Donc tu as le Velcro là.</font></b>
+
+736
+01:55:57,125 --> 01:55:59,500
+<b><font color='#f9feff'>Ça veut dire que tu peux mettre plein de glace dans le fond.</font></b>
+
+737
+01:55:59,500 --> 01:56:02,125
+<b><font color='#f9feff'>Et ensuite tu peux remplir la poche du haut aussi.</font></b>
+
+738
+01:56:04,375 --> 01:56:05,583
+<b><font color='#f9feff'>Un gros bloc de glace.</font></b>
+
+739
+01:56:09,083 --> 01:56:10,333
+<b><font color='#f9feff'>Je suis en train de manquer de glace.</font></b>
+
+740
+01:56:10,333 --> 01:56:12,375
+<b><font color='#f9feff'>Ils vont devoir acheter beaucoup de glace.</font></b>
+
+741
+01:56:12,375 --> 01:56:14,500
+<b><font color='#f9feff'>J'aurai peut-être besoin d'une toute autre glacière.</font></b>
+
+742
+01:56:22,000 --> 01:56:23,166
+<b><font color='#f9feff'>Donc ouais, on verra comment ça se passe.</font></b>
+
+743
+01:56:23,166 --> 01:56:24,541
+<b><font color='#f9feff'>Mais ensuite tout le reste va comme couper</font></b>
+
+744
+01:56:24,541 --> 01:56:26,333
+<b><font color='#f9feff'>le gilet pour le rendre aussi respirant que possible.</font></b>
+
+745
+01:56:26,333 --> 01:56:29,041
+<b><font color='#f9feff'>Donc c'est surtout du mesh et ce genre de choses.</font></b>
+
+746
+01:56:31,916 --> 01:56:34,250
+<b><font color='#f9feff'>Et puis on resserre le cordon.</font></b>
+
+747
+01:56:34,250 --> 01:56:36,125
+<b><font color='#f9feff'>Et puis ça se met sur la tête.</font></b>
+
+748
+01:56:36,125 --> 01:56:39,625
+<b><font color='#f9feff'>Et puis tu ressembles un peu au champignon de Mario Kart.</font></b>
+
+749
+01:56:39,625 --> 01:56:40,875
+<b><font color='#f9feff'>Mario Brothers.</font></b>
+
+750
+01:56:41,000 --> 01:56:41,291
+<b><font color='#f9feff'>Mario.</font></b>
+
+751
+01:56:42,625 --> 01:56:44,625
+<b><font color='#f9feff'>Je pense qu'il va faire horriblement chaud.</font></b>
+
+752
+01:56:46,833 --> 01:56:47,833
+<b><font color='#f9feff'>C'est votre enregistrement.</font></b>
+
+753
+01:56:47,833 --> 01:56:49,458
+<b><font color='#f9feff'>Donc le fait que je vous remette votre dossard signifie que vous confirmez</font></b>
+
+754
+01:56:49,458 --> 01:56:50,583
+<b><font color='#f9feff'>que vous allez prendre le départ de la course demain.</font></b>
+
+755
+01:56:51,458 --> 01:56:52,083
+<b><font color='#f9feff'>Ouais, ouais.</font></b>
+
+756
+01:56:53,375 --> 01:56:55,208
+<b><font color='#f9feff'>J'espère aussi me montrer à l'arrivée, on verra bien.</font></b>
+
+757
+01:56:55,208 --> 01:56:55,833
+<b><font color='#f9feff'>Super.</font></b>
+
+758
+01:56:56,750 --> 01:56:58,375
+<b><font color='#f9feff'>Je vais vous rendre votre carte d'urgence.</font></b>
+
+759
+01:56:58,375 --> 01:57:01,125
+<b><font color='#f9feff'>Si vous entrez là-dedans, ils vous installeront avec votre bracelet.</font></b>
+
+760
+01:57:01,500 --> 01:57:02,875
+<b><font color='#f9feff'>Je vais juste vous donner..</font></b>
+
+761
+01:57:03,750 --> 01:57:05,416
+<b><font color='#f9feff'>Oh, merci.</font></b>
+
+762
+01:57:05,583 --> 01:57:07,000
+<b><font color='#f9feff'>Ce sont mes gels.</font></b>
+
+763
+01:57:07,583 --> 01:57:09,666
+<b><font color='#f9feff'>C'est mon sac à dos.</font></b>
+
+764
+01:57:09,875 --> 01:57:10,958
+<b><font color='#f9feff'>Je vais coller ça ici.</font></b>
+
+765
+01:57:10,958 --> 01:57:12,083
+<b><font color='#f9feff'>Un, deux, trois.</font></b>
+
+766
+01:57:12,083 --> 01:57:13,000
+<b><font color='#f9feff'>Ça y est.</font></b>
+
+767
+01:57:14,916 --> 01:57:18,083
+<b><font color='#f9feff'>Demain je ferai en sorte de porter mon short norvégien.</font></b>
+
+768
+01:57:18,083 --> 01:57:20,208
+<b><font color='#f9feff'>J'ai une paire de shorts de course norvégiens.</font></b>
+
+769
+01:57:20,208 --> 01:57:21,333
+<b><font color='#f9feff'>Sympa.</font></b>
+
+770
+01:57:22,333 --> 01:57:24,000
+<b><font color='#f9feff'>Malheureusement il ne sera pas là.</font></b>
+
+771
+01:57:24,666 --> 01:57:26,666
+<b><font color='#f9feff'>Je porte tout en blanc demain parce que</font></b>
+
+772
+01:57:26,666 --> 01:57:28,166
+<b><font color='#f9feff'>je suis allergique à la chaleur, je crois.</font></b>
+
+773
+01:57:28,166 --> 01:57:29,958
+<b><font color='#f9feff'>Tu sais, je...</font></b>
+
+774
+01:57:30,666 --> 01:57:32,750
+<b><font color='#f9feff'>Regarde la photo de moi lors de cette première course.</font></b>
+
+775
+01:57:32,750 --> 01:57:33,583
+<b><font color='#f9feff'>Qu'est-ce que je porte ?</font></b>
+
+776
+01:57:33,583 --> 01:57:35,750
+<b><font color='#f9feff'>Je porte une chemise blanche.</font></b>
+
+777
+01:57:36,666 --> 01:57:38,958
+<b><font color='#f9feff'>Mais probablement un peu moins de glace que j'en aurai demain</font></b>
+
+778
+01:57:38,958 --> 01:57:42,125
+<b><font color='#f9feff'>parce que je prévois d'avoir l'air d'un bonhomme de neige en courant.</font></b>
+
+779
+01:57:42,333 --> 01:57:46,541
+<b><font color='#f9feff'>Je me souviens de quelques années où ce n'était tout simplement</font></b>
+
+780
+01:57:46,541 --> 01:57:50,208
+<b><font color='#f9feff'>pas confortable avant 22h30 le soir.</font></b>
+
+781
+01:57:51,375 --> 01:57:54,958
+<b><font color='#f9feff'>C'est juste, quelque part entre Foresthill et Rucky Chucky.</font></b>
+
+782
+01:57:54,958 --> 01:57:56,291
+<b><font color='#f9feff'>Tu vises les 24 heures ?</font></b>
+
+783
+01:57:56,291 --> 01:57:57,291
+<b><font color='#f9feff'>Oh, oui, absolument.</font></b>
+
+784
+01:57:57,291 --> 01:57:59,000
+<b><font color='#f9feff'>Et j'espère avoir une bière avant 22 heures le soir.</font></b>
+
+785
+01:57:59,000 --> 01:58:00,666
+<b><font color='#f9feff'>J'espère ne pas avoir à utiliser de lampe frontale.</font></b>
+
+786
+01:58:00,666 --> 01:58:01,625
+<b><font color='#f9feff'>Donc ce serait le...</font></b>
+
+787
+01:58:01,625 --> 01:58:02,958
+<b><font color='#f9feff'>Oh, vraiment ?</font></b>
+
+788
+01:58:02,958 --> 01:58:04,166
+<b><font color='#f9feff'>Mais on verra.</font></b>
+
+789
+01:58:04,166 --> 01:58:05,458
+<b><font color='#f9feff'>Si rapide que ça ?</font></b>
+
+790
+01:58:05,458 --> 01:58:06,500
+<b><font color='#f9feff'>On verra.</font></b>
+
+791
+01:58:06,500 --> 01:58:07,625
+<b><font color='#f9feff'>C'était sympa de discuter.</font></b>
+
+792
+01:58:07,625 --> 01:58:09,083
+<b><font color='#f9feff'>Je devrais laisser ces gars...</font></b>
+
+793
+01:58:09,083 --> 01:58:09,833
+<b><font color='#f9feff'>C'est quoi ton nom ?</font></b>
+
+794
+01:58:09,833 --> 01:58:10,875
+<b><font color='#f9feff'>C'est Jon Albon.</font></b>
+
+795
+01:58:10,875 --> 01:58:11,500
+<b><font color='#f9feff'>Jon quoi ?</font></b>
+
+796
+01:58:11,500 --> 01:58:11,875
+<b><font color='#f9feff'>Albon.</font></b>
+
+797
+01:58:11,875 --> 01:58:13,333
+<b><font color='#f9feff'>A-L-B-O-N.</font></b>
+
+798
+01:58:13,708 --> 01:58:15,666
+<b><font color='#f9feff'>Très bien, tout est bon pour toi, Jonathan.</font></b>
+
+799
+01:58:15,666 --> 01:58:16,875
+<b><font color='#f9feff'>Où est-ce que je vais maintenant ?</font></b>
+
+800
+01:58:16,875 --> 01:58:17,708
+<b><font color='#f9feff'>Donc maintenant tu vas aller...</font></b>
+
+801
+01:58:17,708 --> 01:58:18,916
+<b><font color='#f9feff'>Apportez votre étiquette blanche au stand de cadeaux.</font></b>
+
+802
+01:58:19,125 --> 01:58:20,000
+<b><font color='#f9feff'>Carrie.</font></b>
+
+803
+01:58:20,000 --> 01:58:22,750
+<b><font color='#f9feff'>Venez par ici et on vous donnera des cadeaux, d'accord ?</font></b>
+
+804
+01:58:23,000 --> 01:58:24,291
+<b><font color='#f9feff'>Comment s'appelle-t-il ?</font></b>
+
+805
+01:58:24,583 --> 01:58:25,875
+<b><font color='#f9feff'>Josh Albon.</font></b>
+
+806
+01:58:26,125 --> 01:58:28,041
+<b><font color='#f9feff'>A-L-B-O-N.</font></b>
+
+807
+01:58:29,333 --> 01:58:31,708
+<b><font color='#f9feff'>Elle était septième à Western States l'année dernière.</font></b>
+
+808
+01:58:31,708 --> 01:58:36,791
+<b><font color='#f9feff'>Elle a remporté l'Ultravasan 90K en Suède et les Canyons 100K.</font></b>
+
+809
+01:58:37,041 --> 01:58:38,833
+<b><font color='#f9feff'>Pendant ses études à la Northern Arizona</font></b>
+
+810
+01:58:38,833 --> 01:58:43,458
+<b><font color='#f9feff'>University, elle a été championne nationale NCAA au 5000</font></b>
+
+811
+01:58:43,458 --> 01:58:46,375
+<b><font color='#f9feff'>mètres et au 3000 mètres steeple.</font></b>
+
+812
+01:58:46,375 --> 01:58:48,083
+<b><font color='#f9feff'>Originaire de Norvège,</font></b>
+
+813
+01:58:48,083 --> 01:58:49,916
+<b><font color='#f9feff'>elle vit maintenant en Suède.</font></b>
+
+814
+01:58:49,916 --> 01:58:51,333
+<b><font color='#f9feff'>Ida Nilsson.</font></b>
+
+815
+01:59:07,166 --> 01:59:09,416
+<b><font color='#f9feff'>Jon m'a dit que j'avais trop de caféine.</font></b>
+
+816
+01:59:09,416 --> 01:59:11,458
+<b><font color='#f9feff'>Que j'allais mourir si je prenais tout ça parce que</font></b>
+
+817
+01:59:11,458 --> 01:59:13,958
+<b><font color='#f9feff'>ils étaient apparemment très forts avec 200</font></b>
+
+818
+01:59:13,958 --> 01:59:15,625
+<b><font color='#f9feff'>milligrammes de caféine.</font></b>
+
+819
+01:59:15,625 --> 01:59:21,291
+<b><font color='#f9feff'>Et je prévoyais d'en manger environ 7 ou 8 et j'en ai aussi donné 7 ou 8 à Jon</font></b>
+
+820
+01:59:21,291 --> 01:59:25,000
+<b><font color='#f9feff'>donc je pense que ça aurait été une grosse erreur qui aurait pu mettre fin</font></b>
+
+821
+01:59:25,000 --> 01:59:28,166
+<b><font color='#f9feff'>au voyage à Romsdalen.</font></b>
+
+822
+01:59:28,333 --> 01:59:31,875
+<b><font color='#f9feff'>Mais maintenant je ne vais prendre aucun risque.</font></b>
+
+823
+01:59:31,875 --> 01:59:39,041
+<b><font color='#f9feff'>Je ne vais pas ingérer quelques milliers de grammes de caféine pendant la course.</font></b>
+
+824
+01:59:46,625 --> 01:59:50,291
+<b><font color='#f9feff'>Est-ce que vous avez hâte d'être à la course ou hâte que ce soit terminé ?</font></b>
+
+825
+01:59:50,791 --> 01:59:52,166
+<b><font color='#f9feff'>Non, j'ai hâte d'être à la course.</font></b>
+
+826
+01:59:52,166 --> 01:59:55,625
+<b><font color='#f9feff'>Ce serait vraiment, je veux dire au moins c'est</font></b>
+
+827
+01:59:55,625 --> 02:00:00,083
+<b><font color='#f9feff'>vraiment sympa de courir pendant probablement 10 heures</font></b>
+
+828
+02:00:00,083 --> 02:00:05,041
+<b><font color='#f9feff'>et probablement un peu plus parce que vers 10 heures et un peu plus je retrouve mes accompagnateurs.</font></b>
+
+829
+02:00:05,041 --> 02:00:07,666
+<b><font color='#f9feff'>Et puis je suppose que c'était amusant pendant un moment et</font></b>
+
+830
+02:00:07,666 --> 02:00:12,375
+<b><font color='#f9feff'>l'année dernière les 30 derniers kilomètres étaient en fait plutôt ennuyeux.</font></b>
+
+831
+02:00:12,375 --> 02:00:17,583
+<b><font color='#f9feff'>Ou pas vraiment mais j'avais juste l'impression d'être si lente donc j'essaierai de faire mieux cette fois.</font></b>
+
+832
+02:00:20,750 --> 02:00:25,000
+<b><font color='#f9feff'>Il est ancien champion du CCC et du Transvulcania.</font></b>
+
+833
+02:00:25,000 --> 02:00:28,750
+<b><font color='#f9feff'>Il a décroché son golden ticket aux Canyons by UTMB cette année.</font></b>
+
+834
+02:00:28,750 --> 02:00:33,666
+<b><font color='#f9feff'>De Suède, vivant à Romsdal, en Norvège, Petter Engdahl.</font></b>
+
+835
+02:00:39,041 --> 02:00:39,958
+<b><font color='#f9feff'>Engdahl.</font></b>
+
+836
+02:00:39,958 --> 02:00:41,458
+<b><font color='#f9feff'>Avec un E.</font></b>
+
+837
+02:00:45,125 --> 02:00:46,750
+<b><font color='#f9feff'>Engdahl Petter.</font></b>
+
+838
+02:00:54,416 --> 02:00:55,750
+<b><font color='#f9feff'>Très bien, merci.</font></b>
+
+839
+02:00:55,958 --> 02:00:57,625
+<b><font color='#f9feff'>Allez-y, allez-y.</font></b>
+
+840
+02:00:57,916 --> 02:01:00,750
+<b><font color='#f9feff'>Voici un programme, un magazine.</font></b>
+
+841
+02:01:00,750 --> 02:01:01,625
+<b><font color='#f9feff'>Êtes-vous dans l'équipe de soutien ?</font></b>
+
+842
+02:01:01,625 --> 02:01:02,541
+<b><font color='#f9feff'>Oui.</font></b>
+
+843
+02:01:03,583 --> 02:01:05,375
+<b><font color='#f9feff'>Et ça, c'est la voiture de l'équipe de soutien.</font></b>
+
+844
+02:01:05,375 --> 02:01:06,583
+<b><font color='#f9feff'>Fabuleux !</font></b>
+
+845
+02:01:09,541 --> 02:01:10,625
+<b><font color='#f9feff'>Oh, bonjour !</font></b>
+
+846
+02:01:12,416 --> 02:01:15,875
+<b><font color='#f9feff'>Je me demandais pourquoi vous parliez norvégien.</font></b>
+
+847
+02:01:19,083 --> 02:01:20,916
+<b><font color='#f9feff'>Bienvenue dans notre antre.</font></b>
+
+848
+02:01:20,916 --> 02:01:22,666
+<b><font color='#f9feff'>Ouais, c'est notre antre.</font></b>
+
+849
+02:01:25,250 --> 02:01:26,791
+<b><font color='#f9feff'>Tu es excitée, Nora ?</font></b>
+
+850
+02:01:27,083 --> 02:01:28,000
+<b><font color='#f9feff'>Oui.</font></b>
+
+851
+02:01:28,666 --> 02:01:30,666
+<b><font color='#f9feff'>Plus excitée que Petter ?</font></b>
+
+852
+02:01:32,458 --> 02:01:37,083
+<b><font color='#f9feff'>Peut-être autant excitée qu'anxieuse, à parts égales.</font></b>
+
+853
+02:01:37,750 --> 02:01:42,916
+<b><font color='#f9feff'>J'ai entendu de nombreuses personnes dire que la course se gagne ou se perd</font></b>
+
+854
+02:01:42,916 --> 02:01:45,916
+<b><font color='#f9feff'>selon l'efficacité ou non de l'équipe de soutien, donc..</font></b>
+
+855
+02:01:46,500 --> 02:01:50,041
+<b><font color='#f9feff'>Je veux dire, courir est la partie la plus difficile, mais..</font></b>
+
+856
+02:01:50,041 --> 02:01:51,750
+<b><font color='#f9feff'>Je n'ai pas le droit de me reposer.</font></b>
+
+857
+02:01:52,833 --> 02:01:53,916
+<b><font color='#f9feff'>Nous sommes une équipe.</font></b>
+
+858
+02:01:53,916 --> 02:01:54,541
+<b><font color='#f9feff'>Ouais.</font></b>
+
+859
+02:01:54,541 --> 02:01:55,875
+<b><font color='#f9feff'>Ça va être palpitant !</font></b>
+
+860
+02:01:55,875 --> 02:01:56,500
+<b><font color='#f9feff'>Ouais.</font></b>
+
+861
+02:01:57,666 --> 02:02:00,458
+<b><font color='#f9feff'>Et l'on dit en ultrarunning</font></b>
+
+862
+02:02:00,458 --> 02:02:03,666
+<b><font color='#f9feff'>que courir 100 miles forge le caractère.</font></b>
+
+863
+02:02:04,666 --> 02:02:07,916
+<b><font color='#f9feff'>Mais nous croyons que plus que forger le caractère,</font></b>
+
+864
+02:02:07,916 --> 02:02:11,083
+<b><font color='#f9feff'>courir 100 miles révèle le vrai caractère.</font></b>
+
+865
+02:02:11,541 --> 02:02:14,333
+<b><font color='#f9feff'>Et nous vous demandons à chacun d'entre vous demain :</font></b>
+
+866
+02:02:14,333 --> 02:02:18,041
+<b><font color='#f9feff'>Donnez le meilleur de vous-même à chaque instant de la journée,</font></b>
+
+867
+02:02:18,041 --> 02:02:20,083
+<b><font color='#f9feff'>la journée sera la vôtre,</font></b>
+
+868
+02:02:20,083 --> 02:02:22,041
+<b><font color='#f9feff'>quel que soit le résultat.</font></b>
+
+869
+02:02:22,041 --> 02:02:23,583
+<b><font color='#f9feff'>Nous vous souhaitons tout le meilleur</font></b>
+
+870
+02:02:23,583 --> 02:02:25,958
+<b><font color='#f9feff'>et nous espérons vous voir tous à Auburn demain.</font></b>
+
+871
+02:02:25,958 --> 02:02:27,833
+<b><font color='#f9feff'>Bonne chance à vous tous.</font></b>
+
+872
+02:02:36,500 --> 02:02:40,916
+<b><font color='#f9feff'>Bonjour et bienvenue au Western States 100 2024.</font></b>
+
+873
+02:02:41,500 --> 02:02:42,708
+<b><font color='#f9feff'>Je m'appelle Dylan Bowman.</font></b>
+
+874
+02:02:42,708 --> 02:02:45,083
+<b><font color='#f9feff'>Rejoint pour la quatrième année consécutive par ma</font></b>
+
+875
+02:02:45,083 --> 02:02:47,708
+<b><font color='#f9feff'>bonne amie et collègue, Corinne Malcolm.</font></b>
+
+876
+02:02:47,708 --> 02:02:49,666
+<b><font color='#f9feff'>Le meilleur travail du monde, sans conteste.</font></b>
+
+877
+02:02:49,666 --> 02:02:51,291
+<b><font color='#f9feff'>Il n'y a nulle part ailleurs où je préférerais être.</font></b>
+
+878
+02:02:51,708 --> 02:02:54,833
+<b><font color='#f9feff'>La 51ème édition du Western States 100.</font></b>
+
+879
+02:02:54,833 --> 02:02:59,333
+<b><font color='#f9feff'>La course de trail de 100 miles la plus ancienne et la plus historique du monde.</font></b>
+
+880
+02:03:01,250 --> 02:03:02,000
+<b><font color='#f9feff'>Six</font></b>
+
+881
+02:03:02,000 --> 02:03:03,000
+<b><font color='#f9feff'>Cinq</font></b>
+
+882
+02:03:03,000 --> 02:03:04,000
+<b><font color='#f9feff'>Quatre</font></b>
+
+883
+02:03:04,000 --> 02:03:04,916
+<b><font color='#f9feff'>Trois</font></b>
+
+884
+02:03:04,916 --> 02:03:05,833
+<b><font color='#f9feff'>Deux</font></b>
+
+885
+02:03:05,833 --> 02:03:06,416
+<b><font color='#f9feff'>Un</font></b>
+
+886
+02:03:07,125 --> 02:03:08,291
+<b><font color='#f9feff'>Et c'est parti, mesdames et messieurs !</font></b>
+
+887
+02:03:08,291 --> 02:03:13,000
+<b><font color='#f9feff'>Le Western States 100 2024 est officiellement lancé</font></b>
+
+888
+02:03:13,000 --> 02:03:15,625
+<b><font color='#f9feff'>alors que nous voyons un flot de coureurs chanceux</font></b>
+
+889
+02:03:15,625 --> 02:03:19,625
+<b><font color='#f9feff'>avec le don de courir jusqu'en haut de la montagne là-bas à Olympic Valley</font></b>
+
+890
+02:03:19,625 --> 02:03:23,458
+<b><font color='#f9feff'>pour franchir l'escarpement et commencer la magnifique descente</font></b>
+
+891
+02:03:23,458 --> 02:03:25,541
+<b><font color='#f9feff'>jusqu'à l'endroit où nous nous trouvons sur la piste</font></b>
+
+892
+02:03:25,541 --> 02:03:28,291
+<b><font color='#f9feff'>du lycée Placer à Auburn, en Californie.</font></b>
+
+893
+02:03:42,125 --> 02:03:45,541
+<b><font color='#f9feff'>Ouais, c'était vraiment sympa en haut de l'escarpement, il y avait plein de gens.</font></b>
+
+894
+02:03:45,541 --> 02:03:49,125
+<b><font color='#f9feff'>Donc c'était un peu comme, disons, un mini Zagama, pas tout à fait comme un Zagama.</font></b>
+
+895
+02:03:49,125 --> 02:03:51,583
+<b><font color='#f9feff'>Mais genre beaucoup de gens qui criaient "ouais, allez !" et</font></b>
+
+896
+02:03:51,583 --> 02:03:55,541
+<b><font color='#f9feff'>genre, "bravo, tu t'en sors super bien", et tout ça.</font></b>
+
+897
+02:03:55,541 --> 02:03:57,958
+<b><font color='#f9feff'>Et pour être honnête, c'était assez drôle parce que beaucoup de</font></b>
+
+898
+02:03:57,958 --> 02:04:00,958
+<b><font color='#f9feff'>gens criaient presque comme si c'était une arrivée en sprint.</font></b>
+
+899
+02:04:00,958 --> 02:04:05,541
+<b><font color='#f9feff'>Et il nous reste encore 153 kilomètres.</font></b>
+
+900
+02:04:18,875 --> 02:04:22,916
+<b><font color='#f9feff'>J'ai passé le col et je courais derrière Jon, je crois</font></b>
+
+901
+02:04:22,916 --> 02:04:28,208
+<b><font color='#f9feff'>et puis j'ai accroché mon pied sur un rocher et j'ai fait un saut périlleux</font></b>
+
+902
+02:04:28,208 --> 02:04:35,000
+<b><font color='#f9feff'>et j'ai atterri sur le côté du sentier et je me suis blessé au dos, aux coudes, au pied...</font></b>
+
+903
+02:04:35,416 --> 02:04:44,041
+<b><font color='#f9feff'>Et ouais, j'ai ressenti une grande montée d'adrénaline, un choc et de la frustration</font></b>
+
+904
+02:04:44,041 --> 02:04:47,000
+<b><font color='#f9feff'>et ça faisait vraiment mal.</font></b>
+
+905
+02:04:47,000 --> 02:04:51,250
+<b><font color='#f9feff'>Et quand c'est arrivé juste après le 7e kilomètre ou quelque chose comme ça</font></b>
+
+906
+02:04:51,250 --> 02:04:56,208
+<b><font color='#f9feff'>et que tu sais qu'il t'en reste 153 à parcourir</font></b>
+
+907
+02:04:56,208 --> 02:05:01,333
+<b><font color='#f9feff'>c'était un peu la panique, je dois dire.</font></b>
+
+908
+02:05:02,208 --> 02:05:03,916
+<b><font color='#f9feff'>Oh, Petter !</font></b>
+
+909
+02:05:04,375 --> 02:05:07,375
+<b><font color='#f9feff'>Mais ensuite j'ai fait une pause pipi quelques minutes après</font></b>
+
+910
+02:05:07,375 --> 02:05:10,541
+<b><font color='#f9feff'>et Petter est arrivé et je lui ai demandé si tout allait bien.</font></b>
+
+911
+02:05:10,541 --> 02:05:12,166
+<b><font color='#f9feff'>Et il a dit, oui, ça va.</font></b>
+
+912
+02:05:12,166 --> 02:05:15,875
+<b><font color='#f9feff'>Alors c'était comme si je me remettais dans ma propre course</font></b>
+
+913
+02:05:21,041 --> 02:05:26,500
+<b><font color='#f9feff'>Le lever du soleil là-bas et tous ces gens, c'est plutôt agréable, juste pour ressentir cette</font></b>
+
+914
+02:05:26,500 --> 02:05:30,208
+<b><font color='#f9feff'>énergie, comme ça, et s'élancer dans la course.</font></b>
+
+915
+02:05:30,208 --> 02:05:32,291
+<b><font color='#f9feff'>Parce qu'au début, je veux dire, c'est quand même</font></b>
+
+916
+02:05:32,291 --> 02:05:34,708
+<b><font color='#f9feff'>ennuyeux de courir en montée sur une piste de ski.</font></b>
+
+917
+02:05:34,708 --> 02:05:36,416
+<b><font color='#f9feff'>Et puis tu arrives en haut et tu as l'impression</font></b>
+
+918
+02:05:36,416 --> 02:05:38,708
+<b><font color='#f9feff'>que la course commence vraiment maintenant</font></b>
+
+919
+02:05:38,708 --> 02:05:43,541
+<b><font color='#f9feff'>et tu reçois ces encouragements en arrivant en haut, genre, bonne chance</font></b>
+
+920
+02:05:43,541 --> 02:05:48,708
+<b><font color='#f9feff'>C'est presque comme si les gens voulaient t'envoyer vers la course là-haut.</font></b>
+
+921
+02:05:50,041 --> 02:05:52,583
+<b><font color='#f9feff'>En fait, je me sentais vraiment mal</font></b>
+
+922
+02:05:52,583 --> 02:05:56,500
+<b><font color='#f9feff'>J'étais à bout de souffle et ça ne semblait pas facile et fluide.</font></b>
+
+923
+02:05:56,500 --> 02:06:02,583
+<b><font color='#f9feff'>J'avais eu mes règles la veille et je me sentais un peu pas très affûtée.</font></b>
+
+924
+02:06:02,583 --> 02:06:08,833
+<b><font color='#f9feff'>Donc je pense que dans la première montée j'essayais juste de fournir un bon effort.</font></b>
+
+925
+02:06:08,833 --> 02:06:13,000
+<b><font color='#f9feff'>Mais j'aurais probablement aimé me sentir mieux.</font></b>
+
+926
+02:06:13,000 --> 02:06:16,250
+<b><font color='#f9feff'>Et c'est comme ça que s'est passée toute la première partie de la course.</font></b>
+
+927
+02:06:16,250 --> 02:06:18,916
+<b><font color='#f9feff'>Toutes les montées se passaient plutôt mal</font></b>
+
+928
+02:06:18,916 --> 02:06:23,750
+<b><font color='#f9feff'>Et je regardais surtout mon rythme cardiaque pour ne pas monter trop haut.</font></b>
+
+929
+02:06:23,750 --> 02:06:25,708
+<b><font color='#f9feff'>Et puis je commençais à marcher si ça devenait</font></b>
+
+930
+02:06:25,708 --> 02:06:28,000
+<b><font color='#f9feff'>trop élevé parce que je savais que je ne pouvais pas</font></b>
+
+931
+02:06:28,000 --> 02:06:31,333
+<b><font color='#f9feff'>passer beaucoup de temps dans ma zone de seuil aussi tôt dans la course</font></b>
+
+932
+02:06:31,333 --> 02:06:34,291
+<b><font color='#f9feff'>parce que ça allait juste brûler trop</font></b>
+
+933
+02:06:34,291 --> 02:06:37,416
+<b><font color='#f9feff'>de glycogène et me fatiguer plus tard.</font></b>
+
+934
+02:06:40,875 --> 02:06:45,125
+<b><font color='#f9feff'>Ce tronçon après l'escarpement est en fait le...</font></b>
+
+935
+02:06:45,125 --> 02:06:46,625
+<b><font color='#f9feff'>Je ne dirais pas le point critique, mais c'est en fait</font></b>
+
+936
+02:06:46,625 --> 02:06:49,000
+<b><font color='#f9feff'>l'un des endroits les plus difficiles de la course</font></b>
+
+937
+02:06:49,000 --> 02:06:50,625
+<b><font color='#f9feff'>surtout si vous n'êtes pas acclimaté.</font></b>
+
+938
+02:06:50,625 --> 02:06:55,500
+<b><font color='#f9feff'>Parce que dans la montée, vous êtes frais, vous pouvez contrôler l'effort, c'est pas si dur.</font></b>
+
+939
+02:06:55,500 --> 02:06:59,541
+<b><font color='#f9feff'>Et puis il y a une descente immédiate après qui est assez technique.</font></b>
+
+940
+02:06:59,541 --> 02:07:02,541
+<b><font color='#f9feff'>Les Américains ne descendent pas si vite sur ce chemin sinueux.</font></b>
+
+941
+02:07:02,541 --> 02:07:04,333
+<b><font color='#f9feff'>Donc c'est encore très tranquille.</font></b>
+
+942
+02:07:04,333 --> 02:07:07,166
+<b><font color='#f9feff'>Mais ensuite vous entrez dans genre 30 km avec peut-être</font></b>
+
+943
+02:07:07,166 --> 02:07:09,666
+<b><font color='#f9feff'>100 mètres de montée, 100 mètres de descente, un peu de plat,</font></b>
+
+944
+02:07:09,666 --> 02:07:12,125
+<b><font color='#f9feff'>100 mètres de montée, 100 mètres de descente.</font></b>
+
+945
+02:07:12,125 --> 02:07:15,208
+<b><font color='#f9feff'>Et ça dure longtemps et vous êtes vraiment assez haut.</font></b>
+
+946
+02:07:15,208 --> 02:07:19,583
+<b><font color='#f9feff'>Vous êtes au-dessus de 2200 mètres ou quelque chose comme ça sur tout ce tronçon.</font></b>
+
+947
+02:07:19,583 --> 02:07:23,916
+<b><font color='#f9feff'>Et c'est là que vous pouvez vraiment brûler quelques cartouches de trop sans le remarquer.</font></b>
+
+948
+02:07:35,208 --> 02:07:36,166
+<b><font color='#f9feff'>Hé</font></b>
+
+949
+02:07:36,791 --> 02:07:38,833
+<b><font color='#f9feff'>Est-ce que vous assistez quelqu'un en particulier ou juste...</font></b>
+
+950
+02:07:38,833 --> 02:07:40,416
+<b><font color='#f9feff'>Nous gérons le ravitaillement.</font></b>
+
+951
+02:07:40,416 --> 02:07:41,083
+<b><font color='#f9feff'>D'accord.</font></b>
+
+952
+02:07:41,083 --> 02:07:43,708
+<b><font color='#f9feff'>Nous sommes les Sierra TrailBlazers de Grass Valley</font></b>
+
+953
+02:07:43,708 --> 02:07:45,750
+<b><font color='#f9feff'>et nous gérons le ravitaillement de Michigan Bluff.</font></b>
+
+954
+02:07:45,750 --> 02:07:47,458
+<b><font color='#f9feff'>Et voici notre présidente, Karen.</font></b>
+
+955
+02:07:48,000 --> 02:07:49,125
+<b><font color='#f9feff'>C'est la présidente ?</font></b>
+
+956
+02:07:49,125 --> 02:07:49,916
+<b><font color='#f9feff'>Oui.</font></b>
+
+957
+02:07:49,916 --> 02:07:51,083
+<b><font color='#f9feff'>Ravie de vous rencontrer.</font></b>
+
+958
+02:07:51,250 --> 02:07:53,625
+<b><font color='#f9feff'>Nous sommes l'arrêt des Super-héros.</font></b>
+
+959
+02:07:58,875 --> 02:08:01,250
+<b><font color='#f9feff'>Nous regardons ici.</font></b>
+
+960
+02:08:01,750 --> 02:08:03,708
+<b><font color='#f9feff'>Une fois que vous quittez Robinson Flat</font></b>
+
+961
+02:08:03,708 --> 02:08:06,541
+<b><font color='#f9feff'>vous quittez ce que nous appelons The High Country.</font></b>
+
+962
+02:08:06,541 --> 02:08:10,083
+<b><font color='#f9feff'>Pour les 50 prochains kilomètres environ, les coureurs entrent dans la section du parcours</font></b>
+
+963
+02:08:10,083 --> 02:08:12,708
+<b><font color='#f9feff'>que nous appelons The Canyons.</font></b>
+
+964
+02:08:12,708 --> 02:08:14,958
+<b><font color='#f9feff'>Un nom inquiétant, et pour cause.</font></b>
+
+965
+02:08:14,958 --> 02:08:18,791
+<b><font color='#f9feff'>C'est là que beaucoup de rêves sont venus mourir.</font></b>
+
+966
+02:08:18,791 --> 02:08:19,708
+<b><font color='#f9feff'>Bon sang.</font></b>
+
+967
+02:08:19,708 --> 02:08:20,541
+<b><font color='#f9feff'>Allez !</font></b>
+
+968
+02:08:20,833 --> 02:08:23,333
+<b><font color='#f9feff'>Eh bien, pour être honnête avec ça.</font></b>
+
+969
+02:08:24,666 --> 02:08:27,541
+<b><font color='#f9feff'>Pas nos coureurs, en tout cas !</font></b>
+
+970
+02:08:38,083 --> 02:08:39,291
+<b><font color='#f9feff'>Comment va Petter ?</font></b>
+
+971
+02:08:39,291 --> 02:08:40,958
+<b><font color='#f9feff'>Ouais, il s'en sort plutôt bien.</font></b>
+
+972
+02:08:40,958 --> 02:08:44,833
+<b><font color='#f9feff'>Je pense qu'il a couru un peu plus lentement qu'il ne l'aurait voulu.</font></b>
+
+973
+02:08:44,833 --> 02:08:47,333
+<b><font color='#f9feff'>Parce qu'il a fait une petite chute.</font></b>
+
+974
+02:08:47,333 --> 02:08:52,583
+<b><font color='#f9feff'>Un petit, comment dire, un petit numéro d'arts martiaux en début de course.</font></b>
+
+975
+02:08:52,583 --> 02:08:55,125
+<b><font color='#f9feff'>Ses chevilles n'allaient pas très bien,</font></b>
+
+976
+02:08:55,125 --> 02:09:00,041
+<b><font color='#f9feff'>mais je pense que le fait d'avoir été forcé de prendre ça doucement au début</font></b>
+
+977
+02:09:00,041 --> 02:09:03,625
+<b><font color='#f9feff'>te fait gagner du temps plus tard dans la course</font></b>
+
+978
+02:09:03,625 --> 02:09:06,583
+<b><font color='#f9feff'>simplement parce que tu as les jambes plus fraîches et que tu ne t'es pas épuisé.</font></b>
+
+979
+02:09:06,583 --> 02:09:08,375
+<b><font color='#f9feff'>Donc il a encore une chance ?</font></b>
+
+980
+02:09:08,375 --> 02:09:10,875
+<b><font color='#f9feff'>Oui, je pense qu'il est...</font></b>
+
+981
+02:09:10,875 --> 02:09:11,750
+<b><font color='#f9feff'>Je veux dire...</font></b>
+
+982
+02:09:11,750 --> 02:09:12,583
+<b><font color='#f9feff'>Il est...</font></b>
+
+983
+02:09:12,875 --> 02:09:14,083
+<b><font color='#f9feff'>À Robinson Flat,</font></b>
+
+984
+02:09:14,083 --> 02:09:17,875
+<b><font color='#f9feff'>il était à la 22e place mais il n'avait que 20 minutes de retard sur le leader.</font></b>
+
+985
+02:09:17,875 --> 02:09:25,041
+<b><font color='#f9feff'>Et 20 minutes quand il vous reste 120 kilomètres à parcourir, ce n'est pas grand-chose.</font></b>
+
+986
+02:09:25,541 --> 02:09:28,916
+<b><font color='#f9feff'>Alors on espère, oui, beaucoup de choses peuvent se passer.</font></b>
+
+987
+02:09:33,916 --> 02:09:35,666
+<b><font color='#f9feff'>Vous sentez le suspense ?</font></b>
+
+988
+02:09:35,666 --> 02:09:36,666
+<b><font color='#f9feff'>Sérieusement.</font></b>
+
+989
+02:09:37,291 --> 02:09:41,291
+<b><font color='#f9feff'>J'ai l'impression qu'il est sur le point de s'effondrer, j'ai l'impression que ça va exploser.</font></b>
+
+990
+02:09:53,250 --> 02:09:54,458
+<b><font color='#f9feff'>Bien joué !</font></b>
+
+991
+02:10:17,791 --> 02:10:19,208
+<b><font color='#f9feff'>Est-ce que Petter est derrière moi ?</font></b>
+
+992
+02:10:19,208 --> 02:10:20,250
+<b><font color='#f9feff'>Oui, il est derrière toi.</font></b>
+
+993
+02:10:20,250 --> 02:10:21,541
+<b><font color='#f9feff'>À quelle distance ?</font></b>
+
+994
+02:10:22,041 --> 02:10:26,125
+<b><font color='#f9feff'>La dernière fois que j'ai entendu, il avait environ 20 ou 30 minutes de retard sur le leader.</font></b>
+
+995
+02:10:26,875 --> 02:10:28,583
+<b><font color='#f9feff'>Combien de retard ai-je sur le leader ?</font></b>
+
+996
+02:10:28,833 --> 02:10:30,458
+<b><font color='#f9feff'>Environ cinq minutes.</font></b>
+
+997
+02:10:30,458 --> 02:10:31,916
+<b><font color='#f9feff'>Ouais, tu t'en sors bien, mec.</font></b>
+
+998
+02:10:31,916 --> 02:10:32,708
+<b><font color='#f9feff'>Comment tu te sens ?</font></b>
+
+999
+02:10:32,708 --> 02:10:33,583
+<b><font color='#f9feff'>J'ai chaud.</font></b>
+
+1000
+02:10:33,583 --> 02:10:35,083
+<b><font color='#f9feff'>C'était une étape difficile.</font></b>
+
+1001
+02:10:35,416 --> 02:10:37,375
+<b><font color='#f9feff'>J'ai besoin de glace.</font></b>
+
+1002
+02:11:26,083 --> 02:11:27,833
+<b><font color='#f9feff'>Très bien, mon ami, je te laisse partir ici.</font></b>
+
+1003
+02:11:27,833 --> 02:11:29,041
+<b><font color='#f9feff'>À tout à l'heure à Foresthill !</font></b>
+
+1004
+02:11:29,375 --> 02:11:30,333
+<b><font color='#f9feff'>Bon travail.</font></b>
+
+1005
+02:12:08,791 --> 02:12:11,125
+<b><font color='#f9feff'>Station de ravitaillement de Foresthill</font></b>
+
+1006
+02:12:11,125 --> 02:12:14,416
+<b><font color='#f9feff'>Je suppose qu'il y avait relativement beaucoup de monde et tout ça.</font></b>
+
+1007
+02:12:17,833 --> 02:12:21,250
+<b><font color='#f9feff'>Mais quand on est habitué à Chamonix et aux courses UTMB</font></b>
+
+1008
+02:12:21,250 --> 02:12:22,458
+<b><font color='#f9feff'>il n'y avait quand même pas tant de monde que ça.</font></b>
+
+1009
+02:12:22,458 --> 02:12:25,750
+<b><font color='#f9feff'>J'étais davantage concentré sur le fait de voir Henriette pour la première fois.</font></b>
+
+1010
+02:12:26,666 --> 02:12:31,000
+<b><font color='#f9feff'>Donc mes pieds me faisaient vraiment très mal, même après la première descente.</font></b>
+
+1011
+02:12:31,000 --> 02:12:33,833
+<b><font color='#f9feff'>Mes orteils souffraient pas mal.</font></b>
+
+1012
+02:12:33,833 --> 02:12:35,625
+<b><font color='#f9feff'>J'avais hâte d'essayer de changer de chaussures.</font></b>
+
+1013
+02:12:35,625 --> 02:12:37,833
+<b><font color='#f9feff'>Je n'avais jamais fait ça dans une course auparavant, à Foresthill,</font></b>
+
+1014
+02:12:37,833 --> 02:12:39,875
+<b><font color='#f9feff'>pour voir si ça ferait une grande différence.</font></b>
+
+1015
+02:12:43,583 --> 02:12:46,291
+<b><font color='#f9feff'>L'arrêt le plus long dans une station de ravitaillement !</font></b>
+
+1016
+02:12:46,333 --> 02:12:49,791
+<b><font color='#f9feff'>Je n'ai en fait pas vraiment eu chaud pendant toute la course</font></b>
+
+1017
+02:12:49,791 --> 02:12:53,458
+<b><font color='#f9feff'>parce que j'utilisais énormément de glace.</font></b>
+
+1018
+02:12:53,458 --> 02:12:56,333
+<b><font color='#f9feff'>Il y avait évidemment des moments où je pouvais sentir qu'il faisait chaud</font></b>
+
+1019
+02:12:56,333 --> 02:12:59,083
+<b><font color='#f9feff'>mais je n'étais toujours pas vraiment à ma limite.</font></b>
+
+1020
+02:12:59,083 --> 02:13:03,041
+<b><font color='#f9feff'>Mais l'inconvénient de porter toute cette glace, c'est le poids supplémentaire.</font></b>
+
+1021
+02:13:03,041 --> 02:13:04,916
+<b><font color='#f9feff'>Je pense que je mettais environ 2 kilos de glace</font></b>
+
+1022
+02:13:04,916 --> 02:13:07,375
+<b><font color='#f9feff'>qui fondaient évidemment dans l'heure suivante.</font></b>
+
+1023
+02:13:07,375 --> 02:13:09,291
+<b><font color='#f9feff'>Mais ce n'est pas exactement léger.</font></b>
+
+1024
+02:13:09,291 --> 02:13:11,416
+<b><font color='#f9feff'>Et puis le temps nécessaire pour se remplir de</font></b>
+
+1025
+02:13:11,416 --> 02:13:13,875
+<b><font color='#f9feff'>toute cette glace à chaque station de ravitaillement</font></b>
+
+1026
+02:13:13,875 --> 02:13:18,708
+<b><font color='#f9feff'>empiétait vraiment sur la possibilité de rester dans le groupe de tête.</font></b>
+
+1027
+02:13:37,000 --> 02:13:38,583
+<b><font color='#f9feff'>À plus tard, mon ami.</font></b>
+
+1028
+02:13:38,583 --> 02:13:39,708
+<b><font color='#f9feff'>Bonne chance !</font></b>
+
+1029
+02:14:02,375 --> 02:14:03,333
+<b><font color='#f9feff'>Comment tu t'appelles ?</font></b>
+
+1030
+02:14:03,833 --> 02:14:04,791
+<b><font color='#f9feff'>Joe, quel est ton nom de famille ?</font></b>
+
+1031
+02:14:05,708 --> 02:14:06,500
+<b><font color='#f9feff'>Très bien.</font></b>
+
+1032
+02:14:06,500 --> 02:14:07,708
+<b><font color='#f9feff'>Et comment s'en sortent les gars ?</font></b>
+
+1033
+02:14:08,250 --> 02:14:11,583
+<b><font color='#f9feff'>Ils ont l'air plutôt frais compte tenu de la température.</font></b>
+
+1034
+02:14:11,583 --> 02:14:13,750
+<b><font color='#f9feff'>Je pense que les 5 gars qui sont passés jusqu'ici</font></b>
+
+1035
+02:14:13,750 --> 02:14:15,500
+<b><font color='#f9feff'>avaient l'air vraiment impressionnants</font></b>
+
+1036
+02:14:15,500 --> 02:14:16,000
+<b><font color='#f9feff'>Ah oui ?</font></b>
+
+1037
+02:14:16,000 --> 02:14:17,875
+<b><font color='#f9feff'>Et j'ai hâte d'en voir d'autres.</font></b>
+
+1038
+02:14:17,875 --> 02:14:22,291
+<b><font color='#f9feff'>Mais je suis franchement surpris de voir à quel point tout le monde gère bien la chaleur aujourd'hui.</font></b>
+
+1039
+02:14:22,291 --> 02:14:25,583
+<b><font color='#f9feff'>Ce n'est pas seulement une ou deux personnes qui partent trop vite,</font></b>
+
+1040
+02:14:25,583 --> 02:14:27,291
+<b><font color='#f9feff'>ils croient tous qu'ils peuvent faire face à ça.</font></b>
+
+1041
+02:14:34,958 --> 02:14:39,958
+<b><font color='#f9feff'>La chaleur était la seule chose avec laquelle je n'avais pas de problème.</font></b>
+
+1042
+02:14:39,958 --> 02:14:45,083
+<b><font color='#f9feff'>Je n'ai honnêtement utilisé aucune glace dans aucun des sacs.</font></b>
+
+1043
+02:14:45,083 --> 02:14:48,416
+<b><font color='#f9feff'>Je ne supporte vraiment pas la glace sur ma peau.</font></b>
+
+1044
+02:14:49,916 --> 02:14:51,791
+<b><font color='#f9feff'>Oh, je déteste le froid !</font></b>
+
+1045
+02:14:52,666 --> 02:14:54,125
+<b><font color='#f9feff'>C'est bon.</font></b>
+
+1046
+02:14:55,625 --> 02:14:57,708
+<b><font color='#f9feff'>Le ravitaillement à Western States est l'une de ces</font></b>
+
+1047
+02:14:57,708 --> 02:15:01,250
+<b><font color='#f9feff'>choses qui font la légende de cette course.</font></b>
+
+1048
+02:15:01,250 --> 02:15:06,208
+<b><font color='#f9feff'>On a plus l'impression d'un événement d'équipe que d'une course individuelle.</font></b>
+
+1049
+02:15:06,541 --> 02:15:14,166
+<b><font color='#f9feff'>Les accompagnateurs et les équipes de soutien font vraiment partie de la culture et de la course.</font></b>
+
+1050
+02:15:15,333 --> 02:15:16,416
+<b><font color='#f9feff'>Vas-y doucement.</font></b>
+
+1051
+02:15:16,416 --> 02:15:18,708
+<b><font color='#f9feff'>C'est là que tu commences à pousser.</font></b>
+
+1052
+02:15:19,250 --> 02:15:20,416
+<b><font color='#f9feff'>Lance la poursuite.</font></b>
+
+1053
+02:15:20,416 --> 02:15:21,666
+<b><font color='#f9feff'>Reste fort.</font></b>
+
+1054
+02:15:21,666 --> 02:15:22,916
+<b><font color='#f9feff'>Reste calme !</font></b>
+
+1055
+02:15:22,916 --> 02:15:23,666
+<b><font color='#f9feff'>Wow !</font></b>
+
+1056
+02:15:23,666 --> 02:15:24,750
+<b><font color='#f9feff'>Bien joué !</font></b>
+
+1057
+02:15:34,833 --> 02:15:39,666
+<b><font color='#f9feff'>Arriver à chaque ravitaillement me donnait à chaque fois une grande motivation.</font></b>
+
+1058
+02:15:39,666 --> 02:15:43,333
+<b><font color='#f9feff'>Et j'avais sur ma montre uniquement la distance jusqu'au prochain ravitaillement.</font></b>
+
+1059
+02:15:43,333 --> 02:15:46,375
+<b><font color='#f9feff'>Pas la distance totale ni la distance que j'avais parcourue,</font></b>
+
+1060
+02:15:46,375 --> 02:15:48,916
+<b><font color='#f9feff'>juste combien il restait jusqu'au prochain ravitaillement.</font></b>
+
+1061
+02:15:48,916 --> 02:15:52,375
+<b><font color='#f9feff'>Parce que je savais que cette distance-là, je pouvais la faire.</font></b>
+
+1062
+02:15:54,791 --> 02:15:57,916
+<b><font color='#f9feff'>J'ai eu de l'énergie tout au long de la course.</font></b>
+
+1063
+02:15:57,916 --> 02:16:00,375
+<b><font color='#f9feff'>Je pense que ce qui a changé plus tard dans la course,</font></b>
+
+1064
+02:16:00,375 --> 02:16:03,916
+<b><font color='#f9feff'>c'est que je pouvais courir un peu plus fluidement.</font></b>
+
+1065
+02:16:03,916 --> 02:16:07,125
+<b><font color='#f9feff'>Ma cheville a commencé à se desserrer un peu.</font></b>
+
+1066
+02:16:07,125 --> 02:16:09,625
+<b><font color='#f9feff'>Mais je ne dirais pas que j'allais plus vite,</font></b>
+
+1067
+02:16:09,625 --> 02:16:12,625
+<b><font color='#f9feff'>j'avançais simplement au même rythme tout le temps.</font></b>
+
+1068
+02:16:13,041 --> 02:16:16,458
+<b><font color='#f9feff'>Mais je ne pouvais pas aller vite.</font></b>
+
+1069
+02:16:27,833 --> 02:16:29,000
+<b><font color='#f9feff'>Bien joué.</font></b>
+
+1070
+02:16:29,000 --> 02:16:31,333
+<b><font color='#f9feff'>Je ne vois pas... mes yeux sont...</font></b>
+
+1071
+02:16:32,041 --> 02:16:34,458
+<b><font color='#f9feff'>La voilà, F7 !</font></b>
+
+1072
+02:16:35,500 --> 02:16:38,166
+<b><font color='#f9feff'>Devant, elle vient de dépasser Becca Windell je crois.</font></b>
+
+1073
+02:16:38,166 --> 02:16:40,750
+<b><font color='#f9feff'>Elle est là-haut en train de se battre avec Heather Jackson.</font></b>
+
+1074
+02:16:41,000 --> 02:16:44,333
+<b><font color='#f9feff'>Elle devrait arriver à Foresthill dans 5 à 10 minutes.</font></b>
+
+1075
+02:16:44,333 --> 02:16:46,416
+<b><font color='#f9feff'>Ok, à tout de suite.</font></b>
+
+1076
+02:16:46,416 --> 02:16:48,125
+<b><font color='#f9feff'>Allez, tu t'en sors très bien.</font></b>
+
+1077
+02:16:49,625 --> 02:16:52,333
+<b><font color='#f9feff'>Dossard numéro F7, Ida Nilsson !</font></b>
+
+1078
+02:16:52,333 --> 02:16:56,375
+<b><font color='#f9feff'>La championne de Suède revient à Western States pour la deuxième fois.</font></b>
+
+1079
+02:16:56,375 --> 02:17:00,125
+<b><font color='#f9feff'>L'année dernière, elle était passée tout près du record du parcours Masters.</font></b>
+
+1080
+02:17:00,125 --> 02:17:04,708
+<b><font color='#f9feff'>Il semblerait qu'elle soit maintenant environ 7ème au classement général.</font></b>
+
+1081
+02:17:04,708 --> 02:17:05,958
+<b><font color='#f9feff'>Oui, 7ème au classement général.</font></b>
+
+1082
+02:17:05,958 --> 02:17:09,333
+<b><font color='#f9feff'>Et elle a 25 minutes d'avance sur son passage ici par rapport à l'année dernière.</font></b>
+
+1083
+02:17:09,333 --> 02:17:10,250
+<b><font color='#f9feff'>Wow.</font></b>
+
+1084
+02:17:10,791 --> 02:17:12,416
+<b><font color='#f9feff'>25 minutes d'avance sur elle...</font></b>
+
+1085
+02:17:12,416 --> 02:17:14,041
+<b><font color='#f9feff'>Le record de la catégorie Masters semble bien parti.</font></b>
+
+1086
+02:17:14,041 --> 02:17:14,541
+<b><font color='#f9feff'>Ouais.</font></b>
+
+1087
+02:17:15,583 --> 02:17:18,625
+<b><font color='#f9feff'>Tout le monde, je crois, trouve de l'énergie quand on arrive à Foresthill,</font></b>
+
+1088
+02:17:18,625 --> 02:17:22,041
+<b><font color='#f9feff'>on retrouve les accompagnateurs et on court vraiment vite là-bas.</font></b>
+
+1089
+02:17:22,041 --> 02:17:24,125
+<b><font color='#f9feff'>Et moi j'ai vécu ce moment vraiment difficile.</font></b>
+
+1090
+02:17:24,125 --> 02:17:25,875
+<b><font color='#f9feff'>Je me disais : « Oh, je cours si mal ».</font></b>
+
+1091
+02:17:25,875 --> 02:17:29,208
+<b><font color='#f9feff'>Et je me sentais vraiment, vraiment lente pendant un moment.</font></b>
+
+1092
+02:18:00,125 --> 02:18:02,583
+<b><font color='#f9feff'>Ma stratégie était d'être un peu plus prudente</font></b>
+
+1093
+02:18:02,583 --> 02:18:09,291
+<b><font color='#f9feff'>et de ne pas m'effondrer, pour arriver à Foresthill en meilleure forme.</font></b>
+
+1094
+02:18:09,291 --> 02:18:11,500
+<b><font color='#f9feff'>Mais je ne sais pas si j'ai réussi, parce que j'ai</font></b>
+
+1095
+02:18:11,500 --> 02:18:15,666
+<b><font color='#f9feff'>commencé à me sentir vraiment mal en approchant de Foresthill,</font></b>
+
+1096
+02:18:15,666 --> 02:18:17,708
+<b><font color='#f9feff'>lors de cette dernière montée.</font></b>
+
+1097
+02:18:17,708 --> 02:18:21,208
+<b><font color='#f9feff'>Et je me disais, oh, j'avais l'impression de ne plus pouvoir manger</font></b>
+
+1098
+02:18:21,208 --> 02:18:24,916
+<b><font color='#f9feff'>et j'essayais, c'était comme : « Oh, peut-être que je devrais manger quelque chose de solide »,</font></b>
+
+1099
+02:18:24,916 --> 02:18:27,208
+<b><font color='#f9feff'>parce que je n'avais eu que des gels.</font></b>
+
+1100
+02:18:27,208 --> 02:18:29,166
+<b><font color='#f9feff'>J'ai demandé de la pastèque et du pain.</font></b>
+
+1101
+02:18:29,166 --> 02:18:31,916
+<b><font color='#f9feff'>Et c'était comme : « Oh, ça ne passait pas non plus ».</font></b>
+
+1102
+02:18:34,916 --> 02:18:37,041
+<b><font color='#f9feff'>On se sent si mal tout le temps.</font></b>
+
+1103
+02:18:37,041 --> 02:18:38,875
+<b><font color='#f9feff'>Dans d'autres courses on a l'impression de courir,</font></b>
+
+1104
+02:18:38,875 --> 02:18:42,791
+<b><font color='#f9feff'>dans cette course c'est comme si on se disait juste : « oh, je n'arrive pas à avancer ».</font></b>
+
+1105
+02:18:43,375 --> 02:18:46,375
+<b><font color='#f9feff'>Vraiment sans forme,</font></b>
+
+1106
+02:18:46,375 --> 02:18:48,250
+<b><font color='#f9feff'>comme un...</font></b>
+
+1107
+02:18:48,250 --> 02:18:51,541
+<b><font color='#f9feff'>Je n'arrive pas à monter et je n'arrive pas à descendre.</font></b>
+
+1108
+02:18:54,708 --> 02:18:57,750
+<b><font color='#f9feff'>Je veux dire, je savais que j'étais moins en forme</font></b>
+
+1109
+02:18:59,375 --> 02:19:00,833
+<b><font color='#f9feff'>cette année.</font></b>
+
+1110
+02:19:00,833 --> 02:19:06,083
+<b><font color='#f9feff'>Mais je pense que je fais une meilleure course jusqu'ici, on verra.</font></b>
+
+1111
+02:19:06,833 --> 02:19:09,875
+<b><font color='#f9feff'>Mon Dieu, tu as l'air en grande forme, fais attention en traversant la rue.</font></b>
+
+1112
+02:19:10,875 --> 02:19:12,000
+<b><font color='#f9feff'>Bravo à tous.</font></b>
+
+1113
+02:19:12,000 --> 02:19:14,583
+<b><font color='#f9feff'>Et puis j'ai beaucoup vomi.</font></b>
+
+1114
+02:19:14,583 --> 02:19:16,333
+<b><font color='#f9feff'>Et après ça j'ai commencé à me sentir mieux.</font></b>
+
+1115
+02:19:16,333 --> 02:19:18,208
+<b><font color='#f9feff'>J'ai pu commencer à accélérer,</font></b>
+
+1116
+02:19:18,208 --> 02:19:21,791
+<b><font color='#f9feff'>et on a recommencé à mieux courir en direction de la rivière.</font></b>
+
+1117
+02:19:21,791 --> 02:19:25,125
+<b><font color='#f9feff'>Donc, je crois que c'est là que la course a un peu basculé</font></b>
+
+1118
+02:19:25,125 --> 02:19:28,166
+<b><font color='#f9feff'>et que j'ai recommencé à me sentir bien,</font></b>
+
+1119
+02:19:28,166 --> 02:19:31,916
+<b><font color='#f9feff'>et oui, ensuite je courais bien</font></b>
+
+1120
+02:19:31,916 --> 02:19:34,458
+<b><font color='#f9feff'>lors de la dernière partie de la course.</font></b>
+
+1121
+02:19:35,666 --> 02:19:38,083
+<b><font color='#f9feff'>Je vais essayer de repartir.</font></b>
+
+1122
+02:19:38,083 --> 02:19:42,625
+<b><font color='#f9feff'>J'ai eu une très bonne section</font></b>
+
+1123
+02:19:42,625 --> 02:19:43,791
+<b><font color='#f9feff'>dans le canyon</font></b>
+
+1124
+02:19:43,791 --> 02:19:46,791
+<b><font color='#f9feff'>et ensuite la route, c'était vraiment terrible.</font></b>
+
+1125
+02:19:46,791 --> 02:19:48,666
+<b><font color='#f9feff'>Oh oui, il faisait tellement chaud.</font></b>
+
+1126
+02:19:49,375 --> 02:19:52,916
+<b><font color='#f9feff'>L'année dernière, j'ai eu l'honneur d'être l'assistante et la paceuse d'Ida</font></b>
+
+1127
+02:19:52,916 --> 02:19:55,833
+<b><font color='#f9feff'>lors de son premier Western States et de son premier 100 miles.</font></b>
+
+1128
+02:19:55,833 --> 02:19:58,791
+<b><font color='#f9feff'>Et je dirais que ce que je connais d'elle en tant que coéquipière</font></b>
+
+1129
+02:19:58,791 --> 02:20:01,333
+<b><font color='#f9feff'>a vraiment été mis en valeur pendant la course.</font></b>
+
+1130
+02:20:01,333 --> 02:20:05,333
+<b><font color='#f9feff'>Je dirais que c'est probablement dans les derniers 30 à 40 kilomètres</font></b>
+
+1131
+02:20:05,333 --> 02:20:07,750
+<b><font color='#f9feff'>quand j'étais avec elle à Green Gate</font></b>
+
+1132
+02:20:07,750 --> 02:20:11,166
+<b><font color='#f9feff'>le long du single track bien tracé vers l'arrivée,</font></b>
+
+1133
+02:20:11,166 --> 02:20:13,208
+<b><font color='#f9feff'>que c'est là qu'elle a vraiment atteint son point le plus bas.</font></b>
+
+1134
+02:20:13,208 --> 02:20:14,791
+<b><font color='#f9feff'>Elle avait des problèmes d'estomac.</font></b>
+
+1135
+02:20:14,791 --> 02:20:16,500
+<b><font color='#f9feff'>Elle a vomi plusieurs fois.</font></b>
+
+1136
+02:20:16,500 --> 02:20:18,750
+<b><font color='#f9feff'>Je veux dire, c'était un peu drôle parce qu'elle...</font></b>
+
+1137
+02:20:18,750 --> 02:20:21,708
+<b><font color='#f9feff'>pendant qu'elle vomissait, elle se penchait un peu...</font></b>
+
+1138
+02:20:21,708 --> 02:20:23,750
+<b><font color='#f9feff'>se courbait, vomissait.</font></b>
+
+1139
+02:20:23,750 --> 02:20:24,958
+<b><font color='#f9feff'>Et je disais, okay, ça va ?</font></b>
+
+1140
+02:20:24,958 --> 02:20:26,875
+<b><font color='#f9feff'>Et puis elle faisait quelques pas et puis ça recommençait.</font></b>
+
+1141
+02:20:26,875 --> 02:20:29,583
+<b><font color='#f9feff'>Et je me disais : "Allez, tout sortir, tu vas te sentir mieux".</font></b>
+
+1142
+02:20:29,583 --> 02:20:32,166
+<b><font color='#f9feff'>Et puis elle repartait à fond.</font></b>
+
+1143
+02:20:53,416 --> 02:20:56,500
+<b><font color='#f9feff'>Ils ont dit, je croyais qu'ils avaient dit lors du briefing,</font></b>
+
+1144
+02:20:56,500 --> 02:20:59,458
+<b><font color='#f9feff'>que la rivière, ils allaient arrêter un barrage plus haut,</font></b>
+
+1145
+02:20:59,458 --> 02:21:02,375
+<b><font color='#f9feff'>donc ce ne serait qu'à environ 250 centimètres de profondeur.</font></b>
+
+1146
+02:21:02,375 --> 02:21:04,250
+<b><font color='#f9feff'>Mais je jure qu'à un moment c'était au-dessus de la tête.</font></b>
+
+1147
+02:21:04,250 --> 02:21:07,166
+<b><font color='#f9feff'>J'étais accroché à la corde et c'était un peu comme,</font></b>
+
+1148
+02:21:07,166 --> 02:21:08,916
+<b><font color='#f9feff'>c'était à hauteur d'homme.</font></b>
+
+1149
+02:21:08,916 --> 02:21:10,958
+<b><font color='#f9feff'>Ce qui m'a déçu, c'est que j'espérais qu'au moins</font></b>
+
+1150
+02:21:10,958 --> 02:21:14,833
+<b><font color='#f9feff'>j'aurais de l'assistance avant la traversée de la rivière à Rucky Chucky.</font></b>
+
+1151
+02:21:15,166 --> 02:21:17,291
+<b><font color='#f9feff'>Mais il n'y en avait pas, alors j'ai fait le plein de glace</font></b>
+
+1152
+02:21:17,291 --> 02:21:19,875
+<b><font color='#f9feff'>et j'ai pris de l'eau au poste de ravitaillement.</font></b>
+
+1153
+02:21:19,875 --> 02:21:23,750
+<b><font color='#f9feff'>J'ai traversé la rivière, toute la glace est sortie des poches de ma chemise.</font></b>
+
+1154
+02:21:23,750 --> 02:21:26,166
+<b><font color='#f9feff'>Et puis j'ai atteint l'autre rive et il n'y avait pas d'assistance là non plus.</font></b>
+
+1155
+02:21:26,166 --> 02:21:29,041
+<b><font color='#f9feff'>Pendant ce temps, on regarde le poste de ravitaillement à Rucky Chucky</font></b>
+
+1156
+02:21:29,041 --> 02:21:33,500
+<b><font color='#f9feff'>et Petter Engdahl, le grand athlète suédois qui a eu</font></b>
+
+1157
+02:21:33,750 --> 02:21:35,250
+<b><font color='#f9feff'>du mal aujourd'hui.</font></b>
+
+1158
+02:21:35,250 --> 02:21:38,541
+<b><font color='#f9feff'>Il semble qu'il termine probablement dans notre top 20.</font></b>
+
+1159
+02:21:38,541 --> 02:21:42,250
+<b><font color='#f9feff'>Il court avec son pacemaker, l'athlète pro Eric LiPuma.</font></b>
+
+1160
+02:21:43,125 --> 02:21:46,708
+<b><font color='#f9feff'>Petter Engdahl a fait une lourde chute dans les premiers kilomètres de la course</font></b>
+
+1161
+02:21:46,708 --> 02:21:50,541
+<b><font color='#f9feff'>juste au moment où ils atteignaient le sommet de l'escarpement vers la Granite Chief Wilderness</font></b>
+
+1162
+02:21:52,208 --> 02:21:53,083
+<b><font color='#f9feff'>Continue à te battre mon ami !</font></b>
+
+1163
+02:21:53,083 --> 02:21:54,125
+<b><font color='#f9feff'>Continue à te battre !</font></b>
+
+1164
+02:21:55,708 --> 02:21:59,208
+<b><font color='#f9feff'>On a reçu des rapports indiquant qu'il s'était potentiellement tordu la cheville.</font></b>
+
+1165
+02:21:59,208 --> 02:22:02,291
+<b><font color='#f9feff'>Qu'il avait quelques écorchures.</font></b>
+
+1166
+02:22:10,416 --> 02:22:13,333
+<b><font color='#f9feff'>Donc je veux dire, Heather Jackson, elle était avant moi.</font></b>
+
+1167
+02:22:13,333 --> 02:22:18,000
+<b><font color='#f9feff'>Et j'ai juste commencé à sprinter là-bas et je me suis jeté à l'eau.</font></b>
+
+1168
+02:22:18,000 --> 02:22:22,125
+<b><font color='#f9feff'>Et puis c'est drôle quand elle a été complètement choquée</font></b>
+
+1169
+02:22:22,125 --> 02:22:24,750
+<b><font color='#f9feff'>parce que je veux dire, je n'avais pas planifié cette technique.</font></b>
+
+1170
+02:22:24,750 --> 02:22:28,333
+<b><font color='#f9feff'>C'était juste naturel quand l'eau était assez haute.</font></b>
+
+1171
+02:22:28,333 --> 02:22:31,083
+<b><font color='#f9feff'>Et les gens marchaient sur les pierres en glissant.</font></b>
+
+1172
+02:22:31,083 --> 02:22:35,541
+<b><font color='#f9feff'>Et moi je m'agrippais juste à la corde en flottant à la place.</font></b>
+
+1173
+02:22:35,541 --> 02:22:38,000
+<b><font color='#f9feff'>Donc ça allait super vite dans la rivière.</font></b>
+
+1174
+02:22:38,250 --> 02:22:41,458
+<b><font color='#f9feff'>Et je me disais, okay, je dois rattraper mon retard.</font></b>
+
+1175
+02:22:41,458 --> 02:22:43,083
+<b><font color='#f9feff'>Et c'est venu naturellement.</font></b>
+
+1176
+02:22:43,083 --> 02:22:45,333
+<b><font color='#f9feff'>Et j'ai dépassé son accompagnateur.</font></b>
+
+1177
+02:22:45,500 --> 02:22:47,625
+<b><font color='#f9feff'>Je suis arrivé vraiment vite,</font></b>
+
+1178
+02:22:47,625 --> 02:22:49,125
+<b><font color='#f9feff'>et je pense qu'elle a été choquée.</font></b>
+
+1179
+02:22:49,125 --> 02:22:50,833
+<b><font color='#f9feff'>Et c'était genre, "laisse-moi juste passer !"</font></b>
+
+1180
+02:22:50,833 --> 02:22:53,083
+<b><font color='#f9feff'>Et ensuite je l'ai rattrapée,</font></b>
+
+1181
+02:22:53,083 --> 02:22:55,333
+<b><font color='#f9feff'>et je pense que j'ai juste continué,</font></b>
+
+1182
+02:22:55,333 --> 02:22:58,250
+<b><font color='#f9feff'>en essayant de courir fort dans cette montée</font></b>
+
+1183
+02:22:58,250 --> 02:23:00,375
+<b><font color='#f9feff'>en montant vers Green Gate</font></b>
+
+1184
+02:23:02,333 --> 02:23:05,333
+<b><font color='#f9feff'>Okay, Jon Albon, il a été champion OCC</font></b>
+
+1185
+02:23:05,333 --> 02:23:07,041
+<b><font color='#f9feff'>il a été champion CCC.</font></b>
+
+1186
+02:23:07,041 --> 02:23:10,791
+<b><font color='#f9feff'>Je crois qu'il a été champion du monde en course à obstacles.</font></b>
+
+1187
+02:23:10,791 --> 02:23:13,500
+<b><font color='#f9feff'>Il a gagné Transvulcania il y a environ six semaines.</font></b>
+
+1188
+02:23:13,500 --> 02:23:15,541
+<b><font color='#f9feff'>Il a gagné Templiers à l'automne.</font></b>
+
+1189
+02:23:15,541 --> 02:23:18,708
+<b><font color='#f9feff'>C'est l'un de ces athlètes qui gagne plus souvent qu'il ne perd.</font></b>
+
+1190
+02:23:19,125 --> 02:23:24,125
+<b><font color='#f9feff'>Jonathan Albon réalisant des débuts spectaculaires sur 100 miles ici à Western States,</font></b>
+
+1191
+02:23:24,125 --> 02:23:26,166
+<b><font color='#f9feff'>se situant juste en dehors du top cinq maintenant.</font></b>
+
+1192
+02:23:26,416 --> 02:23:28,250
+<b><font color='#f9feff'>J'espérais tout au long de la course</font></b>
+
+1193
+02:23:28,250 --> 02:23:31,416
+<b><font color='#f9feff'>que les gens allaient simplement s'épuiser et abandonner en tête.</font></b>
+
+1194
+02:23:31,416 --> 02:23:34,000
+<b><font color='#f9feff'>Et c'est ce qui arrive dans la majorité des ultras.</font></b>
+
+1195
+02:23:34,000 --> 02:23:36,541
+<b><font color='#f9feff'>Surtout les Américains quand ils ne courent pas aux États-Unis.</font></b>
+
+1196
+02:23:36,541 --> 02:23:37,708
+<b><font color='#f9feff'>Ils partent trop vite,</font></b>
+
+1197
+02:23:37,708 --> 02:23:40,625
+<b><font color='#f9feff'>dans les 50 derniers kilomètres les gens commencent à revenir vers vous.</font></b>
+
+1198
+02:23:40,625 --> 02:23:42,000
+<b><font color='#f9feff'>Vous commencez à rattraper des gens,</font></b>
+
+1199
+02:23:42,000 --> 02:23:43,250
+<b><font color='#f9feff'>et ça vous donne un petit coup de boost.</font></b>
+
+1200
+02:23:43,250 --> 02:23:45,416
+<b><font color='#f9feff'>Après Foresthill, j'ai rattrapé Dakota</font></b>
+
+1201
+02:23:45,416 --> 02:23:46,458
+<b><font color='#f9feff'>et je me suis dit, bien, c'est tout</font></b>
+
+1202
+02:23:46,458 --> 02:23:47,333
+<b><font color='#f9feff'>j'ai une personne,</font></b>
+
+1203
+02:23:47,333 --> 02:23:49,041
+<b><font color='#f9feff'>super, si quelqu'un d'autre mourait</font></b>
+
+1204
+02:23:49,041 --> 02:23:51,541
+<b><font color='#f9feff'>j'étais bien placé pour commencer à récupérer des positions.</font></b>
+
+1205
+02:23:51,541 --> 02:23:52,750
+<b><font color='#f9feff'>Personne d'autre n'est mort.</font></b>
+
+1206
+02:23:52,750 --> 02:23:55,041
+<b><font color='#f9feff'>Tout le monde a très bien couru,</font></b>
+
+1207
+02:23:55,041 --> 02:23:56,625
+<b><font color='#f9feff'>fort jusqu'à l'arrivée.</font></b>
+
+1208
+02:23:56,625 --> 02:23:58,125
+<b><font color='#f9feff'>Je me suis même fait rattraper et dépasser.</font></b>
+
+1209
+02:23:58,125 --> 02:23:58,875
+<b><font color='#f9feff'>Donc ce n'était pas..</font></b>
+
+1210
+02:23:58,875 --> 02:24:01,000
+<b><font color='#f9feff'>Les gens étaient vraiment bien préparés pour cette course.</font></b>
+
+1211
+02:24:01,000 --> 02:24:02,333
+<b><font color='#f9feff'>C'était un plateau vraiment relevé</font></b>
+
+1212
+02:24:02,333 --> 02:24:04,833
+<b><font color='#f9feff'>et ils avaient pris leur préparation au sérieux.</font></b>
+
+1213
+02:24:04,833 --> 02:24:06,458
+<b><font color='#f9feff'>Ils savaient ce qu'ils devaient faire</font></b>
+
+1214
+02:24:06,458 --> 02:24:08,041
+<b><font color='#f9feff'>et ils l'ont accompli.</font></b>
+
+1215
+02:24:08,041 --> 02:24:13,000
+<b><font color='#f9feff'>Et les gens ont exécuté bien mieux que je n'aurais pu l'imaginer.</font></b>
+
+1216
+02:24:13,000 --> 02:24:17,291
+<b><font color='#f9feff'>Jon Albon quitte le dernier poste de ravitaillement accessible par équipe pour commencer</font></b>
+
+1217
+02:24:17,291 --> 02:24:20,541
+<b><font color='#f9feff'>la longue descente douce vers No Hands Bridge.</font></b>
+
+1218
+02:24:20,916 --> 02:24:25,416
+<b><font color='#f9feff'>De là, c'est seulement 5 km avec environ 200 mètres de montée jusqu'à Robie Point.</font></b>
+
+1219
+02:24:25,416 --> 02:24:29,625
+<b><font color='#f9feff'>Puis le glorieux dernier mile à travers les rues d'Auburn, en Californie,</font></b>
+
+1220
+02:24:29,625 --> 02:24:31,625
+<b><font color='#f9feff'>jusqu'à la piste de Placer High School.</font></b>
+
+1221
+02:24:31,791 --> 02:24:34,541
+<b><font color='#f9feff'>Et puis en fait, Henriette m'a dit : « Allez, Jon, tu dois courir plus vite ! »</font></b>
+
+1222
+02:24:34,541 --> 02:24:35,916
+<b><font color='#f9feff'>Genre, « ils te rattrapent ! »</font></b>
+
+1223
+02:24:35,916 --> 02:24:38,750
+<b><font color='#f9feff'>« Allez, tu peux le faire, pousse maintenant ! »</font></b>
+
+1224
+02:24:39,000 --> 02:24:42,458
+<b><font color='#f9feff'>Et je l'ai regardée, puis j'ai regardé devant moi sur le parcours.</font></b>
+
+1225
+02:24:42,458 --> 02:24:43,958
+<b><font color='#f9feff'>Et je ne voyais personne.</font></b>
+
+1226
+02:24:43,958 --> 02:24:45,583
+<b><font color='#f9feff'>Alors j'ai dit : « Non ».</font></b>
+
+1227
+02:24:45,958 --> 02:24:47,916
+<b><font color='#f9feff'>À moins que je puisse voir quelqu'un</font></b>
+
+1228
+02:24:47,916 --> 02:24:50,625
+<b><font color='#f9feff'>je ne cours pas plus vite que nécessaire.</font></b>
+
+1229
+02:24:50,625 --> 02:24:53,791
+<b><font color='#f9feff'>Je vais juste courir jusqu'à la ligne d'arrivée comme je le veux.</font></b>
+
+1230
+02:25:33,250 --> 02:25:35,208
+<b><font color='#f9feff'>Y mettre l'émotion, y mettre le cœur</font></b>
+
+1231
+02:25:35,208 --> 02:25:36,916
+<b><font color='#f9feff'>c'est magnifique !</font></b>
+
+1232
+02:25:51,416 --> 02:25:54,875
+<b><font color='#f9feff'>Je ne sais pas si je dirais que c'était émouvant</font></b>
+
+1233
+02:25:54,875 --> 02:25:57,083
+<b><font color='#f9feff'>parce que je me sentais vraiment vidé.</font></b>
+
+1234
+02:25:57,083 --> 02:26:03,333
+<b><font color='#f9feff'>Et j'étais tellement fatigué, à la fois physiquement et mentalement.</font></b>
+
+1235
+02:26:04,541 --> 02:26:05,166
+<b><font color='#f9feff'>Génial !</font></b>
+
+1236
+02:26:05,166 --> 02:26:06,208
+<b><font color='#f9feff'>Le voilà, Petter !</font></b>
+
+1237
+02:26:06,208 --> 02:26:06,708
+<b><font color='#f9feff'>Allez !</font></b>
+
+1238
+02:26:06,708 --> 02:26:08,333
+<b><font color='#f9feff'>Voilà la piste, allez mon vieux !</font></b>
+
+1239
+02:26:08,541 --> 02:26:09,458
+<b><font color='#f9feff'>Tu peux le voir !</font></b>
+
+1240
+02:26:09,458 --> 02:26:10,083
+<b><font color='#f9feff'>Allez !</font></b>
+
+1241
+02:26:10,791 --> 02:26:16,541
+<b><font color='#f9feff'>Lutter aussi longtemps et traverser tout ça depuis le début.</font></b>
+
+1242
+02:26:16,541 --> 02:26:21,416
+<b><font color='#f9feff'>Et travailler si dur pour me rendre jusqu'à la ligne d'arrivée.</font></b>
+
+1243
+02:26:21,916 --> 02:26:23,250
+<b><font color='#f9feff'>Allez Petter !</font></b>
+
+1244
+02:27:31,208 --> 02:27:37,125
+<b><font color='#f9feff'>Je pense que j'avais exactement 40 minutes avant 17 heures quand nous avons passé No Hands Bridge.</font></b>
+
+1245
+02:27:37,125 --> 02:27:42,250
+<b><font color='#f9feff'>Et je sais que c'est limite, parce que si vous ne courez pas bien là-bas</font></b>
+
+1246
+02:27:42,250 --> 02:27:43,958
+<b><font color='#f9feff'>ça peut prendre plus longtemps.</font></b>
+
+1247
+02:27:43,958 --> 02:27:48,291
+<b><font color='#f9feff'>On voit le temps, et on se dit : « Oh, je peux y arriver », parce qu'il n'y a plus qu'une montée</font></b>
+
+1248
+02:27:48,291 --> 02:27:51,041
+<b><font color='#f9feff'>et ensuite on peut courir assez vite en descente.</font></b>
+
+1249
+02:27:51,041 --> 02:27:52,833
+<b><font color='#f9feff'>Fais ce tour de piste !</font></b>
+
+1250
+02:27:53,875 --> 02:27:56,000
+<b><font color='#f9feff'>Le sub 17 est à toi, allons-y !</font></b>
+
+1251
+02:27:56,250 --> 02:27:59,375
+<b><font color='#f9feff'>Ida Nilsson en route vers une performance sub 17 heures pour</font></b>
+
+1252
+02:27:59,375 --> 02:28:03,416
+<b><font color='#f9feff'>pulvériser le record du parcours Masters ici à Western States.</font></b>
+
+1253
+02:28:47,333 --> 02:28:50,833
+<b><font color='#f9feff'>Encore une arrivée incroyable ici par Ida Nilsson.</font></b>
+
+1254
+02:28:50,833 --> 02:28:55,916
+<b><font color='#f9feff'>Nous n'avons pas encore vérifié le temps d'arrivée officiel, mais nous pensons qu'il est environ 45 minutes</font></b>
+
+1255
+02:28:55,916 --> 02:28:58,666
+<b><font color='#f9feff'>en dessous du record du parcours Masters existant.</font></b>
+
+1256
+02:29:00,250 --> 02:29:02,000
+<b><font color='#f9feff'>Incroyable !</font></b>
+
+1257
+02:29:02,000 --> 02:29:03,916
+<b><font color='#f9feff'>Sub 17 !</font></b>
+
+1258
+02:29:03,916 --> 02:29:06,666
+<b><font color='#f9feff'>Bravo !</font></b>
+
+1259
+02:29:06,666 --> 02:29:08,875
+<b><font color='#f9feff'>Je suis tellement fier de toi.</font></b>
+
+1260
+02:29:59,541 --> 02:30:02,041
+<b><font color='#f9feff'>Je pense que cette année c'était</font></b>
+
+1261
+02:30:02,041 --> 02:30:04,041
+<b><font color='#f9feff'>des performances vraiment remarquables.</font></b>
+
+1262
+02:30:04,041 --> 02:30:06,458
+<b><font color='#f9feff'>Je pense, eh bien, Ida avait déjà couru avant.</font></b>
+
+1263
+02:30:07,583 --> 02:30:10,291
+<b><font color='#f9feff'>Mais cette année je pense qu'elle a très bien géré sa course,</font></b>
+
+1264
+02:30:10,291 --> 02:30:12,708
+<b><font color='#f9feff'>surtout la dernière partie, elle volait.</font></b>
+
+1265
+02:30:12,708 --> 02:30:16,875
+<b><font color='#f9feff'>Elle a réalisé le deuxième meilleur temps de tous les temps de la rivière jusqu'à la ligne d'arrivée,</font></b>
+
+1266
+02:30:16,875 --> 02:30:19,666
+<b><font color='#f9feff'>ce qui est incroyable à son âge.</font></b>
+
+1267
+02:30:19,666 --> 02:30:24,166
+<b><font color='#f9feff'>La voir performer aussi bien maintenant</font></b>
+
+1268
+02:30:25,166 --> 02:30:26,708
+<b><font color='#f9feff'>j'étais très heureux pour elle.</font></b>
+
+1269
+02:30:27,125 --> 02:30:29,458
+<b><font color='#f9feff'>Jon a aussi fait une très bonne course, pour ce qui est</font></b>
+
+1270
+02:30:29,458 --> 02:30:34,208
+<b><font color='#f9feff'>de son premier 100 miles et de n'avoir eu aucun problème,</font></b>
+
+1271
+02:30:34,208 --> 02:30:38,916
+<b><font color='#f9feff'>je pense que ça en dit long sur sa performance.</font></b>
+
+1272
+02:30:39,208 --> 02:30:42,333
+<b><font color='#f9feff'>Il a réalisé un temps incroyable et je pense qu'il a</font></b>
+
+1273
+02:30:42,333 --> 02:30:46,625
+<b><font color='#f9feff'>beaucoup appris au fil des années où il souhaite y retourner</font></b>
+
+1274
+02:30:46,625 --> 02:30:51,375
+<b><font color='#f9feff'>parce qu'il a très bien géré sa course et je pense qu'il sait maintenant où il peut pousser davantage.</font></b>
+
+1275
+02:30:51,625 --> 02:30:57,416
+<b><font color='#f9feff'>Et Petter, je pense que ce qui était le plus impressionnant, c'est qu'il a terminé.</font></b>
+
+1276
+02:30:57,416 --> 02:30:59,708
+<b><font color='#f9feff'>Quand je l'ai vu avoir tous ces problèmes</font></b>
+
+1277
+02:30:59,708 --> 02:31:01,666
+<b><font color='#f9feff'>au début de la course, avec une chute.</font></b>
+
+1278
+02:31:01,875 --> 02:31:04,416
+<b><font color='#f9feff'>Tous les problèmes qu'il avait à l'entraînement les semaines précédentes,</font></b>
+
+1279
+02:31:04,416 --> 02:31:07,791
+<b><font color='#f9feff'>c'était comme : « Ah, il n'a aucune chance de finir ».</font></b>
+
+1280
+02:31:08,166 --> 02:31:13,583
+<b><font color='#f9feff'>Il peut vraiment entrer dans cette zone de souffrance et endurer jusqu'au bout.</font></b>
+
+1281
+02:31:13,583 --> 02:31:16,375
+<b><font color='#f9feff'>Je n'ai aucun doute qu'il peut faire beaucoup, beaucoup mieux</font></b>
+
+1282
+02:31:16,375 --> 02:31:22,291
+<b><font color='#f9feff'>parce qu'avec, comment était-il au kilomètre 10 pour pouvoir finir, c'était fou.</font></b>
+
+1283
+02:31:22,291 --> 02:31:25,166
+<b><font color='#f9feff'>Donc je pense, même si Romsdal n'est probablement pas le</font></b>
+
+1284
+02:31:25,166 --> 02:31:27,791
+<b><font color='#f9feff'>meilleur endroit pour se préparer au Western States, c'est...</font></b>
+
+1285
+02:31:27,791 --> 02:31:28,958
+<b><font color='#f9feff'>tout en dénivelé,</font></b>
+
+1286
+02:31:28,958 --> 02:31:30,083
+<b><font color='#f9feff'>très froid.</font></b>
+
+1287
+02:31:30,083 --> 02:31:33,791
+<b><font color='#f9feff'>Je pense que tous les athlètes d'ici ont fait un travail incroyable.</font></b>
+
+1288
+02:31:38,458 --> 02:31:41,708
+<b><font color='#f9feff'>Je pense vraiment qu'à Romsdalen, nous avons un bon</font></b>
+
+1289
+02:31:41,708 --> 02:31:44,666
+<b><font color='#f9feff'>équilibre entre essayer de vraiment bien s'entraîner,</font></b>
+
+1290
+02:31:44,666 --> 02:31:47,541
+<b><font color='#f9feff'>mais aussi faire de belles sorties et être en montagne</font></b>
+
+1291
+02:31:47,541 --> 02:31:53,000
+<b><font color='#f9feff'>et vivre des aventures, et il ne s'agit pas uniquement d'essayer d'obtenir le meilleur VO2 Max</font></b>
+
+1292
+02:31:53,000 --> 02:31:57,833
+<b><font color='#f9feff'>ou les meilleurs chiffres. Il s'agit de l'ensemble du package,</font></b>
+
+1293
+02:31:57,833 --> 02:32:01,083
+<b><font color='#f9feff'>et le plaisir en fait aussi largement partie.</font></b>
+
+1294
+02:32:01,083 --> 02:32:02,458
+<b><font color='#f9feff'>Donc, voilà.</font></b>
+
+1295
+02:32:02,458 --> 02:32:05,750
+<b><font color='#f9feff'>J'ai vraiment beaucoup appris depuis que je me suis installé à Romsdalen.</font></b>
+
+1296
+02:32:05,750 --> 02:32:10,833
+<b><font color='#f9feff'>Que ce soit le meilleur terrain ici pour s'entraîner aux courses auxquelles je participe,</font></b>
+
+1297
+02:32:10,833 --> 02:32:15,416
+<b><font color='#f9feff'>comme même dans les Alpes, comme les courses UTMB, ou certainement pour Western,</font></b>
+
+1298
+02:32:15,416 --> 02:32:20,833
+<b><font color='#f9feff'>ce n'est certainement pas le cas. Mais est-ce que je l'échangerais contre quoi que ce soit d'autre au monde ?</font></b>
+
+1299
+02:32:20,833 --> 02:32:25,125
+<b><font color='#f9feff'>Certainement pas. C'est juste un endroit vraiment agréable où vivre,</font></b>
+
+1300
+02:32:25,125 --> 02:32:28,458
+<b><font color='#f9feff'>il y a des terrains vraiment intéressants sur lesquels s'entraîner,</font></b>
+
+1301
+02:32:28,458 --> 02:32:30,458
+<b><font color='#f9feff'>et il y a aussi des gens vraiment sympathiques ici.</font></b>
+
+1302
+02:32:43,375 --> 02:32:48,958
+<b><font color='#f9feff'>Pourquoi pensez-vous que tant de personnes à Romsdalen sont si douées pour la course à pied ?</font></b>
+
+1303
+02:32:49,708 --> 02:32:55,208
+<b><font color='#f9feff'>Est-ce parce que les meilleurs sont venus s'y installer, ou y a-t-il autre chose ?</font></b>
+
+1304
+02:32:55,416 --> 02:33:00,625
+<b><font color='#f9feff'>Non, je veux dire, il y a beaucoup d'endroits où les gens se rassemblent.</font></b>
+
+1305
+02:33:00,625 --> 02:33:05,416
+<b><font color='#f9feff'>On peut dire que là où vous avez un bon environnement d'entraînement,</font></b>
+
+1306
+02:33:05,416 --> 02:33:09,833
+<b><font color='#f9feff'>je pense que les gens se rassembleront. Et puis aussi quand vous connaissez quelqu'un,</font></b>
+
+1307
+02:33:09,833 --> 02:33:13,166
+<b><font color='#f9feff'>certaines personnes y restent, c'est aussi plus facile de s'y installer.</font></b>
+
+1308
+02:33:13,166 --> 02:33:17,416
+<b><font color='#f9feff'>Donc je pense que nous avons vraiment un bon endroit ici pour s'entraîner.</font></b>
+
+1309
+02:33:17,416 --> 02:33:19,708
+<b><font color='#f9feff'>Si vous vivez quelque part en Norvège ou en</font></b>
+
+1310
+02:33:19,708 --> 02:33:22,166
+<b><font color='#f9feff'>Suède, c'est probablement l'un des meilleurs endroits.</font></b>
+
+1311
+02:33:22,166 --> 02:33:26,125
+<b><font color='#f9feff'>Mais bien sûr, il pourrait y avoir d'autres bons endroits.</font></b>
+
+1312
+02:33:26,125 --> 02:33:31,541
+<b><font color='#f9feff'>Donc je pense que c'est vraiment bien que nous ayons un groupe de personnes ici.</font></b>
+
+1313
+02:33:31,541 --> 02:33:37,000
+<b><font color='#f9feff'>Parce que pour moi en tout cas, je pense que c'est super sympa de s'entraîner avec des gens</font></b>
+
+1314
+02:33:37,000 --> 02:33:40,208
+<b><font color='#f9feff'>et pas seulement de s'entraîner seul.</font></b>
+
+1315
+02:33:40,208 --> 02:33:43,875
+<b><font color='#f9feff'>Je ne sais pas, pour moi ça semble normal de venir de l'athlétisme sur piste</font></b>
+
+1316
+02:33:43,875 --> 02:33:48,041
+<b><font color='#f9feff'>ou que vous vous entraînez en groupe, et j'apprécie ça.</font></b>
+
+1317
+02:33:49,291 --> 02:33:52,791
+<b><font color='#f9feff'>Je pense que beaucoup de coureurs de trail et d'athlètes de montagne</font></b>
+
+1318
+02:33:52,791 --> 02:33:54,916
+<b><font color='#f9feff'>sont peut-être habitués à s'entraîner beaucoup seuls.</font></b>
+
+1319
+02:33:54,916 --> 02:33:57,625
+<b><font color='#f9feff'>Certaines personnes s'entraînent presque uniquement seules</font></b>
+
+1320
+02:33:57,625 --> 02:34:01,625
+<b><font color='#f9feff'>parce qu'il n'y a personne d'autre autour, ou parce qu'ils préfèrent ça.</font></b>
+
+1321
+02:34:01,625 --> 02:34:08,208
+<b><font color='#f9feff'>Je pense que c'est une belle chose ici de pouvoir s'entraîner ensemble.</font></b>
+
+1322
+02:34:08,208 --> 02:34:12,333
+<b><font color='#f9feff'>Et bien sûr, il y a aussi beaucoup d'entraînement en solo.</font></b>
+
+1323
+02:34:12,333 --> 02:34:16,125
+<b><font color='#f9feff'>Mais maintenant je sens que c'est un bon mélange d'avoir la possibilité</font></b>
+
+1324
+02:34:16,125 --> 02:34:20,333
+<b><font color='#f9feff'>d'avoir quelques séances d'entraînement et de belles sorties ensemble.</font></b>
+
+1325
+02:34:20,333 --> 02:34:24,541
+<b><font color='#f9feff'>Et puis on peut faire une partie du travail seul.</font></b>
+
+1326
+02:34:29,666 --> 02:34:31,291
+<b><font color='#f9feff'>Ça va ?</font></b>
+
+1327
+02:34:31,625 --> 02:34:32,791
+<b><font color='#f9feff'>Oui</font></b>
+
+1328
+02:34:36,583 --> 02:34:38,333
+<b><font color='#f9feff'>Beaucoup de gens parlent de la méthode norvégienne,</font></b>
+
+1329
+02:34:38,333 --> 02:34:42,083
+<b><font color='#f9feff'>mais je pense vraiment qu'il y a la méthode Ida ou la méthode Kilian,</font></b>
+
+1330
+02:34:42,083 --> 02:34:43,625
+<b><font color='#f9feff'>la méthode Romsdal.</font></b>
+
+1331
+02:34:43,625 --> 02:34:46,500
+<b><font color='#f9feff'>J'ai l'impression que c'est, du moins dans le monde du trail,</font></b>
+
+1332
+02:34:46,500 --> 02:34:48,333
+<b><font color='#f9feff'>ce qui a été pleinement démontré ces dernières années</font></b>
+
+1333
+02:34:48,333 --> 02:34:52,791
+<b><font color='#f9feff'>et nous continuons à voir des performances absolument incroyables venir de leur camp.</font></b>
+
+1334
+02:34:52,791 --> 02:34:55,208
+<b><font color='#f9feff'>Et j'ai hâte de voir ce qui vient ensuite.</font></b>
+
+1335
+02:35:43,750 --> 02:35:45,500
+<b><font color='#f9feff'>J'adorerais le refaire, c'est certain.</font></b>
+
+1336
+02:35:45,500 --> 02:35:53,041
+<b><font color='#f9feff'>C'était l'un des événements les plus spéciaux que j'aie jamais vécus.</font></b>
+
+1337
+02:35:53,041 --> 02:35:54,958
+<b><font color='#f9feff'>J'adorerais revenir.</font></b>
+
+1338
+02:35:54,958 --> 02:36:00,291
+<b><font color='#f9feff'>Je ne pense pas l'année prochaine, mais à un moment dans le futur, c'est sûr.</font></b>
+
+1339
+02:36:00,291 --> 02:36:02,375
+<b><font color='#f9feff'>Si vous m'aviez demandé si j'allais un jour recourir quand j'ai terminé,</font></b>
+
+1340
+02:36:02,375 --> 02:36:03,791
+<b><font color='#f9feff'>j'aurais dit non.</font></b>
+
+1341
+02:36:03,791 --> 02:36:07,583
+<b><font color='#f9feff'>Si vous m'aviez demandé si j'allais faire le UTMB, j'aurais dit absolument pas.</font></b>
+
+1342
+02:36:07,583 --> 02:36:10,750
+<b><font color='#f9feff'>Et si vous m'aviez demandé de faire le Western States, j'aurais dit catégoriquement non.</font></b>
+
+1343
+02:36:10,750 --> 02:36:13,625
+<b><font color='#f9feff'>Alors que maintenant, je ne sais pas. On verra.</font></b>
+
+1344
+02:36:14,000 --> 02:36:18,041
+<b><font color='#f9feff'>Je comprends aussi avec le parcours pourquoi des gens le font 10 années de suite,</font></b>
+
+1345
+02:36:18,041 --> 02:36:19,375
+<b><font color='#f9feff'>ou 10 ans.</font></b>
+
+1346
+02:36:19,375 --> 02:36:22,625
+<b><font color='#f9feff'>Parce que c'est quelque chose qui vous prend,</font></b>
+
+1347
+02:36:22,625 --> 02:36:28,500
+<b><font color='#f9feff'>et qui vous donne envie de toujours le faire de manière plus parfaite, et mieux.</font></b>
+
+1348
+02:36:28,500 --> 02:36:30,125
+<b><font color='#f9feff'>Donc on verra.</font></b>

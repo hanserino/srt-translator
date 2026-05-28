@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SRT Translator — English to French</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 680px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fff; }
+  h1 { font-size: 18px; font-weight: 500; margin-bottom: 4px; }
+  p.sub { font-size: 13px; color: #666; margin-bottom: 1.5rem; }
+  #upload-area { border: 1.5px dashed #ccc; border-radius: 12px; padding: 2rem; text-align: center; cursor: pointer; background: #f9f9f9; margin-bottom: 1rem; }
+  #upload-area:hover { border-color: #999; }
+  #file-info { display: none; background: #f3f3f3; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #555; margin-bottom: 1rem; }
+  #controls { display: none; gap: 10px; margin-bottom: 1rem; }
+  button { padding: 8px 18px; font-size: 14px; border: 1px solid #ccc; border-radius: 8px; background: #fff; cursor: pointer; }
+  button:hover { background: #f3f3f3; }
+  #stop-btn { color: #c00; display: none; }
+  #progress-area { display: none; margin-bottom: 1rem; }
+  #progress-track { background: #eee; border-radius: 4px; height: 6px; overflow: hidden; margin: 6px 0; }
+  #progress-bar { background: #3a7bd5; height: 100%; width: 0%; transition: width 0.3s; }
+  .prog-row { display: flex; justify-content: space-between; font-size: 12px; color: #666; }
+  #batch-status { font-size: 12px; color: #999; margin: 4px 0 0; }
+  #error-msg { display: none; background: #fff0f0; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #c00; margin-bottom: 1rem; }
+  #download-area { display: none; background: #f0fff4; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1rem; align-items: center; justify-content: space-between; gap: 12px; }
+  #download-area p { margin: 0; font-size: 14px; color: #1a7a3c; font-weight: 500; }
+  #download-area small { color: #4caf50; font-size: 12px; }
+  #dl-btn { background: #1a7a3c; color: #fff; border: none; }
+  #dl-btn:hover { background: #155f30; }
+  #preview { display: none; margin-top: 1rem; }
+  #preview p { font-size: 12px; color: #999; margin-bottom: 6px; }
+  #preview-content { background: #f7f7f7; border-radius: 8px; padding: 12px; font-size: 12px; font-family: monospace; color: #555; white-space: pre-wrap; max-height: 200px; overflow-y: auto; line-height: 1.7; }
+  input[type=file] { display: none; }
+</style>
+</head>
+<body>
+<h1>SRT Translator — English → French</h1>
+<p class="sub">Upload your .srt file and translate it to French using Claude. Names of people and places are preserved.</p>
+
+<div id="upload-area" onclick="document.getElementById('file-input').click()">
+  <div style="font-size:36px; margin-bottom:8px;">📂</div>
+  <p style="margin:0; font-size:14px; color:#555;">Click to upload your .srt file</p>
+  <p style="margin:4px 0 0; font-size:12px; color:#999;">Supports SRT files with or without HTML tags</p>
+</div>
+<input type="file" id="file-input" accept=".srt">
+
+<div id="file-info"></div>
+
+<div id="controls" style="display:none; flex-wrap:wrap;">
+  <button id="translate-btn" onclick="startTranslation()">🌐 Translate to French</button>
+  <button id="stop-btn" onclick="stopTranslation()">⏹ Stop</button>
+</div>
+
+<div id="progress-area">
+  <div class="prog-row">
+    <span id="progress-label">Translating...</span>
+    <span id="progress-pct">0%</span>
+  </div>
+  <div id="progress-track"><div id="progress-bar"></div></div>
+  <p id="batch-status"></p>
+</div>
+
+<div id="error-msg"></div>
+
+<div id="download-area">
+  <div>
+    <p>Translation complete!</p>
+    <small id="translated-count"></small>
+  </div>
+  <button id="dl-btn" onclick="downloadSRT()">⬇ Download French SRT</button>
+</div>
+
+<div id="preview">
+  <p>Preview (first 5 subtitles)</p>
+  <div id="preview-content"></div>
+</div>
+
+<script>
+let subtitles = [];
+let translatedSubs = [];
+let shouldStop = false;
+let originalFilename = 'french.srt';
+
+function parseSRT(content) {
+  const blocks = content.trim().split(/\n\s*\n/);
+  return blocks.map(block => {
+    const lines = block.split('\n');
+    const idx = lines[0].trim();
+    const timing = lines[1] ? lines[1].trim() : '';
+    const textLines = lines.slice(2);
+    const rawText = textLines.join('\n');
+    const plainText = rawText.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    return { idx, timing, rawText, plainText };
+  }).filter(s => s.idx && s.timing);
+}
+
+function rebuildSRT(subs, translations) {
+  return subs.map((s, i) => {
+    const frText = translations[i] || s.plainText;
+    const raw = s.rawText;
+    const hasFont = raw.includes('<font');
+    const hasBold = raw.includes('<b>');
+    let newRaw;
+    if (hasFont) {
+      const colorMatch = raw.match(/color='([^']+)'/);
+      const color = colorMatch ? colorMatch[1] : '#ffffff';
+      newRaw = hasBold ? `<b><font color='${color}'>${frText}</font></b>` : `<font color='${color}'>${frText}</font>`;
+    } else if (hasBold) {
+      newRaw = `<b>${frText}</b>`;
+    } else {
+      newRaw = frText;
+    }
+    return `${s.idx}\n${s.timing}\n${newRaw}`;
+  }).join('\n\n') + '\n';
+}
+
+document.getElementById('file-input').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  originalFilename = file.name.replace(/\.srt$/i, '_french.srt');
+  const reader = new FileReader();
+  reader.onload = function(ev) {
+    subtitles = parseSRT(ev.target.result);
+    document.getElementById('file-info').style.display = 'block';
+    document.getElementById('file-info').textContent = `📄 ${file.name}  ·  ${subtitles.length} subtitles`;
+    document.getElementById('controls').style.display = 'flex';
+    document.getElementById('download-area').style.display = 'none';
+    document.getElementById('progress-area').style.display = 'none';
+    document.getElementById('preview').style.display = 'none';
+    translatedSubs = [];
+  };
+  reader.readAsText(file);
+});
+
+async function callAPI(texts) {
+  const prompt = `Translate the following English subtitle texts to French. These are from a documentary about mountain running and climbing in Romsdal, Norway. Do NOT translate proper names of people or places (e.g. Romsdal, Romsdalshorn, Trollveggen, Kilian Jornet, Emelie Forsberg, Arne Randers Heen, Western States, UTMB, Fivaruta, etc.).
+
+Return ONLY a JSON array of exactly ${texts.length} translated strings, same order, no extra text or markdown.
+
+${JSON.stringify(texts)}`;
+
+  const response = await fetch("http://localhost:8765/v1/messages", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-api-key": document.getElementById('api-key').value.trim(),
+      "anthropic-version": "2023-06-01"
+    },
+    body: JSON.stringify({
+      model: "claude-sonnet-4-6",
+      max_tokens: 6000,
+      messages: [{ role: "user", content: prompt }]
+    })
+  });
+
+  if (!response.ok) throw new Error(`API error ${response.status}: ${await response.text()}`);
+  const data = await response.json();
+  const raw = data.content.map(b => b.text || '').join('');
+  const clean = raw.replace(/```json\n?|```/g, '').trim();
+  return JSON.parse(clean);
+}
+
+async function translateBatch(texts, batchLabel) {
+  const MAX_RETRIES = 3;
+  for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
+    try {
+      const parsed = await callAPI(texts);
+      if (!Array.isArray(parsed)) throw new Error('Response is not an array');
+      if (parsed.length !== texts.length) {
+        if (texts.length > 1) {
+          document.getElementById('batch-status').textContent += ' (splitting…)';
+          const mid = Math.ceil(texts.length / 2);
+          const left = await translateBatch(texts.slice(0, mid), batchLabel + 'a');
+          const right = await translateBatch(texts.slice(mid), batchLabel + 'b');
+          return [...left, ...right];
+        }
+        throw new Error(`Got ${parsed.length} translations, expected ${texts.length}`);
+      }
+      return parsed;
+    } catch(err) {
+      if (attempt === MAX_RETRIES) throw err;
+      document.getElementById('batch-status').textContent += ` (retry ${attempt}…)`;
+      await new Promise(r => setTimeout(r, 1500 * attempt));
+    }
+  }
+}
+
+async function startTranslation() {
+  if (!subtitles.length) return;
+  if (!document.getElementById('api-key').value.trim()) {
+    alert('Please enter your Anthropic API key first.');
+    return;
+  }
+  shouldStop = false;
+  translatedSubs = new Array(subtitles.length).fill('');
+  document.getElementById('translate-btn').style.display = 'none';
+  document.getElementById('stop-btn').style.display = 'inline-block';
+  document.getElementById('progress-area').style.display = 'block';
+  document.getElementById('download-area').style.display = 'none';
+  document.getElementById('error-msg').style.display = 'none';
+  document.getElementById('preview').style.display = 'none';
+
+  const batchSize = 40;
+  const allTexts = subtitles.map(s => s.plainText);
+  const batches = [];
+  for (let i = 0; i < allTexts.length; i += batchSize) batches.push({ start: i, texts: allTexts.slice(i, i + batchSize) });
+
+  let done = 0;
+  for (let b = 0; b < batches.length; b++) {
+    if (shouldStop) break;
+    const pct = Math.round((done / subtitles.length) * 100);
+    document.getElementById('progress-bar').style.width = pct + '%';
+    document.getElementById('progress-pct').textContent = pct + '%';
+    document.getElementById('progress-label').textContent = `Batch ${b+1} of ${batches.length}...`;
+    document.getElementById('batch-status').textContent = `${done} of ${subtitles.length} subtitles translated`;
+    try {
+      const result = await translateBatch(batches[b].texts, `${b+1}`);
+      for (let i = 0; i < result.length; i++) translatedSubs[batches[b].start + i] = result[i];
+      done += batches[b].texts.length;
+    } catch(err) {
+      document.getElementById('error-msg').textContent = `Error on batch ${b+1}: ${err.message}`;
+      document.getElementById('error-msg').style.display = 'block';
+      document.getElementById('translate-btn').style.display = 'inline-block';
+      document.getElementById('stop-btn').style.display = 'none';
+      return;
+    }
+  }
+
+  document.getElementById('translate-btn').style.display = 'inline-block';
+  document.getElementById('stop-btn').style.display = 'none';
+  document.getElementById('progress-bar').style.width = '100%';
+  document.getElementById('progress-pct').textContent = '100%';
+  document.getElementById('progress-label').textContent = 'Done!';
+
+  if (!shouldStop) {
+    const da = document.getElementById('download-area');
+    da.style.display = 'flex';
+    document.getElementById('translated-count').textContent = `${subtitles.length} subtitles translated`;
+    document.getElementById('preview-content').textContent = rebuildSRT(subtitles.slice(0,5), translatedSubs.slice(0,5));
+    document.getElementById('preview').style.display = 'block';
+  }
+}
+
+function stopTranslation() { shouldStop = true; }
+
+function downloadSRT() {
+  const content = rebuildSRT(subtitles, translatedSubs);
+  const encoded = encodeURIComponent(content);
+  const a = document.createElement('a');
+  a.href = 'data:text/plain;charset=utf-8,' + encoded;
+  a.download = originalFilename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+</script>
+
+<hr style="margin:2rem 0; border:none; border-top:1px solid #eee;">
+<p style="font-size:12px; color:#999; margin-bottom:6px;">Anthropic API key (required — not stored anywhere)</p>
+<input id="api-key" type="password" placeholder="sk-ant-..." style="width:100%; padding:8px 10px; font-size:13px; border:1px solid #ccc; border-radius:8px; box-sizing:border-box; margin-bottom:4px;">
+<p style="font-size:11px; color:#bbb;">Get your key at <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a> — you need a paid API account.</p>
+
+</body>
+</html>
